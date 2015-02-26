@@ -3,3 +3,5 @@
 [Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
 [Android](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
+
+[Android Host](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-Host)
