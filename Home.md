@@ -1,4 +1,4 @@
-
+![](https://carl-adam.theoinf.tu-ilmenau.de/trac/swp_s12_12/raw-attachment/wiki/WikiStart/Carduinodroid.jpg)
 
 #   Welcome to the carduinodroid wiki!
 
