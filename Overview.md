@@ -9,7 +9,7 @@
 [Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
 ## Zusatzhardware
-[Hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Hardware)
+[Hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
 
 ## Android
 
