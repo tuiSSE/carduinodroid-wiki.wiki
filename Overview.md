@@ -1,4 +1,4 @@
-# Here is a short overview about CarDuinoDroid...
+
 
 [Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
