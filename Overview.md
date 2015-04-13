@@ -11,6 +11,10 @@ Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines Car
 
 ## Arduino
 
+Arduino ist eine Open-Source-Entwicklungsplattform für eingebettete Systeme. Durch die einfache Handhabung und geringen Kosten ist Arduino mittlerweile weit verbreitet und besonders bei Neueinsteigern beliebt.
+
+Im CarduinoDroid kommt ein Arduino Uno zum Einsatz. Dieser wandelt die vom Smartphone empfangenen Steuerbefehle in elektrische Signale um und gibt diese an die Aktoren des Fahrzeugs (Lenkung und Antrieb) weiter.
+
 ![](http://www.arduino.cc/new_home/assets/illu-arduino-UNO.png)
 
 [Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
