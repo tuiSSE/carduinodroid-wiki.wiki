@@ -1,7 +1,7 @@
 
 ## Fahrzeug
 
-Basis des CarduinoDroid ist ein handelsübliches [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)<br>. Beim diesem Projekt wurde ein [Carson Streetbreaker](http://www.carson-modelsport.com/CommonFiles/Dickie-Tamiya/PDM_Products/Carson/500409002/500409002_manual.pdf) eingesetzt.
+Basis des CarduinoDroid ist ein handelsübliches [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car). Beim diesem Projekt wurde ein [Carson Streetbreaker](http://www.carson-modelsport.com/CommonFiles/Dickie-Tamiya/PDM_Products/Carson/500409002/500409002_manual.pdf) eingesetzt.
 
 Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.
 
