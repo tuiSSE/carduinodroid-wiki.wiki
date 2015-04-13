@@ -11,6 +11,8 @@ Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines Car
 
 ## Arduino
 
+![](http://www.arduino.cc/new_home/assets/illu-arduino-UNO.png)
+
 [Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
 ## Zusatzhardware
