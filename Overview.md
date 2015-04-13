@@ -2,7 +2,6 @@
 ## Fahrzeug
 
 Basis des CarduinoDroid ist ein handelsübliches [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car). Beim diesem Projekt wurde ein [Carson Streetbreaker](http://www.carson-modelsport.com/CommonFiles/Dickie-Tamiya/PDM_Products/Carson/500409002/500409002_manual.pdf) eingesetzt.
-![](https://www.dropbox.com/s/w6rkpjvuhxf81xy/Carduinodroid.jpg?dl=0)
 Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.
 [Beispielfahrzeug](http://www.amazon.de/Carson-500404037-Stormracer-GHz-100%25/dp/B0076NI7FY/ref=sr_1_1?s=toys&ie=UTF8&qid=1428932181&sr=1-1&keywords=carson)
 
