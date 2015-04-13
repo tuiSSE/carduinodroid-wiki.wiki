@@ -23,6 +23,8 @@ Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebni
 ## Zusatzhardware
 [Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
 
+![akkumessung](https://cloud.githubusercontent.com/assets/10614973/7119886/99c6d9b2-e209-11e4-9368-9862138c95e9.jpg)
+
 ## Android
 
 [Android](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
