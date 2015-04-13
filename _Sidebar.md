@@ -5,5 +5,5 @@
 * [Android](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 * [Android Host](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-Host) <br>
 * [Desktop](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop) <br>
-* [Hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)<br>
+* [Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)<br>
 * [Car](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)<br>
