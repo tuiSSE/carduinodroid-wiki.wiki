@@ -2,7 +2,7 @@
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119966/0d274568-e20a-11e4-85ed-638b1de03e66.jpg" width="500px" />
 </p>
 
-<br><br>
+<br>
 CarduinoDroid ist ein Drive-per-View-Fahrzeug, das im Rahmen eines Projektes an der Technischen Universität Ilmenau entstanden ist.
 Ähnlich wie bei einem Videospiel lässt sich das Fahrzeug mittels einer PC-Software aus der Cockpit-Perspektive steuern.
 Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeugs mit einem Arduino-Mikrocontroller-Board und einem Android-Smartphone. 
@@ -10,7 +10,7 @@ Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeu
 <br>
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119963/0d24b9ba-e20a-11e4-9018-611ce64a2a07.jpg" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7180915/56fee9aa-e446-11e4-8f84-9d9bc67ea0b1.JPG" width="500px" />
 </p>
 
 Du interessierst dich für das Projekt?
