@@ -7,12 +7,7 @@ CarduinoDroid ist ein Drive-per-View-Fahrzeug, das im Rahmen eines Projektes an 
 Ähnlich wie bei einem Videospiel lässt sich das Fahrzeug mittels einer PC-Software aus der Cockpit-Perspektive steuern.
 Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeugs mit einem Arduino-Mikrocontroller-Board und einem Android-Smartphone. 
 
-<br><br>
-
-<p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119967/0d35d826-e20a-11e4-854d-ffcf97502481.png" width="500px" />
-</p>
-
+<br>
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119963/0d24b9ba-e20a-11e4-9018-611ce64a2a07.jpg" width="500px" />
