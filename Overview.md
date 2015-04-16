@@ -33,7 +33,7 @@ Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebni
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="500px" />
 </p>
 <br><br>
-![handyhalterung](https://cloud.githubusercontent.com/assets/10614973/7119964/0d25816a-e20a-11e4-8ef3-3d8446679217.jpg)
+
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119964/0d25816a-e20a-11e4-8ef3-3d8446679217.jpg" width="500px" />
 </p>
