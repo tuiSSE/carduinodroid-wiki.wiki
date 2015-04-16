@@ -3,7 +3,10 @@
 
 Basis des CarduinoDroid ist ein handelsübliches Modellfahrzeug im Maßstab 1:10. Beim diesem Projekt wurde ein Carson Streetbreaker FD eingesetzt.
 Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.
-<br><br>
+
+![auto](https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg)
+
+
 [Infos zum Fahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)
 
 
