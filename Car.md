@@ -1,5 +1,7 @@
 ##Carson Street Breaker FD
 
+![auto](https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg)
+
 ###Technische Daten:
 * Maßstab 1:10
 * Länge 400mm
