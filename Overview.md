@@ -46,4 +46,6 @@ Ein wichtiger Bestandteil von CarDuinoDroid ist das Android-Smartphone. Es sorgt
 
 ##Desktop
 
+Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der Nutzer hat darüber die Möglichkeit das Fahrzeug mit der Tastatur oder per Gamepad zu steuern und das Live-Bild der Smartphone-Kamera so wie alle wichtigen Fahrzeugdaten (Batterie, Temperatur) zu beobachten.
+
 [Desktop](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop)
