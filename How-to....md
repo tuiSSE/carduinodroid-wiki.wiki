@@ -2,7 +2,7 @@
 
 ### 2. Arduino
 
-Nachdem der elektrische Aufbau abgeschlossen ist, folgt nun die Programmierung des Arduinos. In diesem Schritt wird die Arduinos-Software mit Hilfe der Arduino IDE auf das Arduino-Board überspielt. Befolgen sie d
+Nachdem der elektrische Aufbau abgeschlossen ist, folgt nun die Programmierung des Arduinos. In diesem Schritt wird die Arduino-Software mit Hilfe der Arduino IDE auf das Arduino-Board überspielt. Befolgen sie d
 
 2.1 Arduino IDE downloaden: [Arduino Software](http://www.arduino.cc/en/Main/OldSoftwareReleases#1.0.x)
 
