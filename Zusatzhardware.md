@@ -18,21 +18,21 @@ Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand er
 
 ## Motor-Board
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="300px" />
 </p>
 
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119968/0d380704-e20a-11e4-844f-22a9943b451c.png" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7119968/0d380704-e20a-11e4-844f-22a9943b451c.png" width="300px" />
 </p>
 
 ## Battery-Board
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119965/0d2686c8-e20a-11e4-8fcb-627aa6711847.jpg" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7119965/0d2686c8-e20a-11e4-8fcb-627aa6711847.jpg" width="300px" />
 </p>
 
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119962/0d230a7a-e20a-11e4-8347-42c5d3763001.png" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7119962/0d230a7a-e20a-11e4-8347-42c5d3763001.png" width="300px" />
 </p>
