@@ -4,6 +4,14 @@ Die neueste Version der Software finden Sie hier: [Eagle Download-Page](http://w
 <br>
 Außerdem können Sie hier ein Tutorial zum Umgang mit Eagle finden: [Eagle-Tutorial](http://www.cadsoft.de/fileadmin/journalist/Documents/tutorial_7.1_de.pdf).
 
+Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B.:[PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.
+
+In diesem Fall werden die folgenden Dateien benötigt:
+* Motorsteuerung.brd   
+* Lichtplatine.brd   
+* LEDs.brd   
+* BatteryManagement.brd
+  
 <br><br>
 
 ## Motor-Board
