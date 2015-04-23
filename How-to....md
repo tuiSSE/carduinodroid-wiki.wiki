@@ -41,7 +41,7 @@ Wichtig: Stellen Sie sicher, dass bei Ihrem Android-Phone die Einstellung "Unbek
 Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="300px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="200px" />
 </p>
 
 [CarDuinoDroid-Android](https://github.com/tuiSSE/carduinodroid-android)
