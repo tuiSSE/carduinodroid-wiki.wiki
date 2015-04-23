@@ -7,6 +7,8 @@
 [Manual](http://www.carson-modelsport.com/CommonFiles/Dickie-Tamiya/PDM_Products/Carson/500409002/500409002_manual.pdf)
 
 ###Technische Details:
+* Antrieb: DC-Motor
+* Lenkung: Servo-Motor
 * Maßstab 1:10
 * Länge 400mm
 * Breite 270 mm
