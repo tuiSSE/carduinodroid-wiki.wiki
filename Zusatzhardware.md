@@ -11,6 +11,8 @@ In diesem Fall werden die folgenden Dateien benötigt:
 * Lichtplatine.brd   
 * LEDs.brd   
 * BatteryManagement.brd
+
+Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.
   
 <br><br>
 
