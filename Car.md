@@ -7,6 +7,8 @@ Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines Car
 <img src="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg" width="400px" />
 </p>
 
+Wichtig: Bei der Wahl des Fahrzeuges ist insbesondere darauf zu Achten, dass es von einem DC-Motor angetrieben und durch einen Servo-Motor gelenkt wird, da die Motorsteuerung von CarduinoDroid nur mit dieser Konfiguration funktioniert!
+
 [>> Manual](http://www.carson-modelsport.com/CommonFiles/Dickie-Tamiya/PDM_Products/Carson/500409002/500409002_manual.pdf)
 
 ###Technische Details:
