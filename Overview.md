@@ -42,8 +42,6 @@ Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebni
 
 [Android](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 
-[Android Host](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-Host)
-
 ##Desktop
 
 [Desktop](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop)
