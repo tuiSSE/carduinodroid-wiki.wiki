@@ -37,18 +37,32 @@ Als nächstes folgt die Installation der Android-App.
 
 Wichtig: Stellen Sie sicher, dass bei Ihrem Android-Phone die Einstellung "Unbekannte Quellen" aktiviert ist, da die Installation sonst nicht durchgeführt werden kann. Sie finden diese Option unter Einstellungen --> Allgemein --> Sicherheit.
 
+3.4 Starten Sie die App durch Antippen des Symbols im App-Drawer.
+Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="300px" />
+</p>
+
 [CarDuinoDroid-Android](https://github.com/tuiSSE/carduinodroid-android)
 
 ### 4. Desktop
 
-Wichtig: Zum Benutzen der Desktop-Software benötigen Sie Java auf Ihrem PC. Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/download/).
+Wichtig: Zum Benutzen der Desktop-Software benötigen Sie Java auf Ihrem PC. <br>
+Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/download/).
 
 4.1 Herunterladen der Desktop-Applikation: [Desktop-Software](https://github.com/tuiSSE/carduinodroid-desktop)
 
 Wichtig: Laden Sie auf jeden Fall den kompletten Projektorder herunter!
 
-4.2 Ausführen der Datei carduinodroid.jar
+4.2 Ausführen der Datei carduinodroid.jar zum Starten der Desktop-Software
 
 Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht alle benötigten Dateien zur Verfügung stehen!
+
+Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche:
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10614973/7294236/702662a4-e9ab-11e4-8cc7-73c7e519007a.PNG" width="500px" />
+</p>
 
 [CarDuinoDroid-Desktop](https://github.com/tuiSSE/carduinodroid-desktop)
