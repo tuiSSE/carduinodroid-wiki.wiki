@@ -21,8 +21,8 @@ Achtung: Wichtig ist, dass sich die Datei "CarDuino.ino" in einem Ordner mit dem
 * Klicken Sie auf den Upload-Button in der Toolbar der Arduino IDE
 * Der Vorgang ist beendet wenn in der Informationsleiste "Upload abgeschlossen steht" 
 
-Eine detaillierte Anleitung zur Programmierung des Arduinos findet man auch auf der Arduino Projektseite: 
-[](http://www.arduino.cc/en/Guide/Windows)
+Eine ergänzende Anleitung zur Programmierung des Arduinos findet man auch auf der Arduino Projektseite: 
+[>> http://www.arduino.cc/en/Guide/Windows](http://www.arduino.cc/en/Guide/Windows)
 
 [CarDuinoDroid-Arduino](https://github.com/tuiSSE/carduinodroid-arduino)
 ### 3. Android-App
