@@ -13,6 +13,14 @@ Achtung: Momentan nur mit Arduino 1.0.6 funktionsfähig
 
 Achtung: Wichtig ist, dass sich die Datei "CarDuino.ino" in einem Ordner mit dem Namen "CarDuino" befindet, da sonst die Arduino IDE einen Fehler meldet
 
+2.4 Sketch uploaden!
+
+* Arduino Uno per USB-Kabel mit dem PC
+* Starten Sie die Arduino IDE und öffnen sie die Datei "CarDuino.ino"
+* Klicken Sie auf den Upload-Button in der Toolbar der Arduino IDE
+* Der Vorgang ist beendet wenn in der Informationsleiste "Upload abgeschlossen steht"
+
+
 
 [CarDuinoDroid-Arduino](https://github.com/tuiSSE/carduinodroid-arduino)
 ### 3. Android-App
