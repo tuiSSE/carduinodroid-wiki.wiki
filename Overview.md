@@ -40,6 +40,8 @@ Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebni
 
 ## Android
 
+Ein wichtiger Bestandteil von CarDuinoDroid ist das Android-Smartphone. Es sorgt für die Übertragung der Sensordaten und des Kamerabildes zum PC und leitet gleichzeitig alle Steuerbefehle vom PC zum Arduino weiter.  Vorausgesetzt wird Android-Version 3.2 oder höher. Eine Liste mit bereits erprobten Geräten findet man hier.
+
 [Android](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 
 ##Desktop
