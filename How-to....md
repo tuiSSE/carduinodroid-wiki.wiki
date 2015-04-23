@@ -1,13 +1,13 @@
-## Elektrischer Aufbau
+## 1. Elektrischer Aufbau
 
-## Arduino
+## 2. Arduino
 
 [CarDuinoDroid-Arduino](https://github.com/tuiSSE/carduinodroid-arduino)
 
-## Android-App
+## 3. Android-App
 
 [CarDuinoDroid-Android](https://github.com/tuiSSE/carduinodroid-android)
 
-## Desktop
+## 4. Desktop
 
 [CarDuinoDroid-Desktop](https://github.com/tuiSSE/carduinodroid-desktop)
