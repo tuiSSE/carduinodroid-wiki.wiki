@@ -31,7 +31,7 @@ Als nächstes folgt die Installation der Android-App.
 
 3.1 Herunterladen der Android-App:  [Android-App](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
 
-3.2 Übertragen der Datei "CarDuinoDroid App Host 2.0.apk" auf Ihr Android-Smartphone übertragen.
+3.2 Übertragen der Datei "CarDuinoDroid App.apk" auf Ihr Android-Smartphone übertragen.
 
 3.3 Start der Installation durch Ausführen der apk-Datei (Akzeptieren Sie die benötigten Berechtigungen der App!)
 
