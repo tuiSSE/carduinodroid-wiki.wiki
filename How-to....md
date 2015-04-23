@@ -29,7 +29,7 @@ Eine ergänzende Anleitung zur Programmierung des Arduinos findet man auch auf d
 
 Als nächstes folgt die Installation der Android-App.
 
-3.1 Herunterladen der Android-App:  [CarDuinoDroid-Android](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
+3.1 Herunterladen der Android-App:  [Android-App](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
 
 3.2 Übertragen der Datei "CarDuinoDroid App Host 2.0.apk" auf Ihr Android-Smartphone übertragen.
 
