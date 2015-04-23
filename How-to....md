@@ -55,7 +55,7 @@ Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/do
 
 Wichtig: Laden Sie auf jeden Fall den kompletten Projektorder herunter!
 
-4.2 Ausführen der Datei carduinodroid.jar zum Starten der Desktop-Software
+4.2 Ausführen der Datei "carduinodroid.jar" zum Starten der Desktop-Software
 
 Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht alle benötigten Dateien zur Verfügung stehen!
 
