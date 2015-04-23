@@ -1,5 +1,3 @@
-## Arduino
-
 Arduino ist eine Open-Source-Entwicklungsplattform für eingebettete Systeme. Durch die einfache Handhabung und geringen Kosten ist Arduino mittlerweile weit verbreitet und besonders bei Neueinsteigern beliebt.
 
 <p align="center">
