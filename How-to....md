@@ -9,8 +9,8 @@ Achtung: Momentan nur mit Arduino 1.0.6 funktionsfähig
 
 2.2 Arduino IDE installieren!
 
-2.3 Arduino-Sketch (CarDuino.ino) runterladen: [Arduino-Sketch](https://github.com/tuiSSE/carduinodroid-arduino)
-
+2.3 Arduino-Sketch ("CarDuino.ino") runterladen: [Arduino-Sketch](https://github.com/tuiSSE/carduinodroid-arduino)
+Achtung: Wichtig ist, dass sich die Datei "CarDuino.ino" in einem Ordner mit dem Namen "CarDuino" befindet, da sonst die Arduino IDE einen Fehler meldet
 
 
 [CarDuinoDroid-Arduino](https://github.com/tuiSSE/carduinodroid-arduino)
