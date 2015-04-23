@@ -8,7 +8,7 @@ Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines Car
 <img src="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg" width="500px" />
 </p>
 
-[Infos zum Fahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)
+[Weitere Infos zum Fahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)
 
 
 
@@ -24,7 +24,7 @@ Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardU
 Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebnisse zum Smartphone weiter.
 
 
-[Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
+[Weitere Infos zum Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
 ## Zusatzhardware
 [Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
@@ -42,7 +42,7 @@ Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebni
 
 Ein wichtiger Bestandteil von CarDuinoDroid ist das Android-Smartphone. Es sorgt für die Übertragung der Sensordaten und des Kamerabildes zum PC und leitet gleichzeitig alle Steuerbefehle vom PC zum Arduino weiter.  Vorausgesetzt wird Android-Version 3.2 oder höher. Eine Liste mit bereits erprobten Geräten findet man hier.
 
-[Android](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
+[Weitere Infos zum Android-Smartphone](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 
 ##Desktop
 
