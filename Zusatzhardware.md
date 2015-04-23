@@ -1,6 +1,7 @@
 
 Die Platinen der Zusatzhardware wurden mit Eagle entworfen. <br>
 Die neueste Version der Software finden Sie hier: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/)
+Außerdem können Sie hier Tutorials zum Umgang mit Eagle finden: [Eagle-Tutorial](http://www.cadsoft.de/fileadmin/journalist/Documents/tutorial_7.1_de.pdf)
 
 <br><br>
 
