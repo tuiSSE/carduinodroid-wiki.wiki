@@ -27,15 +27,18 @@ Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebni
 [Weitere Infos zum Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
 ## Zusatzhardware
-[Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
+
+Zusätzlich zum Arduino wird für CarDuinoDroid weitere Hardware benötigt. Die Zusatzhadware wird beispielsweise benötigt, um die Motoren und die LED-Scheinwerfer des Fahrzeugs anzusteuern oder den aktuellen Ladezustand des Akkus zu überwachen. Weiterhin wurde auch eine Smartphonehalterung entwickelt, welche 
+
+[Weitere Infos zur Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="300px" />
 </p>
 <br><br>
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119964/0d25816a-e20a-11e4-8ef3-3d8446679217.jpg" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7119964/0d25816a-e20a-11e4-8ef3-3d8446679217.jpg" width="300px" />
 </p>
 
 ## Android
