@@ -8,7 +8,7 @@ Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines Car
 <img src="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg" width="400px" />
 </p>
 
-[Weitere Infos zum Fahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)
+[>> weitere Infos zum Fahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)
 
 
 
@@ -24,7 +24,7 @@ Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardU
 Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebnisse zum Smartphone weiter.
 
 
-[Weitere Infos zum Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
+[>> weitere Infos zum Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
 ## Zusatzhardware
 
@@ -35,7 +35,7 @@ Zusätzlich zum Arduino wird für CarDuinoDroid weitere Hardware benötigt. Die 
 </p>
 <br><br>
 
-[Weitere Infos zur Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
+[>> weitere Infos zur Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
 
 
 ## Android
@@ -46,10 +46,10 @@ Ein wichtiger Bestandteil von CarDuinoDroid ist das Android-Smartphone. Es sorgt
 <img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="150px" />
 </p>
 
-[Weitere Infos zum Android-Smartphone](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
+[>> weitere Infos zum Android-Smartphone](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 
 ##Desktop
 
 Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der Nutzer hat darüber die Möglichkeit das Fahrzeug mit der Tastatur oder per Gamepad zu steuern und das Live-Bild der Smartphone-Kamera so wie alle wichtigen Fahrzeugdaten (Batterie, Temperatur) zu beobachten.
 
-[Weitere Infos zur Desktop-Applikation](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop)
+[>> weitere Infos zur Desktop-Applikation](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop)
