@@ -33,7 +33,7 @@ Als nächstes folgt die Installation der Android-App.
 
 3.2 Übertragen der Datei "CarDuinoDroid App Host 2.0.apk" auf Ihr Android-Smartphone übertragen.
 
-3.3 Start der Installation durch Ausführen der apk-Datei
+3.3 Start der Installation durch Ausführen der apk-Datei (Akzeptieren Sie die benötigten Berechtigungen der App!)
 
 Achtung: Stellen Sie sicher, dass bei Ihrem Android-Phone die Einstellung "Unbekannte Quellen" aktiviert ist, da die Installation sonst nicht durchgeführt werden kann. Sie finden diese Option unter Einstellungen --> Allgemein --> Sicherheit.
 
