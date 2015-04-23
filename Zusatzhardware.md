@@ -7,10 +7,10 @@ Außerdem können Sie hier ein Tutorial zum Umgang mit Eagle finden: [Eagle-Tuto
 Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B. [PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.
 
 In diesem Fall werden die folgenden Dateien benötigt:
-* Motorsteuerung.brd    [Motorsteuerung](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
-* Lichtplatine.brd   [Lichtplatine](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
-* LEDs.brd   [LEDs](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
-* BatteryManagement.brd [BatteryManagement](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
+* Motorsteuerung.brd    [CarduinoDroid-Hardware: Motorsteuerung](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
+* Lichtplatine.brd   [CarduinoDroid-Hardware: Lichtplatine](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
+* LEDs.brd   [CarduinoDroid-Hardware: LEDs](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
+* BatteryManagement.brd [CarduinoDroid-Hardware: BatteryManagement](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
 
 Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.
   
