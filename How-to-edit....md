@@ -26,5 +26,16 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 2.4 App ausführen:
 * Um die App nun auf Ihrem Handy zu starten, versetzen Sie Ihr Smartphone in den Debugmodus ([Debugmode aktivieren](http://www.kingoapp.com/root-tutorials/how-to-enable-usb-debugging-mode-on-android.htm)), verbinden Sie das Smartphone mit dem Computer und warten Sie die Installation der Gerätetreiber ab und klicken Sie anschließend auf den "Run"-Button im Android Studio. 
 
-### Desktop
+### 3. Desktop
 
+3.1 Java JDK:
+* Stellen Sie sicher, dass auf Ihrem PC das Java Development Kit installiert ist. Für CarduinoDroid wird mindestens die Version 7 benötigt. Die aktuelle Version finden Sie [hier](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
+3.2 Eclipse installieren:
+* Laden Sie "Eclipse IDE for Java Developers" in der aktuellsten Version [hier](http://eclipse.org/downloads/) herunter. Hier ist keine Installation notwendig. Entpacken Sie das heruntergeladene Archiv.
+
+3.3 Eclipse starten:
+* Öffnen Sie im zuvor entpackten Verzeichnis die Datei "eclipse.exe", um Eclipse zu starten. 
+
+3.4 Projekt importieren:
+*
