@@ -76,5 +76,5 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Wählen Sie in diesem Fenster "Main - View" und bestätigen Sie mit "OK", um das Programm zu compilieren und anschließend zu starten.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352137/1eff045a-ed0a-11e4-907b-d5b05a7260b3.PNG" width="90%" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352137/1eff045a-ed0a-11e4-907b-d5b05a7260b3.PNG" width="20%" />
 </p>
