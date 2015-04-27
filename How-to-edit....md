@@ -41,5 +41,17 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 3.4 Projekt importieren:
 * Klicken Sie auf File->Import um das Import-Fenster zu öffnen.
 * Wählen Sie dort General->Existing Projects into Workspace und klicken sie "Next".
-* Klicken Sie im nächsten Fenster auf "Browse" und wählen Sie das Projektverzeichnis (root directory) "carduinodroid-desktop" und beenden Sie diesen Schritt mit einem Klick auf "Finisch".
+* Klicken Sie im nächsten Fenster auf "Browse" und wählen Sie das Projektverzeichnis (root directory) "...\carduinodroid-desktop\" und beenden Sie diesen Schritt mit einem Klick auf "Finisch".
 
+3.5 Libraries importieren:
+* Klicken Sie auf File->Properties, um das Properties-Fenster zu öffnen.
+* Wählen Sie in der Navigationsleiste "Java Build Path" und anschließend den Reiter "Libraries".
+* Klicken Sie auf "Add External JARs..." 
+* Navigieren Sie zum Projektverzeichnis "...\carduinodroid-desktop\" und öffnen Sie die Dateien "jinput.jar" und "jinput-test.jar".
+* Klicken Sie nun im Properties-Fenster auf "JRE System Library" -> "Native library location".
+* Klicken Sie auf den "Edit"-Button und weisen Sie das Projektverzeichnis "...\carduinodroid-desktop\" zu.
+* Schließen Sie das Properties-Fenster mit einem Klick auf den "OK"-Button.
+
+3.6 Programm compilieren:
+* Nachdem Sie Ihre Änderungen am Programm vorgenommen haben, öffnen Sie das Drop-Down-Menü des "Run"-Buttons im Eclipse-Fenster und wählen Sie dort "Run As" -> "Java Application", um das "Select Java Application"-Fenster zu öffnen.
+* Wählen Sie in diesem Fenster "Main - View" und bestätigen Sie mit "OK", um das Programm zu compilieren und anschließend zu starten.
