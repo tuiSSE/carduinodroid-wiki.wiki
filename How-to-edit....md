@@ -18,7 +18,12 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Laden Sie die aktuelle Version des Android Studios [hier](https://developer.android.com/sdk/index.html) herunter und installieren Sie diese auf Ihrem PC. Weitere Informationen zur Installation des Android Studios finden Sie [hier](https://developer.android.com/sdk/installing/index.html?pkg=studio).
 
 2.3 Android Studio starten:
-* Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "carduinodroid-android". 
+* Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "...\carduinodroid-android\". 
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352140/1f005d64-ed0a-11e4-8386-e0a203b2c780.PNG" width="500px" />
+</p>
+
 * Danach werden Sie vom Wizard aufgefordert, eine Android API zu Downloaden und zu installieren. Wählen Sie die API Version 10 (2.3.3) und fügen Sie diese zum Android Studio hinzu.
 * Wenn sie Vom Wizard nicht zur Installation der API aufgefordert werden, sollten Sie über Tools->Android->SDK Manager sicherstellen, dass die API 10 bereits vorhanden ist. Eine detailierte Anleitung zur Installation von SDK-Packages finden sie [hier](https://developer.android.com/sdk/installing/adding-packages.html). 
 * Nun können Sie nach eigenen Wünschen Änderungen am Code vornehmen.
@@ -40,11 +45,25 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 
 3.4 Projekt importieren:
 * Klicken Sie auf File->Import um das Import-Fenster zu öffnen.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352136/1efe5712-ed0a-11e4-8590-4aeb901261ce.PNG" width="500px" />
+</p>
+
 * Wählen Sie dort General->Existing Projects into Workspace und klicken sie "Next".
-* Klicken Sie im nächsten Fenster auf "Browse" und wählen Sie das Projektverzeichnis (root directory) "...\carduinodroid-desktop\" und beenden Sie diesen Schritt mit einem Klick auf "Finisch".
+* Klicken Sie im nächsten Fenster auf "Browse" und wählen Sie das Projektverzeichnis (root directory) "...\carduinodroid-desktop\" und beenden Sie diesen Schritt mit einem Klick auf "Finish".
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352138/1f0014bc-ed0a-11e4-8ca7-cc55eaba45e0.PNG" width="500px" />
+</p>
 
 3.5 Libraries importieren:
 * Klicken Sie auf File->Properties, um das Properties-Fenster zu öffnen.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352139/1f005080-ed0a-11e4-83c9-14524df0b863.PNG" width="500px" />
+</p>
+
 * Wählen Sie in der Navigationsleiste "Java Build Path" und anschließend den Reiter "Libraries".
 * Klicken Sie auf "Add External JARs..." 
 * Navigieren Sie zum Projektverzeichnis "...\carduinodroid-desktop\" und öffnen Sie die Dateien "jinput.jar" und "jinput-test.jar".
@@ -55,3 +74,7 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 3.6 Programm compilieren:
 * Nachdem Sie Ihre Änderungen am Programm vorgenommen haben, öffnen Sie das Drop-Down-Menü des "Run"-Buttons im Eclipse-Fenster und wählen Sie dort "Run As" -> "Java Application", um das "Select Java Application"-Fenster zu öffnen.
 * Wählen Sie in diesem Fenster "Main - View" und bestätigen Sie mit "OK", um das Programm zu compilieren und anschließend zu starten.
+
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352137/1eff045a-ed0a-11e4-907b-d5b05a7260b3.PNG" width="500px" />
+</p>
