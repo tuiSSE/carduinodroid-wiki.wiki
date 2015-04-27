@@ -17,7 +17,7 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Android-Studio ist die offizielle Entwicklungsumgebung für Android-Applikationen. 
 * Laden Sie die aktuelle Version des Android Studios [hier](https://developer.android.com/sdk/index.html) herunter und installieren Sie diese auf Ihrem PC. Weitere Informationen zur Installation des Android Studios finden Sie [hier](https://developer.android.com/sdk/installing/index.html?pkg=studio).
 
-2.3 Starten Sie Android Studio.
+2.3 Android Studio starten:
 * Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "carduinodroid-android". 
 * Danach werden Sie vom Wizard aufgefordert, eine Android API zu Downloaden und zu installieren. Wählen Sie die API Version 10 (2.3.3) und fügen Sie diese zum Android Studio hinzu.
 * Wenn sie Vom Wizard nicht zur Installation der API aufgefordert werden, sollten Sie über Tools->Android->SDK Manager sicherstellen, dass die API 10 bereits vorhanden ist. Eine detailierte Anleitung zur Installation von SDK-Packages finden sie [hier](https://developer.android.com/sdk/installing/adding-packages.html). 
