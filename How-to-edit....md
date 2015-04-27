@@ -21,6 +21,6 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Danach werden Sie vom Wizard aufgefordert, eine Android API zu Downloaden und zu installieren. Wählen Sie die API Version 10 (2.3.3) und fügen Sie diese zum Android Studio hinzu.
 * Wenn sie Vom Wizard nicht zur Installation der API aufgefordert werden, sollten Sie über Tools->Android->SDK Manager sicherstellen, dass die API 10 bereits vorhanden ist. Eine detailierte Anleitung zur Installation von SDK-Packages finden sie [hier](https://developer.android.com/sdk/installing/adding-packages.html). 
 * Nun können Sie nach eigenen Wünschen Änderungen am Code vornehmen.
-* Um die App nun auf Ihrem Handy zu starten, versetzen Sie Ihr Smartphone in den Debugmodus ([Debugmode aktivieren][http://www.kingoapp.com/root-tutorials/how-to-enable-usb-debugging-mode-on-android.htm]), verbinden Sie das Smartphone mit dem Computer und warten Sie die Installation der Gerätetreiber ab und klicken Sie anschließend auf den "Run"-Button im Android Studio. 
+* Um die App nun auf Ihrem Handy zu starten, versetzen Sie Ihr Smartphone in den Debugmodus ([Debugmode aktivieren](http://www.kingoapp.com/root-tutorials/how-to-enable-usb-debugging-mode-on-android.htm)), verbinden Sie das Smartphone mit dem Computer und warten Sie die Installation der Gerätetreiber ab und klicken Sie anschließend auf den "Run"-Button im Android Studio. 
 
 ### Desktop
