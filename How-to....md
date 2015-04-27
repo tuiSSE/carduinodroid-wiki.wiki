@@ -1,5 +1,25 @@
 ### 1. Elektrischer Aufbau
 
+Beginnen sollten Sie mit dem elektrischen Aufbau des CarduinoDroid. Hierfür benötigen Sie ein Modellfahrzeug Ihrer Wahl (siehe Spezifikationen: [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)), einen Arduino Uno, zwei ([HC-SR04 Ultraschall-Module](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) und die spezielle Zusatzhardware.
+
+
+Die Platinen der Zusatzhardware wurden mit Eagle entworfen. <br>
+Die neueste Version der Software finden Sie hier: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/).
+<br>
+Außerdem können Sie hier ein Tutorial zum Umgang mit Eagle finden: [Eagle-Tutorial](http://www.cadsoft.de/fileadmin/journalist/Documents/tutorial_7.1_de.pdf).
+
+Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B. [PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.
+
+In diesem Fall werden die folgenden Dateien benötigt:
+* Motorsteuerung.brd    [>>CarduinoDroid-Hardware: Motorsteuerung](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
+* Lichtplatine.brd   [>>CarduinoDroid-Hardware: Lichtplatine](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
+* LEDs.brd   [>>CarduinoDroid-Hardware: LEDs](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
+* BatteryManagement.brd [>>CarduinoDroid-Hardware: BatteryManagement](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
+
+Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.
+
+
+
 ### 2. Arduino
 
 Nachdem der elektrische Aufbau abgeschlossen ist, folgt nun die Programmierung des Arduinos. In diesem Schritt wird die Arduino-Software mit Hilfe der Arduino IDE auf das Arduino-Board überspielt. Führen Sie die folgenden Schritte in der angegebenen Reihenfolge aus.
