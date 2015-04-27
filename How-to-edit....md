@@ -36,6 +36,10 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 
 3.3 Eclipse starten:
 * Öffnen Sie im zuvor entpackten Verzeichnis die Datei "eclipse.exe", um Eclipse zu starten. 
+* Wählen Sie nach dem Start Ihren Workspace aus.
 
 3.4 Projekt importieren:
-*
+* Klicken Sie auf File->Import um das Import-Fenster zu öffnen.
+* Wählen Sie dort General->Existing Projects into Workspace und klicken sie "Next".
+* Klicken Sie im nächsten Fenster auf "Browse" und wählen Sie das Projektverzeichnis (root directory) "carduinodroid-desktop" und beenden Sie diesen Schritt mit einem Klick auf "Finisch".
+
