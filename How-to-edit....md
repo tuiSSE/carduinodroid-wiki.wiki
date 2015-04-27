@@ -21,7 +21,7 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "...\carduinodroid-android\". 
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352140/1f005d64-ed0a-11e4-8386-e0a203b2c780.PNG" width="80%" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352140/1f005d64-ed0a-11e4-8386-e0a203b2c780.PNG" width="0.5" />
 </p>
 
 * Danach werden Sie vom Wizard aufgefordert, eine Android API zu Downloaden und zu installieren. Wählen Sie die API Version 10 (2.3.3) und fügen Sie diese zum Android Studio hinzu.
@@ -47,21 +47,21 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Klicken Sie auf File->Import um das Import-Fenster zu öffnen.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352136/1efe5712-ed0a-11e4-8590-4aeb901261ce.PNG" width="80%" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352136/1efe5712-ed0a-11e4-8590-4aeb901261ce.PNG" width="0.5" />
 </p>
 
 * Wählen Sie dort General->Existing Projects into Workspace und klicken sie "Next".
 * Klicken Sie im nächsten Fenster auf "Browse" und wählen Sie das Projektverzeichnis (root directory) "...\carduinodroid-desktop\" und beenden Sie diesen Schritt mit einem Klick auf "Finish".
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352138/1f0014bc-ed0a-11e4-8ca7-cc55eaba45e0.PNG" width="80%" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352138/1f0014bc-ed0a-11e4-8ca7-cc55eaba45e0.PNG" width="0.5" />
 </p>
 
 3.5 Libraries importieren:
 * Klicken Sie auf File->Properties, um das Properties-Fenster zu öffnen.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352139/1f005080-ed0a-11e4-83c9-14524df0b863.PNG" width="80%" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352139/1f005080-ed0a-11e4-83c9-14524df0b863.PNG" width="0.5" />
 </p>
 
 * Wählen Sie in der Navigationsleiste "Java Build Path" und anschließend den Reiter "Libraries".
@@ -76,5 +76,5 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Wählen Sie in diesem Fenster "Main - View" und bestätigen Sie mit "OK", um das Programm zu compilieren und anschließend zu starten.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352137/1eff045a-ed0a-11e4-907b-d5b05a7260b3.PNG" width="80%" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352137/1eff045a-ed0a-11e4-907b-d5b05a7260b3.PNG" width="0.5" />
 </p>
