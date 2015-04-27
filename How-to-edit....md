@@ -61,7 +61,7 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Klicken Sie auf File->Properties, um das Properties-Fenster zu öffnen.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352139/1f005080-ed0a-11e4-83c9-14524df0b863.PNG" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352139/1f005080-ed0a-11e4-83c9-14524df0b863.PNG" width="80%" />
 </p>
 
 * Wählen Sie in der Navigationsleiste "Java Build Path" und anschließend den Reiter "Libraries".
