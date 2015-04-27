@@ -1,6 +1,7 @@
 * [Home](https://github.com/tuiSSE/carduinodroid-wiki/wiki)<br>
 * [Overview](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) <br>
-* [How to...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to...)<br>
+* [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)<br>
+* [How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...)<br>
 * [Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 * [Android](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 * [Desktop](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop) <br>
