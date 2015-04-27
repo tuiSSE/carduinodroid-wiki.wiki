@@ -86,3 +86,11 @@ Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche
 </p>
 
 [CarDuinoDroid-Desktop](https://github.com/tuiSSE/carduinodroid-desktop)
+
+### 5. Inbetriebnahme
+
+* Auto einschalten
+* Smartphone an Arduino anschließen
+* CarduinoDroid-App auf dem Smartphone starten
+* Desktop-Programm starten und die IP-Adresse, die in der App angezeigt wird, eingeben und auf "Verbinden" klicken.
+Wichtig: Smartphone und PC müssen dabei mit dem selben Netzwerk verbunden sein.
