@@ -21,7 +21,7 @@ Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:
 * Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "...\carduinodroid-android\". 
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7352140/1f005d64-ed0a-11e4-8386-e0a203b2c780.PNG" width="0,5" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7352140/1f005d64-ed0a-11e4-8386-e0a203b2c780.PNG"  />
 </p>
 
 * Danach werden Sie vom Wizard aufgefordert, eine Android API zu Downloaden und zu installieren. Wählen Sie die API Version 10 (2.3.3) und fügen Sie diese zum Android Studio hinzu.
