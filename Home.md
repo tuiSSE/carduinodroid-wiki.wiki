@@ -11,7 +11,7 @@ Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeu
 </p>
 
 Sie interessieren sich für das Projekt?
-[Das](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen) solltenSie können, um Ihren eigenen CarduinoDroid zu bauen: [Voraussetzungen](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen)
+[Das](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen) sollten Sie können, um Ihren eigenen CarduinoDroid zu bauen: [Voraussetzungen](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen)
 
 
 
