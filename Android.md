@@ -6,4 +6,7 @@ Ein wichtiger Bestandteil von CarDuinoDroid ist das Android-Smartphone. Es sorgt
 <img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="150px" />
 </p>
 
-Eine Liste mit bereits erprobten Geräten findet man hier.
+Mit den folgenden Geräten wurde CarduinoDroid bereits erfolgreich getestet:
+* Samsung Galaxy S2
+* Samsung Galaxy S3
+* Google Nexus 5
