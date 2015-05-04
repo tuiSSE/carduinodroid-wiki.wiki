@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119966/0d274568-e20a-11e4-85ed-638b1de03e66.jpg" width="650px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7453863/ed12d37c-f26d-11e4-8dc9-f0c33aed444b.JPG" width="650px" />
 </p>
 
 CarduinoDroid ist ein Drive-per-View-Fahrzeug, das im Rahmen eines Projektes an der Technischen Universität Ilmenau entstanden ist.
