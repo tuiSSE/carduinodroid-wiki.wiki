@@ -6,7 +6,7 @@ Arduino ist eine Open-Source-Entwicklungsplattform für eingebettete Systeme. Du
 
 Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardUno) zum Einsatz. Dieser wandelt die vom Smartphone empfangenen Steuerbefehle in elektrische Signale um und gibt diese an die Aktoren des Fahrzeugs (Lenkung und Antrieb) weiter.
 Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebnisse zum Smartphone weiter. 
-Wie die Programmierung des Arduinos erfolgt, finden Sie in unserem [How to start...(https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino)
+Wie die Programmierung des Arduinos erfolgt, finden Sie in unserem [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino)
 
 
 #### Weiterführende Links:
