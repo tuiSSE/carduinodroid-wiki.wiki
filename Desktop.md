@@ -1,5 +1,3 @@
-##Desktop
-
 Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der Nutzer hat darüber die Möglichkeit das Fahrzeug mit der Tastatur oder per Gamepad zu steuern und das Live-Bild der Smartphone-Kamera so wie alle wichtigen Fahrzeugdaten (Batterie, Temperatur) zu beobachten.
 
 <p align="center">
