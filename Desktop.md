@@ -12,5 +12,5 @@ Das Fenster der Benutzeroberfläche ist in drei Bereiche unterteilt: Das Kamerab
 
 Im Reiter "Einstellungen" wird die grundlegende Einrichtung des CarduinoDroid vorgenommen. Diese umfasst Verbindungs- und Kameraeinstellungen sowie die Auswahl eines Gamepads und der Sprache. Im dritten Reiter "Log" werden alle relevanten Ereignisse der Fahrt protokolliert.
 
-* [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#4-desktop)
-* [How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...#3-desktop)
+[>> How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#4-desktop)<br>
+[>> How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...#3-desktop)
