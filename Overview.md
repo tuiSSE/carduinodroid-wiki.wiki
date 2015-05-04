@@ -57,11 +57,3 @@ Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der 
 </p>
 
 [>> weitere Infos zur Desktop-Applikation](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop)
-
-##Voraussetzungen
-
-Wenn Du Dich für das Projekt interessierst und Dir Deinen eigenen CarduinoDroid bauen möchtest, solltest Du Folgendes mitbringen:
-
-* Erfahrung im Bereich Modellbau
-* Erfahrung im Bereich Elektronik
-* Erfahrung im Bereich Platinenfertigung und Bestückung
