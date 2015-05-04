@@ -36,7 +36,7 @@ Das Motor-Board basiert auf dem Motortreiber-IC [L298N](http://www.st.com/web/en
 </p>
 <br>
 
-[>> CarduinoDroid-Hardware: Motor-Board (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motor-Board)
+[>> CarduinoDroid-Hardware: Motor-Board (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
 
 ## Battery-Board
 
