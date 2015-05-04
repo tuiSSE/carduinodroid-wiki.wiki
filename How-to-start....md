@@ -13,10 +13,10 @@ Außerdem können Sie hier ein Tutorial zum Umgang mit Eagle finden: [Eagle-Tuto
 Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B. [PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.
 
 In diesem Fall werden die folgenden Dateien benötigt:
-* Motorsteuerung.brd    [>>CarduinoDroid-Hardware: Motorsteuerung](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
-* Lichtplatine.brd   [>>CarduinoDroid-Hardware: Lichtplatine](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
-* LEDs.brd   [>>CarduinoDroid-Hardware: LEDs](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
-* BatteryManagement.brd [>>CarduinoDroid-Hardware: BatteryManagement](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
+* Motorsteuerung.brd    [>>CarduinoDroid-Hardware: Motorsteuerung (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
+* Lichtplatine.brd   [>>CarduinoDroid-Hardware: Lichtplatine (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
+* LEDs.brd   [>>CarduinoDroid-Hardware: LEDs (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
+* BatteryManagement.brd [>>CarduinoDroid-Hardware: BatteryManagement (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
 
 Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.
 
@@ -32,7 +32,7 @@ Wichtig: Momentan nur mit Arduino IDE 1.0.6 funktionsfähig!
 
 2.2 Arduino IDE installieren!
 
-2.3 Arduino-Sketch ("CarDuino.ino") herunterladen: [Arduino-Sketch](https://github.com/tuiSSE/carduinodroid-arduino)
+2.3 Arduino-Sketch ("CarDuino.ino") herunterladen: [Arduino-Sketch (Repository)](https://github.com/tuiSSE/carduinodroid-arduino)
 
 Wichtig: Die Datei "CarDuino.ino" muss sich in einem Ordner mit dem Namen "CarDuino" befinden, da sonst die Arduino IDE einen Fehler meldet.
 
@@ -46,12 +46,11 @@ Wichtig: Die Datei "CarDuino.ino" muss sich in einem Ordner mit dem Namen "CarDu
 Eine ergänzende Anleitung zur Programmierung des Arduinos findet man auch auf der Arduino Projektseite: 
 [>> http://www.arduino.cc/en/Guide/Windows](http://www.arduino.cc/en/Guide/Windows)
 
-[CarDuinoDroid-Arduino](https://github.com/tuiSSE/carduinodroid-arduino)
 ### 3. Android-App
 
 Als nächstes folgt die Installation der Android-App.
 
-3.1 Herunterladen der Android-App:  [Android-App](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
+3.1 Herunterladen der Android-App:  [Android-App (Repository)](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
 
 3.2 Übertragen der Datei "CarDuinoDroid App.apk" auf Ihr Android-Smartphone übertragen.
 
@@ -66,14 +65,12 @@ Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:
 <img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="200px" />
 </p>
 
-[CarDuinoDroid-Android](https://github.com/tuiSSE/carduinodroid-android)
-
 ### 4. Desktop
 
 Wichtig: Zum Benutzen der Desktop-Software benötigen Sie Java auf Ihrem PC. <br>
 Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/download/).
 
-4.1 Herunterladen der Desktop-Applikation: [Desktop-Software](https://github.com/tuiSSE/carduinodroid-desktop)
+4.1 Herunterladen der Desktop-Applikation: [Desktop-Software (Repository)](https://github.com/tuiSSE/carduinodroid-desktop)
 
 Wichtig: Laden Sie auf jeden Fall den kompletten Projektorder herunter!
 
@@ -86,8 +83,6 @@ Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG" width="650px" />
 </p>
-
-[CarDuinoDroid-Desktop](https://github.com/tuiSSE/carduinodroid-desktop)
 
 ### 5. Inbetriebnahme
 
