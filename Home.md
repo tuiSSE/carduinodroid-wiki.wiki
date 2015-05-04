@@ -7,7 +7,7 @@ CarduinoDroid ist ein Drive-per-View-Fahrzeug, das im Rahmen eines Projektes an 
 Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeugs mit einem Arduino-Mikrocontroller-Board und einem Android-Smartphone. 
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7453863/ed12d37c-f26d-11e4-8dc9-f0c33aed444b.JPG" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7453863/ed12d37c-f26d-11e4-8dc9-f0c33aed444b.JPG" width="650px" />
 </p>
 
 Sie interessieren sich für das Projekt?
