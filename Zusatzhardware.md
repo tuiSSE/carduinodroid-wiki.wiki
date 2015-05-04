@@ -13,10 +13,10 @@ Außerdem können Sie hier ein Tutorial zum Umgang mit Eagle finden: [Eagle-Tuto
 Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B. [PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.
 
 In diesem Fall werden die folgenden Dateien benötigt:
-* Motorsteuerung.brd    [>>CarduinoDroid-Hardware: Motorsteuerung](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
-* Lichtplatine.brd   [>>CarduinoDroid-Hardware: Lichtplatine](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
-* LEDs.brd   [>>CarduinoDroid-Hardware: LEDs](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
-* BatteryManagement.brd [>>CarduinoDroid-Hardware: BatteryManagement](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
+* Motorsteuerung.brd    [CarduinoDroid-Hardware: Motorsteuerung (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
+* Lichtplatine.brd   [CarduinoDroid-Hardware: Lichtplatine (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
+* LEDs.brd   [CarduinoDroid-Hardware: LEDs (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
+* BatteryManagement.brd [CarduinoDroid-Hardware: BatteryManagement (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
 
 Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.
   
@@ -35,7 +35,8 @@ Das Motor-Board basiert auf dem Motortreiber-IC [L298N](http://www.st.com/web/en
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119968/0d380704-e20a-11e4-844f-22a9943b451c.png" width="400px" />
 </p>
 <br>
-[>>CarduinoDroid-Hardware: Motorsteuerung](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
+
+[>> CarduinoDroid-Hardware: Motor-Board (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motor-Board)
 
 ## Battery-Board
 
@@ -45,9 +46,8 @@ Zur Ermittlung der Restkapazität der Batterie wurde das Battery-Board auf Grund
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119965/0d2686c8-e20a-11e4-8fcb-627aa6711847.jpg" width="400px" />
 </p>
 
-
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119962/0d230a7a-e20a-11e4-8347-42c5d3763001.png" width="400px" />
 </p>
 <br>
-[>>CarduinoDroid-Hardware: BatteryManagement](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
+[>> CarduinoDroid-Hardware: BatteryManagement (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
