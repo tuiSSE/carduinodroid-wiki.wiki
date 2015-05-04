@@ -10,5 +10,5 @@ Mit den folgenden Geräten wurde CarduinoDroid bereits erfolgreich getestet:
 * Google Nexus 5
 
 
-[How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#3-android-app)
-[How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...#2-android-app)
+[>> How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#3-android-app)<br>
+[>> How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...#2-android-app)
