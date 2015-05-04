@@ -23,6 +23,9 @@ Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand er
 <br><br>
 
 ## Motor-Board
+
+Das Motor-Board basiert auf dem Motortreiber-IC [L298N](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000240.pdf) der Firma STMicroelectronics. Um die Leerlaufströme des Motors abzuleiten werden 4 Schottky-Dioden verwendet. Durch das Motor-Board kann der Antriebsmotor mit bis zu 3 Ampere versorgt werden.
+
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="400px" />
 </p>
