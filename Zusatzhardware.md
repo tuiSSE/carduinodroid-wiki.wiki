@@ -3,7 +3,7 @@ Zusätzlich zum Arduino wird für CarDuinoDroid weitere Hardware benötigt. Die 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="300px" />
 </p>
-<br><br>
+<br>
 
 Die Platinen der Zusatzhardware wurden mit Eagle entworfen. <br>
 Die neueste Version der Software finden Sie hier: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/).
