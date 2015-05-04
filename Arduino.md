@@ -8,8 +8,8 @@ Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardU
 Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebnisse zum Smartphone weiter. 
 Wie die Programmierung des Arduinos erfolgt, finden Sie hier:
 
->> [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino)
->> [How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...#1-arduino)
+[>> How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino)
+[>> How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...#1-arduino)
 
 
 #### Weiterführende Links:
