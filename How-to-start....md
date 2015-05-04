@@ -1,3 +1,5 @@
+Hier erfahren Sie, wie Sie Ihren eigenen CarduinoDroid bauen und in Betrieb nehmen. Bevor Sie damit beginnen sollten Sie sicher stellen, dass Sie die [Voraussetzungen](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen) erfüllen. 
+
 ### 1. Elektrischer Aufbau
 
 Beginnen sollten Sie mit dem elektrischen Aufbau des CarduinoDroid. Hierfür benötigen Sie ein Modellfahrzeug Ihrer Wahl (siehe Spezifikationen: [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)), einen Arduino Uno, zwei ([HC-SR04 Ultraschall-Module](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) und die spezielle Zusatzhardware.
