@@ -1,4 +1,4 @@
-Wenn Du Dir Deinen eigenen CarduinoDroid bauen möchtest, solltest Du Folgendes mitbringen:
+Wenn Sie Sich einen eigenen CarduinoDroid bauen möchten, sollten Sie Folgendes mitbringen:
 
 * Erfahrung im Bereich Modellbau
 * Erfahrung im Bereich Elektronik
