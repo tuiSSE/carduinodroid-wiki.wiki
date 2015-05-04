@@ -10,20 +10,14 @@ Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeu
 <img src="https://cloud.githubusercontent.com/assets/10614973/7453863/ed12d37c-f26d-11e4-8dc9-f0c33aed444b.JPG" width="650px" />
 </p>
 
-Sie interessieren sich für das Projekt?
-[Das](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen) sollten Sie können, um Ihren eigenen CarduinoDroid zu bauen: [Voraussetzungen](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen)
+Erfahren Sie in unserem Overview alles über CarduinoDroid!
 
+[>> Overview](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) 
 
+Sie interessieren sich für das Projekt und möchten sich Ihren eigenen CarduinoDroid bauen? In unserem "How to start..." gelangen Sie Schritt für Schritt zu Ihrem CarduinoDroid.
 
+[>> How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
 
-* [Overview](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) <br>
-* [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
-* [How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...)
+Möchten Sie die Software Ihres CarduinoDroid nach eigenen Vorstellungen anpassen/erweitern oder aktiv am CarduinoDroid-Projekt mitwirken? Mit unserem "How to edit..." finden Sie einen schnellen Einstieg. 
 
-<!---
-SEHR kurzer Überblick
-QUICK NAVIGATION
-Verweise zu Überblick
-How to
-etc.
--->
+[>> How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...)
