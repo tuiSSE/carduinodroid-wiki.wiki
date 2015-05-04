@@ -5,7 +5,9 @@ Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der 
 </p>
 
 Das Fenster der Benutzeroberfläche ist in drei Bereiche unterteilt: Das Kamerabild, die Statusleiste und einen Bereich für Fahrzeuginformationen und Einstellungen. 
+
 Die Statusleiste zeigt umfassende Informationen über den Zustand der Fahrzeugbatterie, die Restkapazität des Smartphoneakkus, die Temperatur des Motortreiber-ICs und den Verbindungsstatus zwischen den einzelnen Teilkomponenten von CarduinoDroid. Genauere Informationen erhält man über die entsprechenden Tooltips. 
+
 Der rechte Bereich des Fensters ist in drei Reiter unterteilt. Der Reiter "Auto" zeigt alle für die Fahrt relevanten Informationen: Distanzanzeige der Ultraschallsensoren, aktueller Lenkwinkel, aktuelle Geschwindigkeit und GPS-Koordinaten. Weiterhin lassen sich über die Schaltflächen im "Auto"-Reiter der Lenkwinkel und die Maximalgeschwindigkeit begrenzen, die Hupe oder das Licht betätigen oder die automatische Stopp-Funktion auf Grundlage der Ultraschallsensoren aktivieren/deaktivieren.
 
 <p align="center">
