@@ -84,7 +84,7 @@ Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht
 Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche:
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7294236/702662a4-e9ab-11e4-8cc7-73c7e519007a.PNG" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG" width="650px" />
 </p>
 
 [CarDuinoDroid-Desktop](https://github.com/tuiSSE/carduinodroid-desktop)
