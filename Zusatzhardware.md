@@ -39,6 +39,8 @@ Das Motor-Board basiert auf dem Motortreiber-IC [L298N](http://www.st.com/web/en
 
 ## Battery-Board
 
+Zur Ermittlung der Restkapazität der Batterie wurde das Battery-Board auf Grundlage des [DS2745](http://datasheets.maximintegrated.com/en/ds/DS2745.pdf) entwickelt. Über eine Spannungsmessung über einem Präzisionsmesswiderstand wird der momentane Stromverbrauch des Fahrzeuges ermittelt. Mit diesem Wert kann dann die Restkapazität des Akkus approximiert werden. Die Übertragung der Werte zum Arduino erfolgt über I2C.
+
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119965/0d2686c8-e20a-11e4-8fcb-627aa6711847.jpg" width="400px" />
 </p>
