@@ -125,27 +125,34 @@ Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht
 Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche:-->
 
 Caution: You need Java on your PC in order to execute the desktop-software. <br>
-Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/download/).
+You can find the current version here: [Java-Download](https://www.java.com/de/download/).
 
-4.1 Herunterladen der Desktop-Applikation: [Desktop-Software (Repository)](https://github.com/tuiSSE/carduinodroid-desktop)
+4.1 Download the Desktop-Application: [Desktop-Software (Repository)](https://github.com/tuiSSE/carduinodroid-desktop)
 
-Wichtig: Laden Sie auf jeden Fall den kompletten Projektorder herunter!
+Caution: You have to download the complete project directory!
 
-4.2 Ausführen der Datei "carduinodroid.jar" zum Starten der Desktop-Software
+4.2 Execute the file "carduinodroid.jar" to start the desktop software.
 
-Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht alle benötigten Dateien zur Verfügung stehen!
+Caution: Execute the software while it is in the project directory, or else some of the necessary will be missing!
 
-Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche:
+If the software started successfully you will see the following user interface:
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG" width="650px" />
 </p>
 
-### 5. Inbetriebnahme
+### 5. Startup
 
-* Auto einschalten
+<!--* Auto einschalten
 * Smartphone an Arduino anschließen
 * CarduinoDroid-App auf dem Smartphone starten
 * Desktop-Programm starten und die IP-Adresse, die in der App angezeigt wird, im Reiter "Einstellungen" eingeben und auf "Verbinden" klicken.
 
-Wichtig: Smartphone und PC müssen dabei mit dem selben Netzwerk verbunden sein.
+Wichtig: Smartphone und PC müssen dabei mit dem selben Netzwerk verbunden sein.-->
+
+* Start the car
+* Connect Smartphone to Arduino
+* Start CarduinoDroid-App on your smartphone
+* Start Desktop-Software and type in the IP-address displayed in the app in the section "Properties". Then click "Connect".
+
+Connect: Smartphone and PC must be connected to the same network.
