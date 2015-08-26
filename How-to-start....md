@@ -87,7 +87,7 @@ You can find an additional guide on programming the Arduino on the Arduino web p
 
 3.3 Start der Installation durch Ausführen der apk-Datei (Akzeptieren Sie die benötigten Berechtigungen der App!)
 
-Wichtig: Stellen Sie sicher, dass bei Ihrem Android-Phone die Einstellung "Unbekannte Quellen" aktiviert ist, da die Installation sonst nicht durchgeführt werden kann. Sie finden diese Option unter Einstellungen --> Allgemein --> Sicherheit.
+Wichtig: Stellen Sie sicher, dass bei Ihrem Android-Phone die Einstellung "Unbekannte Quellen" aktiviert ist, da die Installation sonst nicht durchgeführt werden kann. Sie finden diese Option unter Einstellungen - Allgemein - Sicherheit.
 
 3.4 Starten Sie die App durch Antippen des Symbols im App-Drawer.
 Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:-->
