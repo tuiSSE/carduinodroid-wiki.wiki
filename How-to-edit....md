@@ -1,10 +1,16 @@
-Möchten Sie die Software Ihres CarduinoDroids nach Ihren eigenen Wünschen anpassen, modifizieren oder sich im Rahmen des CarduinoDroid-Projektes an der Weiterentwicklung beteiligen? Hier finden Sie einen schnellen Einstieg in das Projekt. Im Folgenden wird beschrieben, wie die einzelnen Teilprojekte der CarduinoDroid-Software in den entsprechenden Entwicklungsumgebungen eingebunden und compiliert werden können.
+<!--Möchten Sie die Software Ihres CarduinoDroids nach Ihren eigenen Wünschen anpassen, modifizieren oder sich im Rahmen des CarduinoDroid-Projektes an der Weiterentwicklung beteiligen? Hier finden Sie einen schnellen Einstieg in das Projekt. Im Folgenden wird beschrieben, wie die einzelnen Teilprojekte der CarduinoDroid-Software in den entsprechenden Entwicklungsumgebungen eingebunden und compiliert werden können.-->
+Would you like to edit/upgrade the software according to your ideas or take part in the project? We provide the information needed for a quick start into the project here. On this page you find a description of how to integrate and compile all partial projects of the CarduinoDroid software in their specific IDE.
 
 ### 1. Arduino
 
-Um Änderungen am Ardoino-Code vorzunehmen, müssen Sie lediglich die Arduino-IDE installieren und darin die entsprechende Projektdatei öffnen. Nach dem Bearbeiten lässt sich der Code mit einem Klick auf den "Upload"-Button übersetzen und direkt auf den Arduino überspielen. Das genaue Vorgehen wurde bereits im [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino) beschrieben.
+In order to make changes in the Arduino code, you just have to install the Arduino-IDE and open the project file. After editing you can compile and transmit the code by simply clicking the "Upload"-Button.
+The exact procedure is described in [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino).
 
-Wichtig: Um fehlerfrei zu compilieren, wird die Arduino-IDE der Version 1.0.6 benötigt!
+Caution: For a successful compilation Arduino-IDE version 1.0.6 is required!
+<!--Um Änderungen am Ardoino-Code vorzunehmen, müssen Sie lediglich die Arduino-IDE installieren und darin die entsprechende Projektdatei öffnen. Nach dem Bearbeiten lässt sich der Code mit einem Klick auf den "Upload"-Button übersetzen und direkt auf den Arduino überspielen. Das genaue Vorgehen wurde bereits im [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino) beschrieben.
+
+Wichtig: Um fehlerfrei zu compilieren, wird die Arduino-IDE der Version 1.0.6 benötigt!-->
+
 
 ### 2. Android-App
 
