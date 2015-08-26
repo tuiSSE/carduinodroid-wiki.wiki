@@ -1,4 +1,6 @@
-Hier erfahren Sie, wie Sie Ihren eigenen CarduinoDroid bauen und in Betrieb nehmen. Bevor Sie damit beginnen sollten Sie sicher stellen, dass Sie die [Voraussetzungen](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen) erfüllen. 
+<!--Hier erfahren Sie, wie Sie Ihren eigenen CarduinoDroid bauen und in Betrieb nehmen. Bevor Sie damit beginnen sollten Sie sicher stellen, dass Sie die [Voraussetzungen](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen) erfüllen. -->
+
+This page shows you how to build yout own CarduinoDroid and put it into operation. Before starting you should make sure to fulfill the given [requirements](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Requirements)
 
 ### 1. Elektrischer Aufbau
 
