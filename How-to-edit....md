@@ -25,13 +25,13 @@ IN order to make changes on the Android-App, execute the following steps:
 2.2 Install Android Studio:
 * Android Studio is the official IDE for Android-Applications.
 * Download the current version of Android Studio [here](https://developer.android.com/sdk/index.html) and install it on your PC. Further information on the Android Studio installation are provided [here](https://developer.android.com/sdk/installing/index.html?pkg=studio).
-<!-- 2.2 Android Studio installieren:
+<!-- a2.2 Android Studio installieren:
 * Android-Studio ist die offizielle Entwicklungsumgebung für Android-Applikationen. 
 * Laden Sie die aktuelle Version des Android Studios [hier](https://developer.android.com/sdk/index.html) herunter und installieren Sie diese auf Ihrem PC. Weitere Informationen zur Installation des Android Studios finden Sie [hier](https://developer.android.com/sdk/installing/index.html?pkg=studio).-->
 
 2.3 Start Android Studio:
 * At the first start of Android Studio the "Android Studio Setup Wizard" will open. Click on "Open an existing Android Studio projekt" and open the project directory "...\carduinodroid-android\".
-<!-- 2.3 Android Studio starten:
+<!-- a2.3 Android Studio starten:
 * Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "...\carduinodroid-android\".-->
 
 <p align="center">
@@ -47,7 +47,7 @@ IN order to make changes on the Android-App, execute the following steps:
 
 2.4 Execute App:
 * To start the App on your phone activate debug mode on your smartphone ([Debug mode activation](http://www.kingoapp.com/root-tutorials/how-to-enable-usb-debugging-mode-on-android.htm)), connect the phone to your computer and wait until the device driver installation is complete. Then click the "Run"-Button in Android Studio.
-<!-- 2.4 App ausführen:
+<!-- a2.4 App ausführen:
 * Um die App nun auf Ihrem Handy zu starten, versetzen Sie Ihr Smartphone in den Debugmodus ([Debugmode aktivieren](http://www.kingoapp.com/root-tutorials/how-to-enable-usb-debugging-mode-on-android.htm)), verbinden Sie das Smartphone mit dem Computer und warten Sie die Installation der Gerätetreiber ab und klicken Sie anschließend auf den "Run"-Button im Android Studio. -->
 
 ### 3. Desktop
