@@ -1,18 +1,31 @@
-## Fahrzeug
+## Car
 
-Basis des CarduinoDroid ist ein handelsübliches Modellfahrzeug im Maßstab 1:10. Beim diesem Projekt wurde ein Carson Streetbreaker FD eingesetzt.
-Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.
+<!--Basis des CarduinoDroid ist ein handelsübliches Modellfahrzeug im Maßstab 1:10. Beim diesem Projekt wurde ein Carson Streetbreaker FD eingesetzt.
+Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.-->
+CarDuinoDroid is based on a standard model car with the scale 1:10. In this project we used a Carson Streetbreaker FD. Other models with similar specifications can also be used to build a CarduinoDroid.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg" width="400px" />
 </p>
 
-Wichtig: Bei der Wahl des Fahrzeuges ist darauf zu achten, dass es von einem DC-Motor angetrieben und durch einen Servo-Motor gelenkt wird, da die Motorsteuerung von CarduinoDroid nur mit dieser Konfiguration funktioniert!
+<!--Wichtig: Bei der Wahl des Fahrzeuges ist darauf zu achten, dass es von einem DC-Motor angetrieben und durch einen Servo-Motor gelenkt wird, da die Motorsteuerung von CarduinoDroid nur mit dieser Konfiguration funktioniert!-->
+Caution: Choosing the car you have to make sure that it is operated by a DC-Motor an controlled by a servomotor, because the motorcontrol of the CarduinoDroid is only working with this configuration.
 
 [>> Manual](http://www.carson-modelsport.com/CommonFiles/Dickie-Tamiya/PDM_Products/Carson/500409002/500409002_manual.pdf)
 
-###Technische Details:
-* Antrieb: DC-Motor
+###Technical Details:
+* Engine: DC-Motor
+* Steering: Servo-Motor
+* Scale: 1:10
+* Length: 400mm
+* Width: 270 mm
+* Height: 175 mm
+* wheelbase: 270 mm
+* Ground clearance: 50 mm
+* Tire diameter: 95 mm
+* Tire width: 55 mm
+* Weight: 1150 g
+<!--* Antrieb: DC-Motor
 * Lenkung: Servo-Motor
 * Maßstab 1:10
 * Länge 400mm
@@ -22,4 +35,4 @@ Wichtig: Bei der Wahl des Fahrzeuges ist darauf zu achten, dass es von einem DC-
 * Bodenfreiheit 50 mm
 * Reifendurchmesser 95 mm
 * Reifenbreite 55 mm
-* Gewicht 1150 g
+* Gewicht 1150 g-->
