@@ -54,7 +54,7 @@ An important part of CarDuinoDroid is the Android-Smartphone. It provides the tr
 <img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="150px" />
 </p>
 
-[>> Inforamtion about Android-Smartphone](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
+[>> Information about Android-Smartphone](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 
 ##Desktop
 
