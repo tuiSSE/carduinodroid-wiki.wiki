@@ -42,7 +42,7 @@ In addition to the Arduino further hardware is needed for the CarduinoDroid. The
 </p>
 <br><br>
 
-[>> Information about the additional hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
+[>> Information about the additional hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Additional-hardware)
 
 
 ## Android
