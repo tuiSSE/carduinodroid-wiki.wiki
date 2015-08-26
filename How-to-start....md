@@ -1,34 +1,43 @@
 <!--Hier erfahren Sie, wie Sie Ihren eigenen CarduinoDroid bauen und in Betrieb nehmen. Bevor Sie damit beginnen sollten Sie sicher stellen, dass Sie die [Voraussetzungen](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Voraussetzungen) erfüllen. -->
 
-This page shows you how to build yout own CarduinoDroid and put it into operation. Before starting you should make sure to fulfill the given [requirements](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Requirements)
+This page shows you how to build yout own CarduinoDroid and put it into operation. Before starting make sure to fulfill the given [requirements](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Requirements).
 
-### 1. Elektrischer Aufbau
+### 1. Electrical setup
 
-Beginnen sollten Sie mit dem elektrischen Aufbau des CarduinoDroid. Hierfür benötigen Sie ein Modellfahrzeug Ihrer Wahl (siehe Spezifikationen: [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)), einen Arduino Uno, zwei ([HC-SR04 Ultraschall-Module](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) und die spezielle Zusatzhardware.
+<!--Beginnen sollten Sie mit dem elektrischen Aufbau des CarduinoDroid. Hierfür benötigen Sie ein Modellfahrzeug Ihrer Wahl (siehe Spezifikationen: [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)), einen Arduino Uno, zwei ([HC-SR04 Ultraschall-Module](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) und die spezielle Zusatzhardware.-->
 
+The electrical setup of the XarduinoDroid should be the start. For this you need a model car of your choice (see specifications: [Car](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)), a Arduino no, two
+([HC-SR04 Ultrasonic-Modules](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) and the additional hardware.
 
-Die Platinen der Zusatzhardware wurden mit Eagle entworfen. <br>
+<!--Die Platinen der Zusatzhardware wurden mit CadSoft EAGLE entworfen. <br>
 Die neueste Version der Software finden Sie hier: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/).
 <br>
-Außerdem können Sie hier ein Tutorial zum Umgang mit Eagle finden: [Eagle-Tutorial](http://www.cadsoft.de/fileadmin/journalist/Documents/tutorial_7.1_de.pdf).
+Außerdem können Sie hier ein Tutorial zum Umgang mit Eagle finden: [Eagle-Tutorial](http://www.cadsoft.de/fileadmin/journalist/Documents/tutorial_7.1_de.pdf).-->
+The boards of the additional hardware were designed using CadSoft EAGLE. <br>
+You can find the newest version of the software here: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/).
 
-Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B. [PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.
+<!--Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B. [PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.-->
+You can have the boards produced by a PCB-manufacturer (e.g. [PCB-Pool](https://www.pcb-pool.com/) ). Which information they need depends on the manufacturer but in either case you will need the .brd-File.
 
-In diesem Fall werden die folgenden Dateien benötigt:
+<!--In diesem Fall werden die folgenden Dateien benötigt:-->
+These are the files you need:
 * Motorsteuerung.brd    [>>CarduinoDroid-Hardware: Motorsteuerung (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
 * Lichtplatine.brd   [>>CarduinoDroid-Hardware: Lichtplatine (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Lichtplatine)
 * LEDs.brd   [>>CarduinoDroid-Hardware: LEDs (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/LEDs)
 * BatteryManagement.brd [>>CarduinoDroid-Hardware: BatteryManagement (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
 
-Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.
+<!--Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.-->
+Instead you can create the boards yourself based on the circuit diagrams.
 
 
 
 ### 2. Arduino
 
-Nachdem der elektrische Aufbau abgeschlossen ist, folgt nun die Programmierung des Arduinos. In diesem Schritt wird die Arduino-Software mit Hilfe der Arduino IDE auf das Arduino-Board überspielt. Führen Sie die folgenden Schritte in der angegebenen Reihenfolge aus.
+<!--Nachdem der elektrische Aufbau abgeschlossen ist, folgt nun die Programmierung des Arduinos. In diesem Schritt wird die Arduino-Software mit Hilfe der Arduino IDE auf das Arduino-Board überspielt. Führen Sie die folgenden Schritte in der angegebenen Reihenfolge aus.-->
+Having finished the electrical setup you can start programming the Arduino. Using the Arduino-IDE the Arduino-Software will be transmitted to the Arduino-Board.
+Execute the following steps in the given order.
 
-2.1 Arduino IDE downloaden: [Arduino Software](http://www.arduino.cc/en/Main/OldSoftwareReleases#1.0.x)
+<!--2.1 Arduino IDE downloaden: [Arduino Software](http://www.arduino.cc/en/Main/OldSoftwareReleases#1.0.x)
 
 Wichtig: Momentan nur mit Arduino IDE 1.0.6 funktionsfähig!
 
@@ -39,6 +48,26 @@ Wichtig: Momentan nur mit Arduino IDE 1.0.6 funktionsfähig!
 Wichtig: Die Datei "CarDuino.ino" muss sich in einem Ordner mit dem Namen "CarDuino" befinden, da sonst die Arduino IDE einen Fehler meldet.
 
 2.4 Sketch uploaden!
+
+* Arduino Uno per USB-Kabel mit dem PC
+* Starten Sie die Arduino IDE und öffnen sie die Datei "CarDuino.ino"
+* Klicken Sie auf den Upload-Button in der Toolbar der Arduino IDE
+* Der Vorgang ist beendet wenn in der Informationsleiste "Upload abgeschlossen steht" 
+
+Eine ergänzende Anleitung zur Programmierung des Arduinos findet man auch auf der Arduino Projektseite: 
+[>> http://www.arduino.cc/en/Guide/Windows](http://www.arduino.cc/en/Guide/Windows)-->
+
+2.1 Download theArduino IDE: [Arduino Software](http://www.arduino.cc/en/Main/OldSoftwareReleases#1.0.x)
+
+Caution: At this point only working with Arduino IDE 1.0.6!
+
+2.2 Install Arduino IDE!
+
+2.3 Download Arduino-Sketch ("CarDuino.ino"): [Arduino-Sketch (Repository)](https://github.com/tuiSSE/carduinodroid-arduino)
+
+Caution: The file "CarDuino.ino" must be in a directory named "CarDuino", or else  the Arduino IDE will report an error.
+
+2.4 Upload sketch!
 
 * Arduino Uno per USB-Kabel mit dem PC
 * Starten Sie die Arduino IDE und öffnen sie die Datei "CarDuino.ino"
