@@ -69,17 +69,17 @@ Caution: The file "CarDuino.ino" must be in a directory named "CarDuino", or els
 
 2.4 Upload sketch!
 
-* Arduino Uno per USB-Kabel mit dem PC
-* Starten Sie die Arduino IDE und öffnen sie die Datei "CarDuino.ino"
-* Klicken Sie auf den Upload-Button in der Toolbar der Arduino IDE
-* Der Vorgang ist beendet wenn in der Informationsleiste "Upload abgeschlossen steht" 
+* Connect Arduino Uno with the PC using an USB-cable.
+* Start Arduino IDE and open the file "CarDuino.ino".
+* Click the Upload-Button at the toolbar of the Arduino IDE.
+* The process is done when the information bar displays "Upload done".
 
-Eine ergänzende Anleitung zur Programmierung des Arduinos findet man auch auf der Arduino Projektseite: 
+You can find an additional guide on programming the Arduino on the Arduino web page: 
 [>> http://www.arduino.cc/en/Guide/Windows](http://www.arduino.cc/en/Guide/Windows)
 
 ### 3. Android-App
 
-Als nächstes folgt die Installation der Android-App.
+<!--Als nächstes folgt die Installation der Android-App.
 
 3.1 Herunterladen der Android-App:  [Android-App (Repository)](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
 
@@ -90,7 +90,20 @@ Als nächstes folgt die Installation der Android-App.
 Wichtig: Stellen Sie sicher, dass bei Ihrem Android-Phone die Einstellung "Unbekannte Quellen" aktiviert ist, da die Installation sonst nicht durchgeführt werden kann. Sie finden diese Option unter Einstellungen --> Allgemein --> Sicherheit.
 
 3.4 Starten Sie die App durch Antippen des Symbols im App-Drawer.
-Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:
+Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:-->
+
+The next step is the Istallation of the Android-App
+
+3.1 Download the Android-App:  [Android-App (Repository)](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
+
+3.2 Send the file "CarDuinoDroid App.apk" to your Android-Smartphone.
+
+3.3 Start the installation by executing the apk-file (Accept the needed authorizations for the app!)
+
+Caution: Make sure that the option "unknown sources" is activated on your Android-Phone, or else the installation can't be completed. You can find it under Properties -> General -> Security.
+
+3.4 Start the app by pressing the symbol in the App-Drawer.
+If it is working you should see the following screen:
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="200px" />
@@ -98,7 +111,20 @@ Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:
 
 ### 4. Desktop
 
-Wichtig: Zum Benutzen der Desktop-Software benötigen Sie Java auf Ihrem PC. <br>
+<!--Wichtig: Zum Benutzen der Desktop-Software benötigen Sie Java auf Ihrem PC. <br>
+Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/download/).
+
+4.1 Herunterladen der Desktop-Applikation: [Desktop-Software (Repository)](https://github.com/tuiSSE/carduinodroid-desktop)
+
+Wichtig: Laden Sie auf jeden Fall den kompletten Projektorder herunter!
+
+4.2 Ausführen der Datei "carduinodroid.jar" zum Starten der Desktop-Software
+
+Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht alle benötigten Dateien zur Verfügung stehen!
+
+Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche:-->
+
+Caution: You need Java on your PC in order to execute the desktop-software. <br>
 Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/download/).
 
 4.1 Herunterladen der Desktop-Applikation: [Desktop-Software (Repository)](https://github.com/tuiSSE/carduinodroid-desktop)
