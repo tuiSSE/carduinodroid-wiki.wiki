@@ -1,41 +1,48 @@
 
-## Fahrzeug
+## Vehicle
 
-Basis des CarduinoDroid ist ein handelsübliches Modellfahrzeug im Maßstab 1:10. Beim diesem Projekt wurde ein Carson Streetbreaker FD eingesetzt.
-Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.
+<!--Basis des CarduinoDroid ist ein handelsübliches Modellfahrzeug im Maßstab 1:10. Beim diesem Projekt wurde ein Carson Streetbreaker FD eingesetzt.
+Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.-->
+CarduinoDroid is based on a standard model car with the scale 1:10. In this project we used a Carson Streetbreaker FD.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg" width="400px" />
 </p>
 
-[>> weitere Infos zum Fahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)
+[>> Information about the car](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)
 
 
 
 ## Arduino
 
-Arduino ist eine Open-Source-Entwicklungsplattform für eingebettete Systeme. Durch die einfache Handhabung und geringen Kosten ist Arduino mittlerweile weit verbreitet und besonders bei Neueinsteigern beliebt.
+<!--Arduino ist eine Open-Source-Entwicklungsplattform für eingebettete Systeme. Durch die einfache Handhabung und geringen Kosten ist Arduino mittlerweile weit verbreitet und besonders bei Neueinsteigern beliebt.-->
+Arduino is an opensource development platform for embedded systems. The simple handling an low costs made Arduino popular with newcomers worldwide.
 
 <p align="center">
 <img src="http://arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg" width="400px" />
 </p>
 
-Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardUno) zum Einsatz. Dieser wandelt die vom Smartphone empfangenen Steuerbefehle in elektrische Signale um und gibt diese an die Aktoren des Fahrzeugs (Lenkung und Antrieb) weiter.
-Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebnisse zum Smartphone weiter.
+<!--Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardUno) zum Einsatz. Dieser wandelt die vom Smartphone empfangenen Steuerbefehle in elektrische Signale um und gibt diese an die Aktoren des Fahrzeugs (Lenkung und Antrieb) weiter.
+Analog dazu wertet der Arduino Messwerte der Sensoren aus und leitet die Ergebnisse zum Smartphone weiter.-->
+
+For CarduinoDroid a [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardUno) is used. It converts the commands received by the smartphone to electric signals and sends them to the actuators of the car (steering and engine).
+Correspondingly the Arduino evaluates the measurement values taken by the sensors and transmits the results to the smartphone.
 
 
-[>> weitere Infos zum Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
+[>> Information about Arduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino)<br>
 
-## Zusatzhardware
+## Additional Hardware
 
-Zusätzlich zum Arduino wird für CarDuinoDroid weitere Hardware benötigt. Die Zusatzhadware wird beispielsweise benötigt, um die Motoren und die LED-Scheinwerfer des Fahrzeugs anzusteuern oder den aktuellen Ladezustand des Akkus zu überwachen. Weiterhin wurde auch eine Smartphonehalterung entwickelt, welche 
+<!--Zusätzlich zum Arduino wird für CarDuinoDroid weitere Hardware benötigt. Die Zusatzhadware wird beispielsweise benötigt, um die Motoren und die LED-Scheinwerfer des Fahrzeugs anzusteuern oder den aktuellen Ladezustand des Akkus zu überwachen. Weiterhin wurde auch eine Smartphonehalterung entwickelt, welche -->
+
+In addition to the Arduino further hardware is needed for the CarduinoDroid. The additional hardware ist used e.g. in order to control the engines and lights of the car or for monitoring the charge of the battery. Furthermore a smartphone mount was developed...
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="300px" />
 </p>
 <br><br>
 
-[>> weitere Infos zur Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
+[>> Information about the additional hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)
 
 
 ## Android
