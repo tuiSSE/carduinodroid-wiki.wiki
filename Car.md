@@ -25,7 +25,8 @@ Caution: Choosing the car you have to make sure that it is operated by a DC-Moto
 * Tire diameter: 95 mm
 * Tire width: 55 mm
 * Weight: 1150 g
-<!--* Antrieb: DC-Motor
+
+<!--Antrieb: DC-Motor
 * Lenkung: Servo-Motor
 * Maßstab 1:10
 * Länge 400mm
