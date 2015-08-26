@@ -7,3 +7,4 @@
 * [Desktop](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop) <br>
 * [Zusatzhardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Zusatzhardware)<br>
 * [Car](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)<br>
+* [Requirements](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Requirements)<br>
