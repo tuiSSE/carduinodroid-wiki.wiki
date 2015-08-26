@@ -65,8 +65,7 @@ IN order to make changes on the Android-App, execute the following steps:
 
 * Choose General->Existing Projects into Workspace and click "Next".
 * In the next window click on "Browse" and choose the project directory (root directory) "...\carduinodroid-desktop\" and complete the step by clicking on "Finish".
-<!-- Wählen Sie dort General->Existing Projects into Workspace und klicken sie "Next".
-* Klicken Sie im nächsten Fenster auf "Browse" und wählen Sie das Projektverzeichnis (root directory) "...\carduinodroid-desktop\" und beenden Sie diesen Schritt mit einem Klick auf "Finish".-->
+
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7352138/1f0014bc-ed0a-11e4-8ca7-cc55eaba45e0.PNG"/>
