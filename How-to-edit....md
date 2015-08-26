@@ -25,14 +25,11 @@ IN order to make changes on the Android-App, execute the following steps:
 2.2 Install Android Studio:
 * Android Studio is the official IDE for Android-Applications.
 * Download the current version of Android Studio [here](https://developer.android.com/sdk/index.html) and install it on your PC. Further information on the Android Studio installation are provided [here](https://developer.android.com/sdk/installing/index.html?pkg=studio).
-<!-- a2.2 Android Studio installieren:
-* Android-Studio ist die offizielle Entwicklungsumgebung für Android-Applikationen. 
-* Laden Sie die aktuelle Version des Android Studios [hier](https://developer.android.com/sdk/index.html) herunter und installieren Sie diese auf Ihrem PC. Weitere Informationen zur Installation des Android Studios finden Sie [hier](https://developer.android.com/sdk/installing/index.html?pkg=studio).-->
+
 
 2.3 Start Android Studio:
 * At the first start of Android Studio the "Android Studio Setup Wizard" will open. Click on "Open an existing Android Studio projekt" and open the project directory "...\carduinodroid-android\".
-<!-- a2.3 Android Studio starten:
-* Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "...\carduinodroid-android\".-->
+
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7352140/1f005d64-ed0a-11e4-8386-e0a203b2c780.PNG"/>
@@ -41,9 +38,7 @@ IN order to make changes on the Android-App, execute the following steps:
 * After this the Wizard will ask you to download and install an Android API. Choose API version 10 (2.3.3) and add it to Android Studio.
 * If the Wizard doesn't ask you, you should go to Tools->Android->SDK Managerand make sure API version 10 is available. A detailed guide on installing SDK-packages is provided [here](https://developer.android.com/sdk/installing/adding-packages.html).
 * You now can edit the code according to your ideas.
-<!--  Danach werden Sie vom Wizard aufgefordert, eine Android API zu downloaden und zu installieren. Wählen Sie die API Version 10 (2.3.3) und fügen Sie diese zum Android Studio hinzu.
-* Wenn sie Vom Wizard nicht zur Installation der API aufgefordert werden, sollten Sie über Tools->Android->SDK Manager sicherstellen, dass die API 10 bereits vorhanden ist. Eine detailierte Anleitung zur Installation von SDK-Packages finden sie [hier](https://developer.android.com/sdk/installing/adding-packages.html). 
-* Nun können Sie nach eigenen Wünschen Änderungen am Code vornehmen.-->
+
 
 2.4 Execute App:
 * To start the App on your phone activate debug mode on your smartphone ([Debug mode activation](http://www.kingoapp.com/root-tutorials/how-to-enable-usb-debugging-mode-on-android.htm)), connect the phone to your computer and wait until the device driver installation is complete. Then click the "Run"-Button in Android Studio.
@@ -97,3 +92,15 @@ IN order to make changes on the Android-App, execute the following steps:
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7352137/1eff045a-ed0a-11e4-907b-d5b05a7260b3.PNG"/>
 </p>
+
+
+<!-- 2.2 Android Studio installieren:
+* Android-Studio ist die offizielle Entwicklungsumgebung für Android-Applikationen. 
+* Laden Sie die aktuelle Version des Android Studios [hier](https://developer.android.com/sdk/index.html) herunter und installieren Sie diese auf Ihrem PC. Weitere Informationen zur Installation des Android Studios finden Sie [hier](https://developer.android.com/sdk/installing/index.html?pkg=studio).-->
+
+<!-- a2.3 Android Studio starten:
+* Beim ersten Start des Programms öffnet sich der "Android Studio Setup Wizard". Klicken Sie dort auf "Open an existing Android Studio projekt" und öffnen Sie dann den Projektordner "...\carduinodroid-android\".-->
+
+<!--  Danach werden Sie vom Wizard aufgefordert, eine Android API zu downloaden und zu installieren. Wählen Sie die API Version 10 (2.3.3) und fügen Sie diese zum Android Studio hinzu.
+* Wenn sie Vom Wizard nicht zur Installation der API aufgefordert werden, sollten Sie über Tools->Android->SDK Manager sicherstellen, dass die API 10 bereits vorhanden ist. Eine detailierte Anleitung zur Installation von SDK-Packages finden sie [hier](https://developer.android.com/sdk/installing/adding-packages.html). 
+* Nun können Sie nach eigenen Wünschen Änderungen am Code vornehmen.-->
