@@ -1,5 +1,5 @@
 <!--Ein wichtiger Bestandteil von CarDuinoDroid ist das Android-Smartphone. Es sorgt für die Übertragung der Sensordaten und des Kamerabildes zum PC und leitet gleichzeitig alle Steuerbefehle vom PC zum Arduino weiter.  Vorausgesetzt wird Android-Version 3.2 oder höher. -->
-An important part of carduinodroid is the Android-Smartphone. It provides the transmission of sensor-data and camera video to the PC and commands from the PC to the Arduino. Android version 3.2 or higher is required.
+An important part of carduinodroid is the Android-Smartphone. It provides the transmission of sensor data and camera video to the PC and commands from the PC to the Arduino. Android version 3.2 or higher is required.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="150px" />
