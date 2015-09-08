@@ -59,7 +59,7 @@ An important part of carduinodroid is the Android-Smartphone. It provides the tr
 ##Desktop
 
 <!--Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der Nutzer hat darüber die Möglichkeit das Fahrzeug mit der Tastatur oder per Gamepad zu steuern und das Live-Bild der Smartphone-Kamera so wie alle wichtigen Fahrzeugdaten (Batterie, Temperatur) zu beobachten.-->
-The user-interface for the carduinodroid is a desktop application. By its means the user can control the car via the keyboard or a game-pad and see the camera video as well as all important data associated with the car.
+The user-interface for the carduinodroid is a desktop application. By its means the user can control the car via the keyboard or a gamepad and see the camera video as well as all important data associated with the car.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG" width="650px" />
