@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119966/0d274568-e20a-11e4-85ed-638b1de03e66.jpg" width="500px" />
 </p>
-CarduinoDroid is a Drive-per-View-Vehicle developed as part of a project at Ilmenau University of Technology.
+Carduinodroid is a Drive-per-View-Vehicle developed as part of a project at Ilmenau University of Technology.
 As known from computer games the car can by controlled in cockpit perspective using a PC-Software.
 This is possible due to the combination of a standard model car, an Arduino-Microcontroller-Board and an Android-Smartphone.
 
@@ -15,12 +15,12 @@ Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeu
 </p>
 
 <!--Erfahren Sie in unserem Overview alles über CarduinoDroid!-->
-Get to know carduinodroid by having a look at our Overview!
+Get to know carduinodroid by having a look at our overview!
 
 [>> Overview](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) 
 
 <!--Sie interessieren sich für das Projekt und möchten sich Ihren eigenen CarduinoDroid bauen? In unserem "How to start..." gelangen Sie Schritt für Schritt zu Ihrem CarduinoDroid.-->
-You are interested in the project and want to build your own carduinodroid? Our "How to start..." will help you create your CarduinoDroid step by step.
+You are interested in the project and want to build your own carduinodroid? Our "How to start..." will help you create your carduinodroid step by step.
 
 [>> How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
 
