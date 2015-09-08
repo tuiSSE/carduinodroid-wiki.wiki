@@ -20,7 +20,7 @@ Caution: Choosing the car you have to make sure that it is operated by a DC-Moto
 * Length: 400mm
 * Width: 270 mm
 * Height: 175 mm
-* wheelbase: 270 mm
+* Wheelbase: 270 mm
 * Ground clearance: 50 mm
 * Tire diameter: 95 mm
 * Tire width: 55 mm
