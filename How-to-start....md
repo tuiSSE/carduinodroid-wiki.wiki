@@ -17,7 +17,7 @@ The boards of the additional hardware were designed using CadSoft EAGLE. <br>
 You can find the newest version of the software here: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/).
 
 <!--Die Platinen können Sie zum Beispiel durch einen Leiterplattenhersteller (z.B. [PCB-Pool](https://www.pcb-pool.com/) ) fertigen lassen. Welche Angabe dort gemacht werden müssen, hängt vom Anbieter ab. Im Allgemeinen benötigen die Hersteller aber in jedem Fall die .brd-Datei des Projekts.-->
-You can have the boards produced by a PCB-manufacturer (e.g. [PCB-Pool](https://www.pcb-pool.com/) ). Which information they need depends on the manufacturer but in either case you will need the .brd-File.
+You can have the boards produced by a PCB-manufacturer (e.g. [PCB-Pool](https://www.pcb-pool.com/) ). Which information they need depends on the manufacturer but in either case you will need the .brd-file.
 
 <!--In diesem Fall werden die folgenden Dateien benötigt:-->
 These are the files you need:
@@ -63,7 +63,7 @@ Caution: At this point only working with Arduino IDE 1.0.6!
 
 2.2 Install Arduino IDE!
 
-2.3 Download Arduino-Sketch ("carduinodroid.arduino.ino"): [Arduino-Sketch (Repository)](https://github.com/tuiSSE/carduinodroid-arduino)
+2.3 Download Arduino-Sketch ("carduinodroid-arduino.ino"): [Arduino-Sketch (Repository)](https://github.com/tuiSSE/carduinodroid-arduino)
 
 Caution: The file "carduinodroid-arduino.ino" must be in a directory named "carduinodroid-arduino", or else  the Arduino IDE will report an error.
 
@@ -83,7 +83,7 @@ You can find an additional guide on programming the Arduino on the Arduino-Web-P
 
 3.1 Herunterladen der Android-App:  [Android-App (Repository)](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
 
-3.2 Übertragen der Datei "CarDuinoDroid App.apk" auf Ihr Android-Smartphone übertragen.
+3.2 Übertragen der Datei "carduinodroid-android.apk" auf Ihr Android-Smartphone übertragen.
 
 3.3 Start der Installation durch Ausführen der apk-Datei (Akzeptieren Sie die benötigten Berechtigungen der App!)
 
@@ -96,7 +96,7 @@ The next step is the Installation of the Android-App
 
 3.1 Download the Android-App:  [Android-App (Repository)](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
 
-3.2 Send the file "carduinodroid_android.apk" to your Android-Smartphone.
+3.2 Send the file "carduinodroid-android.apk" to your Android-Smartphone.
 
 3.3 Start the installation by executing the apk-file (Accept the needed authorizations for the app!)
 
@@ -131,7 +131,7 @@ You can find the current version here: [Java-Download](https://www.java.com/de/d
 
 Caution: You have to download the complete project directory!
 
-4.2 Execute the file "carduinodroid.jar" to start the desktop software.
+4.2 Execute the file "carduinodroid-desktop.jar" to start the desktop software.
 
 Caution: Execute the software while it is in the project directory, or else some of the necessary will be missing!
 
