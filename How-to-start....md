@@ -57,24 +57,24 @@ Wichtig: Die Datei "CarDuino.ino" muss sich in einem Ordner mit dem Namen "CarDu
 Eine ergänzende Anleitung zur Programmierung des Arduinos findet man auch auf der Arduino Projektseite: 
 [>> http://www.arduino.cc/en/Guide/Windows](http://www.arduino.cc/en/Guide/Windows)-->
 
-2.1 Download theArduino IDE: [Arduino Software](http://www.arduino.cc/en/Main/OldSoftwareReleases#1.0.x)
+2.1 Download the Arduino IDE: [Arduino Software](http://www.arduino.cc/en/Main/OldSoftwareReleases#1.0.x)
 
 Caution: At this point only working with Arduino IDE 1.0.6!
 
 2.2 Install Arduino IDE!
 
-2.3 Download Arduino-Sketch ("CarDuino.ino"): [Arduino-Sketch (Repository)](https://github.com/tuiSSE/carduinodroid-arduino)
+2.3 Download Arduino-Sketch ("carduinodroid.arduino.ino"): [Arduino-Sketch (Repository)](https://github.com/tuiSSE/carduinodroid-arduino)
 
-Caution: The file "CarDuino.ino" must be in a directory named "CarDuino", or else  the Arduino IDE will report an error.
+Caution: The file "carduinodroid-arduino.ino" must be in a directory named "carduinodroid-arduino", or else  the Arduino IDE will report an error.
 
 2.4 Upload sketch!
 
 * Connect Arduino Uno with the PC using an USB-cable.
-* Start Arduino IDE and open the file "CarDuino.ino".
+* Start Arduino IDE and open the file "carduinodroid-arduino.ino".
 * Click the Upload-Button at the toolbar of the Arduino IDE.
 * The process is done when the information bar displays "Upload done".
 
-You can find an additional guide on programming the Arduino on the Arduino web page: 
+You can find an additional guide on programming the Arduino on the Arduino-Web-Page: 
 [>> http://www.arduino.cc/en/Guide/Windows](http://www.arduino.cc/en/Guide/Windows)
 
 ### 3. Android-App
@@ -92,11 +92,11 @@ Wichtig: Stellen Sie sicher, dass bei Ihrem Android-Phone die Einstellung "Unbek
 3.4 Starten Sie die App durch Antippen des Symbols im App-Drawer.
 Sie sollten nach erfolgreichem Start der App folgendes Bild sehen:-->
 
-The next step is the Istallation of the Android-App
+The next step is the Installation of the Android-App
 
 3.1 Download the Android-App:  [Android-App (Repository)](https://github.com/tuiSSE/carduinodroid-android/tree/master/bin) 
 
-3.2 Send the file "CarDuinoDroid App.apk" to your Android-Smartphone.
+3.2 Send the file "carduinodroid_android.apk" to your Android-Smartphone.
 
 3.3 Start the installation by executing the apk-file (Accept the needed authorizations for the app!)
 
@@ -152,7 +152,7 @@ Wichtig: Smartphone und PC müssen dabei mit dem selben Netzwerk verbunden sein.
 
 * Start the car
 * Connect Smartphone to Arduino
-* Start CarduinoDroid-App on your smartphone
+* Start Carduinodroid-App on your smartphone
 * Start Desktop-Software and type in the IP-address displayed in the app in the section "Properties". Then click "Connect".
 
-Connect: Smartphone and PC must be connected to the same network.
+Caution: Smartphone and PC must be connected to the same network.
