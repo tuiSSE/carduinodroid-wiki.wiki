@@ -1,6 +1,6 @@
 <!--Zusätzlich zum Arduino wird für CarDuinoDroid weitere Hardware benötigt. Die Zusatzhadware wird beispielsweise benötigt, um die Motoren und die LED-Scheinwerfer des Fahrzeugs anzusteuern oder den aktuellen Ladezustand des Akkus zu überwachen. Weiterhin wurde auch eine Smartphonehalterung entwickelt, mit welcher sich das Smartphone sicher am Fahrzeug befestigen lässt.-->
 
-In addition to the Arduino further hardware is needed for the CarDuinoDroid. The additional hardware ist used e.g. in order to control the engines and lights of the car or for monitoring the charge of the battery. Furthermore a smartphone mount was developed that allows the proper attachment of the smartphone onto the car.
+In addition to the Arduino further hardware is needed for the carduinodroid. The additional hardware is used e.g. in order to control the engines and lights of the car or for monitoring the charge of the battery. Furthermore a smartphone mount was developed that allows the proper attachment of the smartphone onto the car.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="300px" />
@@ -8,10 +8,10 @@ In addition to the Arduino further hardware is needed for the CarDuinoDroid. The
 <br>
 
 The boards of the additional hardware were designed using CadSoft EAGLE. 
-You can find the newest version of the software here: Eagle Download-Page.
+You can find the newest version of the software here: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/).
 Moreover you can find an Eagle tutorial here: [Eagle-Tutorial](http://www.cadsoft.de/fileadmin/journalist/Documents/tutorial_7.1_de.pdf).
 
-You can have the boards produced by a PCB-manufacturer (e.g. PCB-Pool ). Which information they need depends on the manufacturer but in either case you will need the .brd-File.
+You can have the boards produced by a PCB-manufacturer (e.g. PCB-Pool ). Which information they need depends on the manufacturer but in either case you will need the .brd-file.
 
 These are the files you need:
 
