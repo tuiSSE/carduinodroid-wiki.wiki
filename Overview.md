@@ -35,7 +35,7 @@ Correspondingly the Arduino evaluates the measurement values taken by the sensor
 
 <!--Zusätzlich zum Arduino wird für CarDuinoDroid weitere Hardware benötigt. Die Zusatzhadware wird beispielsweise benötigt, um die Motoren und die LED-Scheinwerfer des Fahrzeugs anzusteuern oder den aktuellen Ladezustand des Akkus zu überwachen. Weiterhin wurde auch eine Smartphonehalterung entwickelt, mit welcher sich das Smartphone sicher am Fahrzeug befestigen lässt. -->
 
-In addition to the Arduino further hardware is needed for the carduinodroid. The additional hardware ist used e.g. in order to control the engines and lights of the car or for monitoring the charge of the battery. Furthermore a smartphone mount was developed that allows the proper attachment of the smartphone onto the car.
+In addition to the Arduino further hardware is needed for the carduinodroid. The additional hardware is used e.g. in order to control the engines and lights of the car or for monitoring the charge of the battery. Furthermore a smartphone mount was developed that allows the proper attachment of the smartphone onto the car.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="300px" />
@@ -59,7 +59,7 @@ An important part of carduinodroid is the Android-Smartphone. It provides the tr
 ##Desktop
 
 <!--Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der Nutzer hat darüber die Möglichkeit das Fahrzeug mit der Tastatur oder per Gamepad zu steuern und das Live-Bild der Smartphone-Kamera so wie alle wichtigen Fahrzeugdaten (Batterie, Temperatur) zu beobachten.-->
-The userinterface for the carduinodroid is a desktop application. By its means the user can controll the car via the keyboard or a gamepad and see the camera video as well as all important data associated with the car.
+The user-interface for the carduinodroid is a desktop application. By its means the user can control the car via the keyboard or a game-pad and see the camera video as well as all important data associated with the car.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG" width="650px" />
