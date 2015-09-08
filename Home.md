@@ -15,12 +15,12 @@ Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeu
 </p>
 
 <!--Erfahren Sie in unserem Overview alles über CarduinoDroid!-->
-Get to know CarduinoDroid by having a look at our Overview!
+Get to know carduinodroid by having a look at our Overview!
 
 [>> Overview](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) 
 
 <!--Sie interessieren sich für das Projekt und möchten sich Ihren eigenen CarduinoDroid bauen? In unserem "How to start..." gelangen Sie Schritt für Schritt zu Ihrem CarduinoDroid.-->
-You are interested in the project and want to build your own CarduinoDroid? Our "How to start..." will help you create your CarduinoDroid step by step.
+You are interested in the project and want to build your own carduinodroid? Our "How to start..." will help you create your CarduinoDroid step by step.
 
 [>> How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
 
