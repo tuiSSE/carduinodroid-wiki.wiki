@@ -1,11 +1,11 @@
 <!--Arduino ist eine Open-Source-Entwicklungsplattform für eingebettete Systeme. Durch die einfache Handhabung und geringen Kosten ist Arduino mittlerweile weit verbreitet und besonders bei Neueinsteigern beliebt.-->
-Arduino is an opensource development platform for embedded systems. The simple handling an low costs made Arduino popular with newcomers worldwide.
+Arduino is an opensource development platform for embedded systems. The simple handling and low costs made Arduino popular with newcomers worldwide.
 
 <p align="center">
 <img src="http://arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg" width="400px" />
 </p>
 
-For CarDuinoDroid a Arduino Uno is used. It converts the commands received by the smartphone to electric signals and sends them to the actuators of the car (steering and engine). Correspondingly the Arduino evaluates the measurement values taken by the sensors and transmits the results to the smartphone.
+For carduinodroid a Arduino Uno is used. It converts the commands received by the smartphone to electric signals and sends them to the actuators of the car (steering and engine). Correspondingly the Arduino evaluates the measurement values taken by the sensors and transmits the results to the smartphone.
 You can find a guide on programming the Arduino here:
 
 <!--Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardUno) zum Einsatz. Dieser wandelt die vom Smartphone empfangenen Steuerbefehle in elektrische Signale um und gibt diese an die Aktoren des Fahrzeugs (Lenkung und Antrieb) weiter.
