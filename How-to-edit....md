@@ -1,5 +1,5 @@
 <!--Möchten Sie die Software Ihres CarduinoDroids nach Ihren eigenen Wünschen anpassen, modifizieren oder sich im Rahmen des CarduinoDroid-Projektes an der Weiterentwicklung beteiligen? Hier finden Sie einen schnellen Einstieg in das Projekt. Im Folgenden wird beschrieben, wie die einzelnen Teilprojekte der CarduinoDroid-Software in den entsprechenden Entwicklungsumgebungen eingebunden und compiliert werden können.-->
-Would you like to edit/upgrade the software according to your ideas or take part in the project? We provide the information needed for a quick start into the project here. On this page you find a description of how to integrate and compile all partial projects of the CarduinoDroid software in their specific IDE.
+Would you like to edit/upgrade the software according to your ideas or take part in the project? We provide the information needed for a quick start into the project here. On this page you find a description of how to integrate and compile all partial projects of the carduinodroid software in their specific IDE.
 
 ### 1. Arduino
 
@@ -15,10 +15,10 @@ Wichtig: Um fehlerfrei zu compilieren, wird die Arduino-IDE der Version 1.0.6 be
 ### 2. Android-App
 
 <!--Um Änderungen an der Android-App vorzunehmen, befolgen Sie diese Schritte:-->
-IN order to make changes on the Android-App, execute the following steps:
+In order to make changes on the Android-App, execute the following steps:
 
 2.1 Java JDK:
-* Make sure the Java Development Kit is installed on your PC. For CarduinoDroid you need at least version 7. You can find the current version [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+* Make sure the Java Development Kit is installed on your PC. For carduinodroid you need at least version 7. You can find the current version [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
 <!-- Stellen Sie sicher, dass auf Ihrem PC das Java Development Kit installiert ist. Für CarduinoDroid wird mindestens die Version 7 benötigt. Die aktuelle Version finden Sie [hier](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).-->
 
@@ -36,7 +36,7 @@ IN order to make changes on the Android-App, execute the following steps:
 </p>
 
 * After this the Wizard will ask you to download and install an Android API. Choose API version 10 (2.3.3) and add it to Android Studio.
-* If the Wizard doesn't ask you, you should go to Tools->Android->SDK Managerand make sure API version 10 is available. A detailed guide on installing SDK-packages is provided [here](https://developer.android.com/sdk/installing/adding-packages.html).
+* If the Wizard doesn't ask you, you should go to Tools->Android->SDK Manager and make sure API version 10 is available. A detailed guide on installing SDK-packages is provided [here](https://developer.android.com/sdk/installing/adding-packages.html).
 * You now can edit the code according to your ideas.
 
 
