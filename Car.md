@@ -2,18 +2,18 @@
 
 <!--Basis des CarduinoDroid ist ein handelsübliches Modellfahrzeug im Maßstab 1:10. Beim diesem Projekt wurde ein Carson Streetbreaker FD eingesetzt.
 Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines CarduinoDroids genutzt werden.-->
-CarDuinoDroid is based on a standard model car with the scale 1:10. In this project we used a Carson Streetbreaker FD. Other models with similar specifications can also be used to build a CarduinoDroid.
+Carduinodroid is based on a standard model car with the scale 1:10. In this project we used a Carson Streetbreaker FD. Other models with similar specifications can also be used to build a carduinodroid.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg" width="400px" />
 </p>
 
 <!--Wichtig: Bei der Wahl des Fahrzeuges ist darauf zu achten, dass es von einem DC-Motor angetrieben und durch einen Servo-Motor gelenkt wird, da die Motorsteuerung von CarduinoDroid nur mit dieser Konfiguration funktioniert!-->
-Caution: Choosing the car you have to make sure that it is operated by a DC-Motor an controlled by a servomotor, because the motorcontrol of the CarduinoDroid is only working with this configuration.
+Caution: Choosing the car you have to make sure that it is operated by a DC-Motor an controlled by a Servo-Motor, because the motorcontrol of the carduinodroid is only working with this configuration.
 
 [>> Manual](http://www.carson-modelsport.com/CommonFiles/Dickie-Tamiya/PDM_Products/Carson/500409002/500409002_manual.pdf)
 
-###Technical Details:
+###Technical details:
 * Engine: DC-Motor
 * Steering: Servo-Motor
 * Scale: 1:10
