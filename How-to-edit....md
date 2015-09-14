@@ -47,7 +47,7 @@ In order to make changes on the Android-App, execute the following steps:
 ### 3. Desktop
 
 3.1 Java JDK:
-* Make sure the Java Development Kit is installed on your PC. For CarduinoDroid you need at least version 7. You can find the current version [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+* Make sure the Java Development Kit is installed on your PC. For carduinodroid you need at least version 7. You can find the current version [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
 3.2 Install Eclipse:
 * Download "Eclipse IDE for Java Developers" in the current version [here](http://eclipse.org/downloads/). In this case no installation is required. Unpack the downloaded archive.
