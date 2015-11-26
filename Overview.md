@@ -42,7 +42,9 @@ Correspondingly the Arduino evaluates the measurement values taken by the sensor
 In addition to the Arduino further hardware is needed for the carduinodroid. The additional hardware is used e.g. in order to control the engines and lights of the car or for monitoring the charge of the battery. Furthermore a smartphone mount was developed that allows the proper attachment of the smartphone onto the car.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="300px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425860/57e56b6a-9458-11e5-9808-4ffaa26d4a55.jpg">
+</a>
 </p>
 <br><br>
 
