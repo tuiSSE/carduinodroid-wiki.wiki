@@ -11,7 +11,9 @@ Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeu
  
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614944/11425069/59bd24a6-9452-11e5-99a2-0b81a13d0bdb.jpg" width="650px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7453863/ed12d37c-f26d-11e4-8dc9-f0c33aed444b.JPG">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425069/59bd24a6-9452-11e5-99a2-0b81a13d0bdb.jpg">
+</a>
 </p>
 
 <!--Erfahren Sie in unserem Overview alles über CarduinoDroid!-->
