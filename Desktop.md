@@ -2,7 +2,9 @@
 The user-interface for the carduinocroid is a desktop application. By its means the user can control the car via the keyboard or a gamepad and see the live camera video as well as all important data associated with the car (battery, temperature).
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG" width="650px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11426079/ca8974a8-9459-11e5-9b19-78752f48f44f.png">
+</a>
 </p>
 
 <!--Das Fenster der Benutzeroberfläche ist in drei Bereiche unterteilt: Das Kamerabild, die Statusleiste und einen Bereich für Fahrzeuginformationen und Einstellungen.-->
