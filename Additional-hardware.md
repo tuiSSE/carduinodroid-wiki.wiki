@@ -68,11 +68,15 @@ In order to discharge the no-load currents 4 Schottky diodes are used. The Motor
 In order to determine the remaining capacity of the battery the Battery-Board was developed based on the [DS2745](http://datasheets.maximintegrated.com/en/ds/DS2745.pdf). Performing a voltage measurement using a high precision measuring resistor the current power consumption is quantified. Based on this value the remaining capacity of the battery can be approximated. The results are transmitted to the Arduino via I2C.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119965/0d2686c8-e20a-11e4-8fcb-627aa6711847.jpg" width="400px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7119965/0d2686c8-e20a-11e4-8fcb-627aa6711847.jpg">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11426678/0036c020-945e-11e5-89dd-8c20bb7757e6.jpg">
+</a>
 </p>
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119962/0d230a7a-e20a-11e4-8347-42c5d3763001.png" width="400px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7119962/0d230a7a-e20a-11e4-8347-42c5d3763001.png">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11426673/f8355c38-945d-11e5-8ff6-d313902f8e0c.png">
+</a>
 </p>
 <br>
 [>> CarduinoDroid-Hardware: BatteryManagement (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
