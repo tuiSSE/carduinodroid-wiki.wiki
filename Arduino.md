@@ -2,7 +2,9 @@
 Arduino is an opensource development platform for embedded systems. The simple handling and low costs made Arduino popular with newcomers worldwide.
 
 <p align="center">
-<img src="http://arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg" width="400px" />
+<a href="https://cloud.githubusercontent.com/assets/10614944/11425599/4ead6fea-9456-11e5-99df-a75909f59472.jpg">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425601/54e9ace8-9456-11e5-841c-eb54e8076d4b.jpg">
+</a>
 </p>
 
 For carduinodroid a Arduino Uno is used. It converts the commands received by the smartphone to electric signals and sends them to the actuators of the car (steering and engine). Correspondingly the Arduino evaluates the measurement values taken by the sensors and transmits the results to the smartphone.
