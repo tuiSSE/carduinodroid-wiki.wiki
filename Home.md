@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119966/0d274568-e20a-11e4-85ed-638b1de03e66.jpg" width="500px" />
+<img src="https://cloud.githubusercontent.com/assets/10614944/11424946/7facbbf0-9451-11e5-8e0e-6b986df80bb2.jpg" width="500px" />
 </p>
 Carduinodroid is a Drive-per-View-Vehicle developed as part of a project at Ilmenau University of Technology.
 As known from computer games the car can by controlled in cockpit perspective using a PC-Software.
