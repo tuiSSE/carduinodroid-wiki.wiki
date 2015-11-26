@@ -34,7 +34,13 @@ For this, may take a look at the following table about the Arduino-Pin-Mapping.
 |Arduino-Pin   |Eagle-Pin     |Description       |Connected to|
 |--------------|--------------|------------------|------------|
 |||||
-
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
 ### 2. Arduino
 
 <!--Nachdem der elektrische Aufbau abgeschlossen ist, folgt nun die Programmierung des Arduinos. In diesem Schritt wird die Arduino-Software mit Hilfe der Arduino IDE auf das Arduino-Board überspielt. Führen Sie die folgenden Schritte in der angegebenen Reihenfolge aus.-->
