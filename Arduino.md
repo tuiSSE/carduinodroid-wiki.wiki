@@ -7,7 +7,7 @@ Arduino is an opensource development platform for embedded systems. The simple h
 </a>
 </p>
 
-For carduinodroid a Arduino Uno is used. It converts the commands received by the smartphone to electric signals and sends them to the actuators of the car (steering and engine). Correspondingly the Arduino evaluates the measurement values taken by the sensors and transmits the results to the smartphone.
+For carduinodroid an Arduino Uno is used. It converts the commands received by the smartphone to electric signals and sends them to the actuators of the car (steering and engine). Correspondingly the Arduino evaluates the measurement values taken by the sensors and transmits the results to the smartphone.
 You can find a guide on programming the Arduino here:
 
 <!--Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardUno) zum Einsatz. Dieser wandelt die vom Smartphone empfangenen Steuerbefehle in elektrische Signale um und gibt diese an die Aktoren des Fahrzeugs (Lenkung und Antrieb) weiter.
