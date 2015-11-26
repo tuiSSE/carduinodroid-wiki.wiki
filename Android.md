@@ -2,7 +2,9 @@
 An important part of carduinodroid is the Android-Smartphone. It provides the transmission of sensor-data and camera-video to the PC and commands from the PC to the Arduino. Android version 3.2 or higher is required.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="150px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425951/e507112e-9458-11e5-9180-3292f3ddffc2.png">
+</a>
 </p>
 
 <!--Mit den folgenden Geräten wurde CarduinoDroid bereits erfolgreich getestet:-->
