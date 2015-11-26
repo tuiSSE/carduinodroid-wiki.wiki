@@ -31,20 +31,32 @@ Instead you can create the boards yourself based on the circuit diagrams.
 For this, may take a look at the following table about the Arduino-Pin-Mapping.
 
 
-|Arduino-Pin   |Eagle-Pin     |Description       |Connected to|
-|--------------|--------------|------------------|------------|
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+|Arduino-Pin|Eagle-Pin     |Description       |Connected to|
+|-----------|--------------|------------------|------------|
+|D0         ||||
+|D1         ||||
+|D2         ||||
+|D3~        ||||
+|D4         ||||
+|D5~        ||||
+|D6~        ||||
+|D7         ||||
+|D8         ||||
+|D9(~)      ||||
+|D10(~)     ||||
+|D11~       ||||
+|D12        ||||
+|D13        ||||
+|GND        ||||
+|A4 SDA     ||||
+|A5 SCL     ||||
+|Vin        ||||
+|GND        ||||
+|GND        ||||
+|5V         ||||
+|RESET      ||||
+
+
 ### 2. Arduino
 
 <!--Nachdem der elektrische Aufbau abgeschlossen ist, folgt nun die Programmierung des Arduinos. In diesem Schritt wird die Arduino-Software mit Hilfe der Arduino IDE auf das Arduino-Board überspielt. Führen Sie die folgenden Schritte in der angegebenen Reihenfolge aus.-->
