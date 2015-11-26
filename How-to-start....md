@@ -32,7 +32,8 @@ For this, may take a look at the following table about the Arduino-Pin-Mapping.
 
 
 |Arduino-Pin   |Eagle-Pin     |Description       |Connected to|
-
+|--------------|--------------|------------------|------------|
+|||||
 
 ### 2. Arduino
 
