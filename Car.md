@@ -5,7 +5,9 @@ Auch andere Modelle mit vergleichbaren Spezifikationen können zum Bau eines Car
 Carduinodroid is based on a standard model car with the scale 1:10. In this project we used a Carson Streetbreaker FD. Other models with similar specifications can also be used to build a carduinodroid.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg" width="400px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7180457/495a69ae-e442-11e4-9b6d-f93870212e2d.jpg">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425496/a8945e5c-9455-11e5-8156-c89e6afececa.jpg">
+</a>
 </p>
 
 <!--Wichtig: Bei der Wahl des Fahrzeuges ist darauf zu achten, dass es von einem DC-Motor angetrieben und durch einen Servo-Motor gelenkt wird, da die Motorsteuerung von CarduinoDroid nur mit dieser Konfiguration funktioniert!-->
