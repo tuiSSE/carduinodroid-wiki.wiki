@@ -17,7 +17,9 @@ The status bar displays comprehensive data about the status of the car battery, 
 The right area of the window is subdivided in three sections. The section "Car" shows information that is relevant during the driving of the car: distance measured by the ultrasonic sensors, current steering angle, current speed and GPS coordinates. Furthermore you can limit the steering angle and the maximum speed in this section as well as activate the lights and the horn or enable/disable the automatic braking function based on the ultrasonic sensors.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7453207/2e384820-f267-11e4-9fbc-bd76e25dcc44.PNG" width="650px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7453207/2e384820-f267-11e4-9fbc-bd76e25dcc44.PNG">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11426435/92e6fdc4-945c-11e5-85e8-e0796087e9e9.png">
+</a>
 </p>
 
 <!--Im Reiter "Einstellungen" wird die grundlegende Einrichtung des CarduinoDroid vorgenommen. Diese umfasst Verbindungs- und Kameraeinstellungen sowie die Auswahl eines Gamepads und der Sprache. Im dritten Reiter "Log" werden alle relevanten Ereignisse der Fahrt protokolliert.-->
