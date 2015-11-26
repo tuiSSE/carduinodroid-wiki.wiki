@@ -31,30 +31,28 @@ Instead you can create the boards yourself based on the circuit diagrams.
 For this, may take a look at the following table about the Arduino-Pin-Mapping.
 
 
-|Arduino-Pin|Eagle-Pin     |Description       |Connected to|
-|-----------|--------------|------------------|------------|
-|D0         ||||
-|D1         ||||
-|D2         ||||
-|D3~        ||||
-|D4         ||||
-|D5~        ||||
-|D6~        ||||
-|D7         ||||
-|D8         ||||
-|D9(~)      ||||
-|D10(~)     ||||
-|D11~       ||||
-|D12        ||||
-|D13        ||||
-|GND        ||||
-|A4 SDA     ||||
-|A5 SCL     ||||
-|Vin        ||||
-|GND        ||||
-|GND        ||||
-|5V         ||||
-|RESET      ||||
+|Arduino-Pin |Eagle-Pin |Description               |Connected to|
+|------------|----------|--------------------------|------------|
+|D2          |D0-7 3    |Direction-Input A2 and B2 |IC1 Input2; IC1 Input3|
+|D3~         |D0-7 4    |Enable motor              |IC1 EnableA; IC1 Enable B|
+|D4          |D0-7 5    |Trigger US-Sensor1        |USSENSOR1 3|
+|D5~         |D0-7 6    |Servo signal              |SERVO 3|
+|D6~         |D0-7 7    |Trigger US-Sensor2        |USSENSOR2 3|
+|D7          |D0-7 8    |Echo US-Sensor 1          |USSENSOR1 4|
+|D8          |D8-13 1   |Echo US-Sensor 2          |USSENSOR2 4|
+|D9(~)       |D8-13 2   |Direction-Input A1 and B1 |IC1 Input1; IC1 Input4|
+|D10(~)      |D8-13 3   |LED red                   |LEDs 1|
+|D11~        |D8-13 4   |Enable lights             |LIGHT3|
+|D12         |D8-13 5   |LED green                 |LEDs 2|
+|D13         |D8-13 6   |LED yellow                |LEDs 3|
+|GND         |D8-13 7   |GND                       |see schematics|
+|A4 SDA      |Analog 5  |I2C SDA                   |I2C1 1;I2C2 1|
+|A5 SCL      |Analog 6  |I2C SCL                   |I2C1 2;I2C2 2 |
+|Vin         |Power 1   |Power supply 9,6V         |LIGHT1; IC1 VS|
+|GND         |Power 2   |GND                       |see schematics|
+|GND         |Power 3   |GND                       |see schematics|
+|5V          |Power 4   |Power supply 5V           |USSENSOR1 2; USSENSOR2 2; IC1 VCC; SERVO 2|
+|RESET       |Power 6   |Arduino reset             |RESET 4|
 
 
 ### 2. Arduino
