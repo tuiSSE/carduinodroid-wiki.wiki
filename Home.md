@@ -1,7 +1,6 @@
 <p align="center">
 <a href="http://meta.stackoverflow.com/users/44330/jason-s">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119966/0d274568-e20a-11e4-85ed-638b1de03e66.jpg" 
-width="500px" />
+   <img src="http://www.gravatar.com/avatar/dd5a7ef1476fb01998a215b1642dfd07?s=128&d=identicon&r=PG">
 </a>
 </p>
 Carduinodroid is a Drive-per-View-Vehicle developed as part of a project at Ilmenau University of Technology.
