@@ -21,7 +21,9 @@ Carduinodroid is based on a standard model car with the scale 1:10. In this proj
 Arduino is an opensource development platform for embedded systems. The simple handling and low costs made Arduino popular with newcomers worldwide.
 
 <p align="center">
-<img src="http://arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg" width="400px" />
+<a href="https://cloud.githubusercontent.com/assets/10614944/11425599/4ead6fea-9456-11e5-99df-a75909f59472.jpg">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425601/54e9ace8-9456-11e5-841c-eb54e8076d4b.jpg">
+</a>
 </p>
 
 <!--Im CarduinoDroid kommt ein [Arduino Uno](http://arduino.cc/en/Main/ArduinoBoardUno) zum Einsatz. Dieser wandelt die vom Smartphone empfangenen Steuerbefehle in elektrische Signale um und gibt diese an die Aktoren des Fahrzeugs (Lenkung und Antrieb) weiter.
