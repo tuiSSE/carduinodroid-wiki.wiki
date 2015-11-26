@@ -106,7 +106,9 @@ Caution: Make sure that the option "unknown sources" is activated on your Androi
 If it is working you should see the following screen:
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png" width="200px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425951/e507112e-9458-11e5-9180-3292f3ddffc2.png">
+</a>
 </p>
 
 ### 4. Desktop
@@ -138,8 +140,12 @@ Caution: Execute the software while it is in the project directory, or else some
 If the software started successfully you will see the following user interface:
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG" width="650px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11426079/ca8974a8-9459-11e5-9b19-78752f48f44f.png">
+</a>
 </p>
+
+
 
 ### 5. Startup
 
