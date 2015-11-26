@@ -28,7 +28,10 @@ These are the files you need:
 
 <!--Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand erstellt werden.-->
 Instead you can create the boards yourself based on the circuit diagrams.
+For this, may take a look at the following table about the Arduino-Pin-Mapping.
 
+
+|Arduino-Pin   |Eagle-Pin     |Description       |Connected to|
 
 
 ### 2. Arduino
