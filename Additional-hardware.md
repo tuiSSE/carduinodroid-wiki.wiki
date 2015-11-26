@@ -49,15 +49,17 @@ The Motor-Board is based on the Motordriver-IC [L298N](http://www.st.com/web/en/
 In order to discharge the no-load currents 4 Schottky diodes are used. The Motor-Board allows to provide the Engine with up to 3 Ampere.
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg" width="400px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11426566/523f96fe-945d-11e5-82ad-84368ee27921.jpg">
+</a>
 </p>
 
 
 <p align="center">
-<img src="https://cloud.githubusercontent.com/assets/10614973/7119968/0d380704-e20a-11e4-844f-22a9943b451c.png" width="400px" />
+<a href="https://cloud.githubusercontent.com/assets/10614973/7119968/0d380704-e20a-11e4-844f-22a9943b451c.png">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11426571/59640bfe-945d-11e5-8567-b6788b514740.png">
+</a>
 </p>
-<br>
-
 [>> CarduinoDroid-Hardware: Motor-Board (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Motorsteuerung)
 
 ## Battery-Board
