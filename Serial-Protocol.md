@@ -70,7 +70,7 @@ Format of the Datablock in bytes:
 | -----     | -----        | ---:      | --: | --: | --: | --: | --: | --: | --: |
 | speed     | -127:127     | d7 = sign | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
 | steer     | -127:127     | d7 = sign | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
-| status    | 1: on; 0 off | 0         | r6  | d5  | d4  | r3  | r2  | d1  | d0  |
+| status    | 1: on; 0 off | 0         | _r6_  | d5  | d4  | _r3_  | _r2_  | d1  | d0  |
 
 ### speed
 values are in the following range from the maximum speed:
@@ -89,14 +89,17 @@ values are in the following range from the maximum steer angle:
 ### status
 there are the following status bits:
 
-| # | name | value | description |
-| --- | ---  | ----- | ----------- |
-| d5 | failsafeStop    | 1 | carduinodroid **stops** after it does not receive serial frames |
-|    | failsafeStop    | 0 | carduinodroid repeats its last command even if there are no new commands incomming (**unsafe**) |
-| d4 | resetAccCurrent | 1 | **resets** the accumulated current counter |
-|    | resetAccCurrent | 0 | accumulates the current |
-| d1 | frontLight      | 1 | turn **ON** front light |
-|    | frontLight      | 0 | turn **OFF** front light |
-| d0 | statusLED       | 1 | turn **ON** status LED |
-|    | statusLED       | 0 | turn **OFF** status LED |
-
+| #    | name | value | description |
+| ---  | ---  | ----- | ----------- |
+| _b7_ |                 | 0 | always 0 |
+| _r6_ |                 | r | reserved |
+| d5   | failsafeStop    | 1 | carduinodroid **stops** after it does not receive serial frames |
+|      | failsafeStop    | 0 | carduinodroid repeats its last command even if there are no new commands incomming (**unsafe**) |
+| d4   | resetAccCurrent | 1 | **resets** the accumulated current counter |
+|      | resetAccCurrent | 0 | accumulates the current |
+| _r3_ |                 | r | reserved |
+| _r2_ |                 | r | reserved |
+| d1   | frontLight      | 1 | turn **ON** front light |
+|      | frontLight      | 0 | turn **OFF** front light |
+| d0   | statusLED       | 1 | turn **ON** status LED |
+|      | statusLED       | 0 | turn **OFF** status LED |
