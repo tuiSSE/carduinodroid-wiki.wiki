@@ -6,6 +6,8 @@ Would you like to edit/upgrade the software according to your ideas or take part
 In order to make changes in the Arduino code, you just have to install the Arduino-IDE and open the project file. After editing you can compile and transmit the code by simply clicking the "Upload"-Button.
 The exact procedure is described in [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino).
 
+The serial communication protocol between Arduino and Android App is documented under [[Serial-Protocol]].
+
 Caution: For a successful compilation Arduino-IDE version 1.0.6 is required!
 <!--Um Änderungen am Ardoino-Code vorzunehmen, müssen Sie lediglich die Arduino-IDE installieren und darin die entsprechende Projektdatei öffnen. Nach dem Bearbeiten lässt sich der Code mit einem Klick auf den "Upload"-Button übersetzen und direkt auf den Arduino überspielen. Das genaue Vorgehen wurde bereits im [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino) beschrieben.
 
