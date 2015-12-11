@@ -16,7 +16,7 @@ The following format of bits is used:
 | --------- | ----------- |
 | 1 | always 1 |
 | 0 | always 0 |
-| r | reserved |
+| r | reserved, sender should write 0 and receiver should not use it |
 | s,v,l,d,c,p | value of the field |
 
 ### Start
@@ -64,11 +64,11 @@ Format of the Datablock in bytes:
 | speed | steer | status |
 | ----- | ----- | ------ |
 
-| DataBlock | range      | b7   | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
-| -----     | -----      | ---: | --: | --: | --: | --: | --: | --: | --: |
-| speed     | -127:127   | sign | d   | d   | d   | d   | d   | d   | d   |
-| steer     | -127:127   | sign | d   | d   | d   | d   | d   | d   | d   |
-| status    | 1: on; 0 off   | failsafeStop | resetAccCurrent | r | r | r | r | frontLight | statusLED |
+| DataBlock | range        | b7   | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
+| -----     | -----        | ---: | --: | --: | --: | --: | --: | --: | --: |
+| speed     | -127:127     | sign | d   | d   | d   | d   | d   | d   | d   |
+| steer     | -127:127     | sign | d   | d   | d   | d   | d   | d   | d   |
+| status    | 1: on; 0 off | 0 | r | failsafeStop | resetAccCurrent  | r | r | frontLight | statusLED |
 
 ### speed
 values are in the following range from the maximum speed:
