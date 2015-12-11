@@ -70,7 +70,7 @@ Format of the Datablock in bytes:
 | -----     | -----        | ---:      | --: | --: | --: | --: | --: | --: | --: |
 | speed     | -127:127     | d7 = sign | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
 | steer     | -127:127     | d7 = sign | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
-| status    | 1: on; 0 off | 0         | r6  | d5  | d3  | r3  | r2  | d1  | d0  |
+| status    | 1: on; 0 off | 0         | r6  | d5  | d4  | r3  | r2  | d1  | d0  |
 
 ### speed
 values are in the following range from the maximum speed:
