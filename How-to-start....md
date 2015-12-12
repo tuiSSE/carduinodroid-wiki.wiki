@@ -7,7 +7,7 @@ This page shows you how to build your own carduinodroid and put it into operatio
 <!--Beginnen sollten Sie mit dem elektrischen Aufbau des CarduinoDroid. Hierfür benötigen Sie ein Modellfahrzeug Ihrer Wahl (siehe Spezifikationen: [Modellfahrzeug](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)), einen Arduino Uno, zwei ([HC-SR04 Ultraschall-Module](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) und die spezielle Zusatzhardware.-->
 
 The electrical setup of the carduinodroid should be the start. For this you need a model car of your choice (see specifications: [Car](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)), a Arduino Uno, two
-([HC-SR04 Ultrasonic-Modules](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) and the additional hardware.
+([HC-SR04 Ultrasonic-Modules](http://www.amazon.de/Ultraschall-HC-SR04-Abstand-Messung-Wandler/dp/B00BIZQWYE))) and the [[additional hardware|Additional-Hardware]].
 
 <!--Die Platinen der Zusatzhardware wurden mit CadSoft EAGLE entworfen. <br>
 Die neueste Version der Software finden Sie hier: [Eagle Download-Page](http://www.cadsoft.de/download-eagle/).
