@@ -129,12 +129,12 @@ The length of the message is 10 bytes.
 
 ### current
 
-Current current flow in 0.1 mA resolution.
+Current current flow in 0.1mA resolution.
 The value 128 can not be transmitted. 127 is transmitted instead.
 
 ### absolute capacity
 
-Absolute battery capacity in 1 mAh resolution.
+Absolute battery capacity in 1mAh resolution.
 The value 128 can not be transmitted. 127 is transmitted instead.
 
 ### relative capacity
@@ -144,23 +144,23 @@ Bit r7 is reserved. Values should be between 0-100.
 
 ### voltage
 
-Current voltage with 0.1 V resolution.
+Current voltage with 0.1V resolution.
 The value 128 can not be transmitted. 127 is transmitted instead.
 
 ### temperature
 
-Current temperature measured by the DS2745 chip with a 0.5*C resolution.
+Current temperature measured by the DS2745 chip with a 0.5°C resolution.
 The value 128 can not be transmitted. 127 is transmitted instead.
 
 ### distance front
 
-Distance measured to the next obstacle in front of the carduinodroid via ultrasound sensor with 1 cm resolution.
+Distance measured to the next obstacle in front of the carduinodroid via ultrasound sensor with 1cm resolution.
 The value 128 can not be transmitted. 127 is transmitted instead.
 If the distance is 0 or >254 cm a value of 255 is transmitted.
 
 
 ### distance back
 
-Distance measured to the next obstacle in back of the carduinodroid via ultrasound sensor with 1 cm resolution.
+Distance measured to the next obstacle in back of the carduinodroid via ultrasound sensor with 1cm resolution.
 The value 128 can not be transmitted. 127 is transmitted instead.
 If the distance is 0 or >254 cm a value of 255 is transmitted.
