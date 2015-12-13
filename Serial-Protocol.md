@@ -6,7 +6,7 @@ The serial protocol defines the communication between the Arduino and the Androi
 
 | Start | Version+Length | DataBlock | Check |
 | ----- | -------------- | --------- | ----- |
-| 0x10  | 0x2n           |           |       |
+| 0x10  | 0x2n           | n bytes of data | 1 check byte |
 
 ## Format
 
@@ -66,11 +66,14 @@ Format of the Datablock in bytes:
 | speed | steer | status |
 | ----- | ----- | ------ |
 
+The length of the DataBlock is 3 bytes.
+The length of the message is 6 bytes.
+
 | DataBlock | range        | b7        | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
 | -----     | -----        | ---:      | --: | --: | --: | --: | --: | --: | --: |
 | speed     | -127:127     | d7 = sign | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
 | steer     | -127:127     | d7 = sign | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
-| status    | 1: on; 0 off | 0         | _r6_  | d5  | d4  | _r3_  | _r2_  | d1  | d0  |
+| status    | 1: on; 0 off | 0         | _r6_| d5  | d4  | _r3_| _r2_| d1  | d0  |
 
 ### speed
 values are in the following range from the maximum speed:
@@ -87,7 +90,7 @@ values are in the following range from the maximum steer angle:
 | -127 | -127:-1 | 0 | 1:127 | 127 | -128 |
 
 ### status
-there are the following status bits:
+the following status bits are used:
 
 | #    | name | value | description |
 | ---  | ---  | ----- | ----------- |
@@ -95,7 +98,7 @@ there are the following status bits:
 | _r6_ |                 | r | reserved |
 | d5   | failsafeStop    | 1 | carduinodroid **stops** after it does not receive serial frames |
 |      | failsafeStop    | 0 | carduinodroid repeats its last command even if there are no new commands incomming (**unsafe**) |
-| d4   | resetAccCurrent | 1 | **resets** the accumulated current counter |
+| d4   | resetAccCurrent | 1 | **resets** the accumulated current counter (it is done automatically at the arduino startup) |
 |      | resetAccCurrent | 0 | accumulates the current |
 | _r3_ |                 | r | reserved |
 | _r2_ |                 | r | reserved |
@@ -103,3 +106,61 @@ there are the following status bits:
 |      | frontLight      | 0 | turn **OFF** front light |
 | d0   | statusLED       | 1 | turn **ON** status LED |
 |      | statusLED       | 0 | turn **OFF** status LED |
+
+## DataBlock: Arduino -> Android App
+
+Format of the Datablock in bytes:
+
+| current| absolute capacity | relative capacity | temperature | voltage | distance front | distance back |
+| ----- | ----- | ------ | ----- | ----- | ------ | ------ |
+
+The length of the DataBlock is 7.
+The length of the message is 10 bytes.
+
+| DataBlock          | range        | b7  | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
+| -----              | -----        | --: | --: | --: | --: | --: | --: | --: | --: |
+| current            | 0:255 \ 128  | d7  | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
+| absolute capacity  | 0:255 \ 128  | d7  | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
+| relative capacity  | 0:100        |_r7_ | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
+| temperature        | 0:255 \ 128  | d7  | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
+| voltage            | 0:255 \ 128  | d7  | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
+| distance front     | 0:255 \ 128  | d7  | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
+| distance back      | 0:255 \ 128  | d7  | d6  | d5  | d4  | d3  | d2  | d1  | d0  |
+
+### current
+
+Current current flow in 0.1 mA resolution.
+The value 128 can not be transmitted. 127 is transmitted instead.
+
+### absolute capacity
+
+Absolute battery capacity in 1 mAh resolution.
+The value 128 can not be transmitted. 127 is transmitted instead.
+
+### relative capacity
+
+Relative battery capacity in %.
+Bit r7 is reserved. Values should be between 0-100.
+
+### voltage
+
+Current voltage with 0.1 V resolution.
+The value 128 can not be transmitted. 127 is transmitted instead.
+
+### temperature
+
+Current temperature measured by the DS2745 chip with a 0.5*C resolution.
+The value 128 can not be transmitted. 127 is transmitted instead.
+
+### distance front
+
+Distance measured to the next obstacle in front of the carduinodroid via ultrasound sensor with 1 cm resolution.
+The value 128 can not be transmitted. 127 is transmitted instead.
+If the distance is 0 or >254 cm a value of 255 is transmitted.
+
+
+### distance back
+
+Distance measured to the next obstacle in back of the carduinodroid via ultrasound sensor with 1 cm resolution.
+The value 128 can not be transmitted. 127 is transmitted instead.
+If the distance is 0 or >254 cm a value of 255 is transmitted.
