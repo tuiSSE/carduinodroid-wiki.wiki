@@ -6,7 +6,7 @@ The serial protocol defines the communication between the Arduino and the Androi
 
 | Start | Version+Length | DataBlock | Check |
 | ----- | -------------- | --------- | ----- |
-| 0x10  | 0x2n           | n bytes of data | 1 check byte |
+| 0x80  | 0x2n           | n bytes of data | 1 check byte |
 
 ## Format
 
@@ -20,7 +20,7 @@ The following format of bits is used:
 | s,v,l,d,c,p | value of the field |
 
 ### Start
-The Start byte is byte 0x10, or -128 in decimal. All the other bytes must not be 0x10, or a new Start of Frame is detected.
+The Start byte is byte 0x80, or -128 in decimal. All the other bytes must not be 0x80, or a new Start of Frame is detected.
 
 | Bit   | b7  | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
 | ----- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,8 +40,8 @@ The current length of DataBlock to the Arduino is 3, to the Android App 8.
 |       | 0   | v2  | v1  | v0  | l3  | l2  | l1  | l0  |
 
 ### DataBlock
-There are Length n bytes of data in a frame. 
-The sender needs to make sure a data byte does not contain a Start byte 0x10.
+There are Length n bytes of data in a frame.
+The sender needs to make sure a data byte does not contain a Start byte 0x80.
 
 | Bit   | b7  | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
 | ----- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,12 +52,12 @@ The check byte is calculated by the sender and checked by a receiver.
 To get the value of the check byte every byte sent in this frame is xored. 
 Bit 7 is the even parity of bits b6 to b0 of the check value.
 
-c6:0 = Start XOR Value+Length XOR Data1 XOR ... XOR DataN
-p0   = even parity of Check c6:c0
+* c6:0 = Start XOR Value+Length XOR Data1 XOR ... XOR DataN
+* p0   = even parity of Check c6:c0
 
 | Bit   | b7  | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
 | ----- | --- | --- | --- | --- | --- | --- | --- | --- |
-|       | p0  | c6  | c5  | c3  | c3  | c2  | c1  | c0  |
+|       | p7  | c6  | c5  | c3  | c3  | c2  | c1  | c0  |
 
 ## DataBlock: Android App -> Arduino
 
