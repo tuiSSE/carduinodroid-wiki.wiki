@@ -53,7 +53,7 @@ To get the value of the check byte every byte sent in this frame is xored.
 Bit 7 is the even parity of bits b6 to b0 of the check value.
 
 * c6:0 = Start XOR Value+Length XOR Data1 XOR ... XOR DataN
-* p0   = even parity of Check c6:c0
+* p7   = even parity of Check c6:c0
 
 | Bit   | b7  | b6  | b5  | b4  | b3  | b2  | b1  | b0  |
 | ----- | --- | --- | --- | --- | --- | --- | --- | --- |
