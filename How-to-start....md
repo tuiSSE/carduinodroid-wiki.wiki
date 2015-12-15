@@ -151,7 +151,7 @@ Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht
 Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche:-->
 
 Caution: You need Java on your PC in order to execute the desktop-software. <br>
-You can find the current version here: [Java-Download](https://www.java.com/de/download/).
+You can find the current version here: [Java-download](https://www.java.com/de/download/).
 
 4.1 Download the Desktop-application: [Desktop-software (Repository)](https://github.com/tuiSSE/carduinodroid-desktop)
 
