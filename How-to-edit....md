@@ -3,7 +3,7 @@ Would you like to edit/upgrade the software according to your ideas or take part
 
 ### 1. Arduino
 
-In order to make changes in the Arduino code, you just have to install the Arduino-IDE and open the project file. After editing you can compile and transmit the code by simply clicking the "Upload"-Button.
+In order to make changes in the Arduino code, you just have to install the Arduino-IDE and open the project file. After editing you can compile and transmit the code by simply clicking the "Upload"-button.
 The exact procedure is described in [How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...#2-arduino).
 
 The serial communication protocol between Arduino and Android App is documented under [[Serial-Protocol]].
@@ -59,7 +59,7 @@ In order to make changes on the Android-App, execute the following steps:
 * After starting choose a workspace.
 
 3.4 Import project:
-* Click on File->Import to open the Import window.
+* Click on File->Import to open the import window.
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7352136/1efe5712-ed0a-11e4-8590-4aeb901261ce.PNG"/>
