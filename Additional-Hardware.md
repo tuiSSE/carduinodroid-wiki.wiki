@@ -45,8 +45,8 @@ Alternativ können anhand der vorhandenen Schaltpläne auch Platinen per Hand er
 ## Motor-Board
 
 <!--Das Motor-Board basiert auf dem Motortreiber-IC [L298N](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000240.pdf) der Firma STMicroelectronics. Um die Leerlaufströme des Motors abzuleiten werden 4 Schottky-Dioden verwendet. Durch das Motor-Board kann der Antriebsmotor mit bis zu 3 Ampere versorgt werden.-->
-The Motor-Board is based on the Motordriver-IC [L298N](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000240.pdf) by STMicroelectronics.
-In order to discharge the no-load currents 4 Schottky diodes are used. The Motor-Board allows to provide the Engine with up to 3 Ampere.
+The motor-board is based on the motordriver-IC [L298N](http://www.st.com/web/en/resource/technical/document/datasheet/CD00000240.pdf) by STMicroelectronics.
+In order to discharge the no-load currents 4 Schottky-diodes are used. The motor-board allows to provide the engine with up to 3 ampere.
 
 <p align="center">
 <a href="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg">
@@ -79,4 +79,4 @@ In order to determine the remaining capacity of the battery the battery-board wa
 </a>
 </p>
 <br>
-[>> CarduinoDroid-Hardware: BatteryManagement (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
+[>> carduinodroid-hardware: BatteryManagement (Repository)](https://github.com/tuiSSE/carduinodroid-hardware/tree/master/Battery_Management)
