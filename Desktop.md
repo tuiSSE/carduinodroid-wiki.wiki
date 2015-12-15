@@ -1,5 +1,5 @@
 <!--Die Benutzerschnittstelle zum CarDuinoDroid bildet die Desktop-Applikation. Der Nutzer hat darüber die Möglichkeit das Fahrzeug mit der Tastatur oder per Gamepad zu steuern und das Live-Bild der Smartphone-Kamera so wie alle wichtigen Fahrzeugdaten (Batterie, Temperatur) zu beobachten.-->
-The user-interface for the carduinocroid is a desktop application. By its means the user can control the car via the keyboard or a gamepad and see the live camera video as well as all important data associated with the car (battery, temperature).
+The user-interface for the carduinocroid is a desktop-application. By its means the user can control the car via the keyboard or a gamepad and see the live camera video as well as all important data associated with the car (battery, temperature).
 
 <p align="center">
 <a href="https://cloud.githubusercontent.com/assets/10614973/7453208/2e3987a8-f267-11e4-9055-d0a62a7953d0.PNG">
@@ -8,10 +8,10 @@ The user-interface for the carduinocroid is a desktop application. By its means 
 </p>
 
 <!--Das Fenster der Benutzeroberfläche ist in drei Bereiche unterteilt: Das Kamerabild, die Statusleiste und einen Bereich für Fahrzeuginformationen und Einstellungen.-->
-The window of the graphical user interface is divided in three areas: Camera video, status bar and a section for car information and properties. 
+The window of the graphical user interface is divided in three areas: camera video, status bar and a section for car information and properties. 
 
 <!--Die Statusleiste zeigt umfassende Informationen über den Zustand der Fahrzeugbatterie, die Restkapazität des Smartphoneakkus, die Temperatur des Motortreiber-ICs und den Verbindungsstatus zwischen den einzelnen Teilkomponenten von CarduinoDroid. Genauere Informationen erhält man über die entsprechenden Tooltips.-->
-The status bar displays comprehensive data about the status of the car battery, the remaining capacity of the smartphone battery, the temperature of the Motor-Driver-IC and the connection status between the parts of the carduinodroid. More detailed information is shown in the tooltips.
+The status bar displays comprehensive data about the status of the car battery, the remaining capacity of the smartphone battery, the temperature of the motor-driver-IC and the connection status between the parts of the carduinodroid. More detailed information is shown in the tooltips.
 
 <!--Der rechte Bereich des Fensters ist in drei Reiter unterteilt. Der Reiter "Auto" zeigt alle für die Fahrt relevanten Informationen: Distanzanzeige der Ultraschallsensoren, aktueller Lenkwinkel, aktuelle Geschwindigkeit und GPS-Koordinaten. Weiterhin lassen sich über die Schaltflächen im "Auto"-Reiter der Lenkwinkel und die Maximalgeschwindigkeit begrenzen, die Hupe oder das Licht betätigen oder die automatische Stopp-Funktion auf Grundlage der Ultraschallsensoren aktivieren/deaktivieren.-->
 The right area of the window is subdivided in three sections. The section "Car" shows information that is relevant during the driving of the car: distance measured by the ultrasonic sensors, current steering angle, current speed and GPS coordinates. Furthermore you can limit the steering angle and the maximum speed in this section as well as activate the lights and the horn or enable/disable the automatic braking function based on the ultrasonic sensors.
