@@ -1,9 +1,9 @@
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614973/7119966/0d274568-e20a-11e4-85ed-638b1de03e66.jpg" width="500px" />
 </p>
-Carduinodroid is a Drive-per-View-Vehicle developed as part of a project at Ilmenau University of Technology.
-As known from computer games the car can by controlled in cockpit perspective using a PC-Software.
-This is possible due to the combination of a standard model car, an Arduino-Microcontroller-Board and an Android-Smartphone.
+Carduinodroid is a first-person-view-vehicle developed as part of a project at Ilmenau University of Technology.
+As known from computer games the car can by controlled in cockpit perspective using a PC-software.
+This is possible due to the combination of a standard model car, an Arduino-microcontroller-board and an Android-smartphone.
 
 <!--CarduinoDroid ist ein Drive-per-View-Fahrzeug, das im Rahmen eines Projektes an der Technischen Universität Ilmenau entstanden ist.
 Ähnlich wie bei einem Videospiel lässt sich das Fahrzeug mittels einer PC-Software aus der Cockpit-Perspektive steuern.
