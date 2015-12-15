@@ -62,7 +62,7 @@ An important part of carduinodroid is the Android-smartphone. It provides the tr
 </a>
 </p>
 
-[>> Information about Android-Smartphone](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
+[>> Information about Android-smartphone](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android)<br>
 
 ##Desktop
 
@@ -75,4 +75,4 @@ The user-interface for the carduinodroid is a desktop application. By its means 
 </a>
 </p>
 
-[>> Information about the Desktop-Application](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop)
+[>> Information about the desktop-application](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Desktop)
