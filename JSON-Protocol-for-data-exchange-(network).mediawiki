@@ -7,22 +7,21 @@ It is necessary to create seperate JSON Protocols for both directions: from Andr
 In the current version of network communication there is no uniform protocol. For this reason JSON is introduced. Generally camera resolution, vibration, car and phone information are transmitted without a standard.
 
 {
-:"data type" : "____"
-:"vibration" : "____"
-:"carinformation" : [
-::"MobileAvailable" : "____"
-::"WLANAvailable" : "____"
-::"MobileActive" : "____"
-::"WLANActive" : "____"
-::"GPSData" : "____"
-:]<br />
-:"hardwareinformation" : [<br />
-::
-]<br />
+:"DataType":"____"
+:"Vibration":"____"
+:"HardwareInformation":[
+::"MobileAvailable":"____"
+::"WLANAvailable":"____"
+::"MobileActive":"____"
+::"WLANActive":"____"
+::"GPSData":"____"]
+:"CarInformation":[
+::"CarCurrent":"____"
+::"BatteryAbsolute":"____"
+::"BatteryProcentual":"____"
+::"CarVoltage":"____"
+::"CarTemperature":"____"
+::"UltraSonicFront":"____"
+::"UltraSonicBack":"____"]
+:"CameraResolutions":"____"
 }
-
-Dieser Text <tab to=t1 align=left>beginnt unmittelbar hinter Tabulatorposition t1.
-  <tab to=t1 align=center>Dieser Text wird zentriert um t1 ausgerichtet.
-  <tab align=right>Dieser Text wird am rechten Rand des Anzeigefensters ausgerichtet.
-  DM <tab to=t1 align=decimal>99,80 (das Komma steht genau an t1).
-   
