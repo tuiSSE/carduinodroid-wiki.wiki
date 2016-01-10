@@ -1,8 +1,8 @@
-# JSON Protocol Version 1
+== JSON Protocol Version 1 ==
 
 It is necessary to create seperate JSON Protocols for both directions: from Android App to the PC and back because there are different settings and information in both directions.
 
-## JSON Android to PC
+=== JSON Android to PC ===
 
 In the current version of network communication there is no uniform protocol. For this reason JSON is introduced. Generally camera resolution, vibration, car and phone information are transmitted without a standard.
 
@@ -24,4 +24,23 @@ In the current version of network communication there is no uniform protocol. Fo
 ::"UltraSonicFront":"____"
 ::"UltraSonicBack":"____"]
 :"CameraResolutions":"____"
+}
+
+=== JSON PC to Android ===
+
+{
+:"DataType":"____"
+:"CarControl":[
+::"CarSpeed":"____"
+::"CarDrivingDir":"____"
+::"CarSteerAngle":"____"
+::"CarSteerDir":"____"]
+:"CameraInformation":[
+::"FrontBackCamera":"____"
+::"Resolution":"____"
+::"CameraLight":"____"
+::"CameraQuality":"____"]
+:"SoundOption":[
+::"PlaySound":"____"
+::"RecordSound":"____"]
 }
