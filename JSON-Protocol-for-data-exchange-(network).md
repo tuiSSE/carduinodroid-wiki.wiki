@@ -7,3 +7,4 @@ It is necessary to create seperate JSON Protocols for both directions: from Andr
 In the current version of network communication there is no uniform protocol. For this reason JSON is introduced. Generally camera resolution, vibration, car and phone information are transmitted without a standard.
 
 {
+: "data type" : "____"
