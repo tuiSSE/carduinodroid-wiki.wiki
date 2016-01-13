@@ -9,5 +9,5 @@
 * [Car](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Car)<br>
 * [Requirements](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Requirements)<br>
 * [Serial Protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Serial-Protocol)<br>
-* [IP Protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON)<br>
+* [IP Protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON))<br>
 * [Arduino Sketch](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino-Sketch)<br>
