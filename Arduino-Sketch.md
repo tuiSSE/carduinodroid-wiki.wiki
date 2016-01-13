@@ -10,7 +10,7 @@ The Arduino sketch is divided in several parts:
 
 ## carduinodroid_android.ino
 
-The carduinodroid_android.ino is the main sketch. Here the standard Arduino setup() and loop() functions are implemented. The classes "Car" and "DS2745" are initialized and used within the main sketch. The serial communication is currently done in the main sketch. The 3 lights on the light PCB are controlled by the main sketch. The following table lists the states of the carduinodroid indicated by the LEDs.
+The carduinodroid_android.ino is the main sketch. Here the standard Arduino setup() and loop() functions are implemented. The classes "Car" and "DS2745" are initialized and utilized within the main sketch. The serial communication is currently done in the main sketch. The 3 lights on the light PCB are controlled by the main sketch. The following table lists the states of the carduinodroid indicated by the LEDs.
 
 | #   | color  | name       | state    | description |
 | --- | -----  | ----       | -----    | ----------- |
@@ -23,7 +23,7 @@ The carduinodroid_android.ino is the main sketch. Here the standard Arduino setu
 
 ## car.h
 
-The class Car is defined in this file. Car wraps all functionality to steer and drive the carduionodroid. It also controls the front leds and implements the failsafeStop mode. The main public function are:
+The class Car is defined in this file. Car wraps all functionality to steer and drive the carduionodroid. It also controls the front LEDs and implements the failsafeStop mode. The main public function are:
 
 | function      | description |
 | --------      | ----------- |
