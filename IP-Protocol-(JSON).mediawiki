@@ -1,0 +1,82 @@
+= IP Protocol (JSON) Version 2 =
+
+It is necessary to create several JSON packets for both directions.
+First the general frame layout is described. Based on this layout all JSON strings are composed.
+Later the different frame types are described in detail.
+
+The frames are divided in two sections:
+From on-board Android device (Transceiver Mobile) to remote device (PC or remote mobile):
+* frame names
+* ..
+From Remote device (PC or remote mobile) to on-board Android device (transceiver mobile):
+* frame names
+* ..
+
+=== General frame layout ===
+
+general information every frame should send:
+* version number
+* frame name
+* direction identifier
+
+
+== From onboard Android device (Transceiver Mobile) to remote device (PC or remote mobile) ==
+
+=== frame name ===
+description what why this frame is introduced (data send purpose)
+
+== From Remote device (PC or remote mobile) to onboard Android device (transceiver mobile) ==
+
+=== frame name ===
+description what why this frame is introduced (data send purpose)
+
+
+
+
+
+
+
+
+
+=== JSON Android to PC ===
+
+In the current version of network communication there is no uniform protocol. For this reason JSON is introduced. Generally camera resolution, vibration, car and phone information are transmitted without a standard.
+
+{
+:"DataType":"____"
+:"Vibration":"____"
+:"HardwareInformation":[
+::"MobileAvailable":"____"
+::"WLANAvailable":"____"
+::"MobileActive":"____"
+::"WLANActive":"____"
+::"GPSData":"____"]
+:"CarInformation":[
+::"CarCurrent":"____"
+::"BatteryAbsolute":"____"
+::"BatteryProcentual":"____"
+::"CarVoltage":"____"
+::"CarTemperature":"____"
+::"UltraSonicFront":"____"
+::"UltraSonicBack":"____"]
+:"CameraResolutions":"____"
+}
+
+=== JSON PC to Android ===
+
+{
+:"DataType":"____"
+:"CarControl":[
+::"CarSpeed":"____"
+::"CarDrivingDir":"____"
+::"CarSteerAngle":"____"
+::"CarSteerDir":"____"]
+:"CameraInformation":[
+::"FrontBackCamera":"____"
+::"Resolution":"____"
+::"CameraLight":"____"
+::"CameraQuality":"____"]
+:"SoundOption":[
+::"PlaySound":"____"
+::"RecordSound":"____"]
+}
