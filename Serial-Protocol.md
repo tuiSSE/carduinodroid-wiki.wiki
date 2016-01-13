@@ -1,4 +1,4 @@
-# Serial Protocol  v2
+# Serial Protocol Version 2
 
 ## General Description
 
