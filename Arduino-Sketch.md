@@ -5,7 +5,7 @@ The Arduino sketch is divided in several parts:
 * [carduinodroid_android.ino](Arduino-Sketch#carduinodroid_androidino)
 * [car.h](Arduino-Sketch#carh)
 * [DS2745.h](Arduino-Sketch#ds2745h)
-* [serialProtocol.h](Arduino-Sketch#serialProtocolh)
+* [serialProtocol.h](Arduino-Sketch#serialprotocolh)
 * [debug.h](Arduino-Sketch#debugh)
 
 ## carduinodroid_android.ino
