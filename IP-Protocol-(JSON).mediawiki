@@ -5,7 +5,7 @@ First the general frame layout is described. Based on this layout all JSON strin
 Later the different frame types are described in detail.
 
 The frames are divided in two sections:
-From on-board Android device (Transceiver Mobile) to remote device (PC or remote mobile):
+From on-board Android device (transceiver mobile) to remote device (PC or remote mobile):
 * frame names
 * ..
 From Remote device (PC or remote mobile) to on-board Android device (transceiver mobile):
