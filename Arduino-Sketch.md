@@ -1,6 +1,6 @@
 # Arduino sketch
 
-The Arduino sketch is devided in several parts:
+The Arduino sketch is divided in several parts:
 
 * carduinodroid_android.ino
 * car.h
@@ -10,7 +10,7 @@ The Arduino sketch is devided in several parts:
 
 ## carduinodroid_android.ino
 
-The carduinodroid_android.ino is the main sketch. Here the standard arduino setup() and loop() functions are implemented. The classes "Car" and "DS2745" are initialized and used within the main sketch. The serial communication is currently done in the main sketch. The 3 lights on the light PCB are controlled by the main sketch. The following table lists the states of the carduinodroid indicated by the leds.
+The carduinodroid_android.ino is the main sketch. Here the standard Arduino setup() and loop() functions are implemented. The classes "Car" and "DS2745" are initialized and used within the main sketch. The serial communication is currently done in the main sketch. The 3 lights on the light PCB are controlled by the main sketch. The following table lists the states of the carduinodroid indicated by the LEDs.
 
 | #   | color  | name       | state    | description |
 | --- | -----  | ----       | -----    | ----------- |
@@ -44,11 +44,11 @@ This class wraps all functionality of the DS2745 chip. It implements the softwar
 | DS2745           | constructor of the class |
 | init             | initializes the chip |
 | update           | communicates with the chip to get new values |
-| getTemperature   | returns the last updated temperature formated as byte |
-| getCurrent       | returns the last updated current formated as byte |
-| getAccCurrent    | returns the last updated absolute accumulated current formated as byte |
-| getRelAccCurrent | returns the last updated relative accumulated current formated as byte |
-| getVoltage       | returns the last updated voltage formated as byte |
+| getTemperature   | returns the last updated temperature formatted as byte |
+| getCurrent       | returns the last updated current formatted as byte |
+| getAccCurrent    | returns the last updated absolute accumulated current formatted as byte |
+| getRelAccCurrent | returns the last updated relative accumulated current formatted as byte |
+| getVoltage       | returns the last updated voltage formatted as byte |
 | resetAccuCurrent | resets the accumulated current registers of the DS2745 chip |
 
 ## serialProtocol.h
