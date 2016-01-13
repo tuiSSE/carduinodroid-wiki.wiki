@@ -1,6 +1,6 @@
 # Arduino sketch
 
-The Arduino Scetch is devided in several parts:
+The Arduino sketch is devided in several parts:
 
 * carduinodroid_android.ino
 * car.h
