@@ -2,7 +2,7 @@
 <img src="https://cloud.githubusercontent.com/assets/10614944/11817079/99dd02b2-a353-11e5-8dbd-966e3dca239e.jpg" width="500px" />
 </p>
 ##### Table of Contents  
-[Overview](#Overview)  
+[Overview](# Overview)  
 [Key Features](#Key Features)  
 # Overview
 Carduinodroid is a first-person-view-vehicle developed as part of a project at Ilmenau University of Technology.
