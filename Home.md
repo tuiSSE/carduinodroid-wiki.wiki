@@ -60,7 +60,7 @@ Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.co
 
 # Development Team
 
-CarDuinoDroid is initially created by a software project of the Systems and Software Engineering Group at the Ilmenau University of Technology in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the drone was renewed to ease interested users entering an own development.
+CarDuinoDroid is initially created by a software project of the [Systems and Software Engineering Group](https://www.tu-ilmenau.de/en/systems-and-software-engineering-group/) at the Ilmenau University of Technology in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the drone was renewed to ease interested users entering an own development.
 
 # Learn more about CarDuinoDroid
 
