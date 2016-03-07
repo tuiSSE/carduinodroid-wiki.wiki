@@ -22,7 +22,7 @@ This is possible due to the combination of a standard model car, an Arduino-micr
 
 # Getting Started
 
-The team of the technical university of Ilmenau provides a basic set of software to all interested users. With an android phone (Version >4.1), an RC car and our guide to create a motor controller you will be ready in a short time to drive around. 
+The team of the Ilmenau University of Technology provides a basic set of software to all interested users. With an android phone (Version >4.1), an RC car and our guide to create a motor controller you will be ready in a short time to drive around. 
 
 ### First Step
 
@@ -60,7 +60,7 @@ Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.co
 
 # Development Team
 
-CarDuinoDroid is initially created by a software project at the Technical University Ilmenau in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the drone was renewed to ease interested users entering an own development.
+CarDuinoDroid is initially created by a software project at the Ilmenau University of Technology in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the drone was renewed to ease interested users entering an own development.
 
 # Learn more about CarDuinoDroid
 
