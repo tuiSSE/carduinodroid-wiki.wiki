@@ -26,12 +26,25 @@ The team of the technical university of Ilmenau provides a basic set of software
 
 ### First Step
 
+<p align="center">
+<a href="https://cloud.githubusercontent.com/assets/12733779/13570049/3e1679ae-e46c-11e5-9348-bca506f0029e.png">
+   <img src="https://cloud.githubusercontent.com/assets/12733779/13570049/3e1679ae-e46c-11e5-9348-bca506f0029e.png">
+</a>
+</p>
+<br>
+
 Decide if you want to control the RC car via another android phones only or if you want to use you computer as a remote station. 
 * [>> Android Application](https://github.com/tuiSSE/carduinodroid-android)
 * [>> Desktop Application](https://github.com/tuiSSE/carduinodroid-desktop)
 
 ### Second Step
 
+<p align="center">
+<a href="https://cloud.githubusercontent.com/assets/10614973/7119970/0d38e886-e20a-11e4-9241-7d737b199c34.jpg">
+   <img src="https://cloud.githubusercontent.com/assets/10614944/11425860/57e56b6a-9458-11e5-9808-4ffaa26d4a55.jpg">
+</a>
+</p>
+<br>
 Create with our guide a board for motor controlling and connect this with an Arduino Uno. Now our software only needs to be uploaded on the Arduino.
 
 * [Arduino Software](https://github.com/tuiSSE/carduinodroid-arduino)
