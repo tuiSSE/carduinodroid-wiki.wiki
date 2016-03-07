@@ -5,6 +5,9 @@
 ##### Table of Contents  
 * [Overview](#overview)  
 * [Key Features](#key-features)
+* [Getting Started](#getting-started)
+* [Development Team](#development-team)
+* [Learn more about CarDuinoDroid](#learn-more-about-carduinodroid)
   
 # Overview
 Carduinodroid is a first-person-view-vehicle developed as part of a project at Ilmenau University of Technology.
