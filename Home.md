@@ -1,32 +1,60 @@
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10614944/11817079/99dd02b2-a353-11e5-8dbd-966e3dca239e.jpg" width="500px" />
 </p>
+# Overview
 Carduinodroid is a first-person-view-vehicle developed as part of a project at Ilmenau University of Technology.
 As known from computer games the car can by controlled in cockpit perspective using a PC-software.
 This is possible due to the combination of a standard model car, an Arduino-microcontroller-board and an Android-smartphone.
 
-<!--CarduinoDroid ist ein Drive-per-View-Fahrzeug, das im Rahmen eines Projektes an der Technischen Universität Ilmenau entstanden ist.
-Ähnlich wie bei einem Videospiel lässt sich das Fahrzeug mittels einer PC-Software aus der Cockpit-Perspektive steuern.
-Ermöglicht wird dies durch die Kombination eines handelsüblichen Modellfahrzeugs mit einem Arduino-Mikrocontroller-Board und einem Android-Smartphone.-->
- 
-
 <p align="center">
-<a href="https://cloud.githubusercontent.com/assets/10614973/7453863/ed12d37c-f26d-11e4-8dc9-f0c33aed444b.JPG">
-   <img src="https://cloud.githubusercontent.com/assets/10614944/11425069/59bd24a6-9452-11e5-99a2-0b81a13d0bdb.jpg">
+<a href="https://cloud.githubusercontent.com/assets/12733779/13568406/66293176-e461-11e5-8033-e5d7f0e84297.png">
+   <img src="https://cloud.githubusercontent.com/assets/12733779/13568406/66293176-e461-11e5-8033-e5d7f0e84297.png">
 </a>
 </p>
 
-<!--Erfahren Sie in unserem Overview alles über CarduinoDroid!-->
-Get to know carduinodroid by having a look at our overview!
+# Key Features
+* The central part of this project is the use of a customary RC car with an android mobile phone as a substitute for an expensive drone
+* The control of the hardware is simplified via an Arduino module. For the control of the drive motors, a circuit board is used, but this project already provides the fundamental concepts and plans.
+* Control center of the drone from household objects is an Android phone from version 4.1. A prefabricated Android application allows via 3 different modes (Remote, Transceiver and Direct) a full access to the hardware of the mobile phone and the RC cars.
+* The remote control can be done via the provided Android (Remote) or another desktop application. 
 
-[>> Overview](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) 
+[>> Read more](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) 
 
-<!--Sie interessieren sich für das Projekt und möchten sich Ihren eigenen CarduinoDroid bauen? In unserem "How to start..." gelangen Sie Schritt für Schritt zu Ihrem CarduinoDroid.-->
-You are interested in the project and want to build your own carduinodroid? Our "How to start..." will help you create your carduinodroid step by step.
+# Getting Started
 
-[>> How to start...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
+The team of the technical university of Ilmenau provides a basic set of software to all interested users. With an android phone (Version >4.1), an RC car and our guide to create a motor controller you will be ready in a short time to drive around. 
 
-<!--Möchten Sie die Software Ihres CarduinoDroid nach eigenen Vorstellungen anpassen/erweitern oder aktiv am CarduinoDroid-Projekt mitwirken? Mit unserem "How to edit..." finden Sie einen schnellen Einstieg.--> 
-Would you like to edit/upgrade the software according to your ideas or take part in the project? Our "How to edit..." provides the information needed for a quick start.
+### First Step
 
-[>> How to edit...](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...)
+Decide if you want to control the RC car via another android phones only or if you want to use you computer as a remote station. 
+* [>> Android Application](https://github.com/tuiSSE/carduinodroid-android)
+* [>> Desktop Application](https://github.com/tuiSSE/carduinodroid-desktop)
+
+### Second Step
+
+Create with our guide a board for motor controlling and connect this with an Arduino Uno. Now our software only needs to be uploaded on the Arduino.
+
+* [Arduino Software](https://github.com/tuiSSE/carduinodroid-arduino)
+* [Motor Controller Board](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Additional-Hardware)
+
+### Third Step
+
+Connect an Android phone via USB to the Arduino and decide either to use another android phone or our desktop application to control the drone. 
+
+### Fourth Step
+
+Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.com/67519531)
+
+# Development Team
+
+CarDuinoDroid is initially created by a software project at the Technical University Ilmenau in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the dron was renewed to ease interested users to enter an own development.
+
+# Learn more about CarDuinoDroid
+
+Any deeper understanding questions we will try to answer with the following link. If you both like our project and have a lot of fun with it, and you want to start your own work on it!
+
+* [Start with the electrical part](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
+* [Create your own hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Additional-Hardware)
+* [Start with the software development](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...)
+* [Serial Protocol for USB and Bluetooth](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Serial-Protocol)
+* [IP Protocol based on JSON](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON))
