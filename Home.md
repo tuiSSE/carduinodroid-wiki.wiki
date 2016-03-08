@@ -10,9 +10,7 @@
 * [Learn more about CarDuinoDroid](#learn-more-about-carduinodroid)
   
 # Overview
-Carduinodroid is a first-person-view-vehicle developed as part of a project at Ilmenau University of Technology.
-As known from computer games the car can by controlled in cockpit perspective using a PC-software.
-This is possible due to the combination of a standard model car, an Arduino-microcontroller-board and an Android-smartphone.
+Carduinodroid is a first-person-view-vehicle developed as part of a project at Ilmenau University of Technology. The car can be controlled like a computer game from the cockpit view by using our software. This is possible due to the combination of a standard RC car, an Arduino-microcontroller-board and an Android-smartphone.
 
 <p align="center">
 <a href="https://cloud.githubusercontent.com/assets/12733779/13568406/66293176-e461-11e5-8033-e5d7f0e84297.png">
