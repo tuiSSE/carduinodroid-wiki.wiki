@@ -66,11 +66,11 @@ Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.co
 
 # Development Team
 
-CarDuinoDroid is initially created by a software project of the [Systems and Software Engineering Group](https://www.tu-ilmenau.de/en/systems-and-software-engineering-group/) at the Ilmenau University of Technology in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the drone was renewed to ease interested users entering an own development.
+CarDuinoDroid was initially created by a software project of the [Systems and Software Engineering Group](https://www.tu-ilmenau.de/en/systems-and-software-engineering-group/) at the Ilmenau University of Technology in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the drone was renewed to ease interested users entering an own development.
 
 # Learn more about CarDuinoDroid
 
-Any deeper understanding questions we will try to answer with the following link. If you both like our project and have a lot of fun with it, and you want to start your own work on it!
+Any deeper understanding questions we will try to answer with the following links. If you both like our project and have a lot of fun with it, so you can start your own work on it!
 
 * [Start with the electrical part](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
 * [Create your own hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Additional-Hardware)
