@@ -21,14 +21,14 @@ Carduinodroid is a first-person-view-vehicle developed as part of a project at I
 # Key Features
 * The central part of this project is the use of a customary RC car with an android mobile phone as a substitute for an expensive drone
 * The control of the hardware is simplified via an Arduino module. For the control of the drive motors, a circuit board is used, but this project already provides the fundamental concepts and plans.
-* Control center of the drone from household objects is an Android phone from version 4.1. A prefabricated Android application allows via 3 different modes (Remote, Transceiver and Direct) a full access to the hardware of the mobile phone and the RC cars.
+* The Control center of the drone is made of household objects and the Android versio should be higher then 4.1. A prefabricated Android application allows via 3 different modes (Remote, Transceiver and Direct) a full access to the hardware of the mobile phone and the RC cars.
 * The remote control can be done via the provided Android (Remote) or another desktop application. 
 
 [>> Read more](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Overview) 
 
 # Getting Started
 
-The team of the Ilmenau University of Technology provides a basic set of software to all interested users. With an android phone (Version >4.1), an RC car and our guide to create a motor controller you will be ready in a short time to drive around. 
+The team of the Ilmenau University of Technology provides a basic set of software to all interested users. With an android phone (Version >4.1), your own RC car and our guide to create a motor controller, you will be ready in a short time to drive around. 
 
 ### First Step
 
@@ -39,7 +39,7 @@ The team of the Ilmenau University of Technology provides a basic set of softwar
 </p>
 <br>
 
-Decide if you want to control the RC car via another android phones only or if you want to use you computer as a remote station. 
+Decide if you want to control the RC car via 2 android phones only or if you want to use your computer as a remote station. 
 * [>> Android Application](https://github.com/tuiSSE/carduinodroid-android)
 * [>> Desktop Application](https://github.com/tuiSSE/carduinodroid-desktop)
 
@@ -51,7 +51,7 @@ Decide if you want to control the RC car via another android phones only or if y
 </a>
 </p>
 <br>
-Create with our guide a board for motor controlling and connect this with an Arduino Uno. Now our software only needs to be uploaded on the Arduino.
+Create with our guide a board for motor controlling and connect this with an Arduino Uno. Finally our software only needs to be uploaded on the Arduino.
 
 * [Arduino Software](https://github.com/tuiSSE/carduinodroid-arduino)
 * [Motor Controller Board](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Additional-Hardware)
