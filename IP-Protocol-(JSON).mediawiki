@@ -70,8 +70,58 @@ The mobility information includes the GPS location and whether Mobile and Wirele
 }
 </pre>
 
-=== Mobility Information ===
+=== Hardware Information ===
 
+When a connection between the transceiver and the remote device is set up, the possible camera resolutions are needed.
+
+<pre>
+{
+ "Hardware Information":{
+    "Camera Resolution":{
+       "Camera Resolution Numbers0":"1920 x 1080",
+       "Camera Resolution Numbers1":"1440 x 1080",
+       ...}
+    "Camera Resolution Number":15}
+}
+</pre>
+
+=== Vide/Picture Data ===
+
+In the focus of the mobility of a RC car is the transmission of images. This must be transferred to a suitable format and sent via JSON. Currently a kind of JPEG Stream is created, since this causes the lowest possible delay.
+
+<pre>
+{
+ "Video Data":{
+    "Video Source Data":"...LcwXnIkPNSRS5DE1UnVo5\nGDDBBpI5MIaRReD0b8mqqS0vmc0Af\/\/Z\n",
+    "Video Type":"Base64Coded"}
+}
+</pre>
+
+=== Serial Status ===
+
+The serial status is required to monitor the serial connection of the transceiver on the side of the remote device. 
+
+<pre>
+{
+ "Serial Status":{
+    "Serial State":-3,
+    "Serial Error":"no Arduino found",
+    "Serial Name":"N\/A",
+    "Serial Type":2}
+}
+</pre>
+
+=== Extra Features ===
+
+There are a lot of features that are not necessary for the normal operation of CarDuinoDroid. They represent an expansion in gaming feeling or general capabilities of mobile phones.
+
+<pre>
+{
+ "Features Data":{
+    "Battery Level Phone":99,
+    "Vibration Value":1}
+}
+</pre>
 
 == Frame from Remote to Transceiver Device ==
 
