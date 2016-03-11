@@ -16,3 +16,20 @@ Tested Devices:
 * Sony XPeria Z3 Compact
 
 The central component of the workaround is to use a SurfaceTexture. There are many ways shown in the literature, but depending on the manufacturer it can lead to different problems. For example certain objects like SurfaceView or SurfaceHolder won't on all the devices or the chosen Surface needs to have a predetermined size.
+
+== Picture Compression ==
+
+A great role for a fast transfer makes the size of an image or video file. In the current implementation a MJPEG similar stream is constructed. So each image will be compressed separately. 
+
+<source lang="java">
+int width = param.getPreviewSize().width;
+int height = param.getPreviewSize().height;
+
+ByteArrayOutputStream baos = new ByteArrayOutputStream();
+Rect rect = new Rect(0, 0, width, height);
+YuvImage test = new YuvImage(data,ImageFormat.NV21,width,height,null);
+test.compressToJpeg(rect, 50, baos);
+
+byte[] image = baos.toByteArray();
+</source>
+
