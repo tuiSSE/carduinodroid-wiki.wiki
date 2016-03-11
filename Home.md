@@ -64,7 +64,8 @@ Connect an Android phone via USB to the Arduino and decide either to use another
 
 Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.com/67519531)
 
-[[embed url=http://www.youtube.com/watch?v=6YbBmqUnoQM]]
+[embed url=http://www.youtube.com/watch?v=6YbBmqUnoQM]
+
 # Development Team
 
 CarDuinoDroid was initially created by a software project of the [Systems and Software Engineering Group](https://www.tu-ilmenau.de/en/systems-and-software-engineering-group/) at the Ilmenau University of Technology in 2012. For many years, more student projects have enhanced the ability of these drone. After 2015 the complete software of the drone was renewed to ease interested users entering an own development.
