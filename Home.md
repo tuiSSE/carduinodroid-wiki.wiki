@@ -13,8 +13,8 @@
 Carduinodroid is a first-person-view-vehicle developed as part of a project at Ilmenau University of Technology. The car can be controlled like a computer game from the cockpit view by using our software. This is possible due to the combination of a standard RC car, an Arduino-microcontroller-board and an Android-smartphone.
 
 <p align="center">
-<a href="https://cloud.githubusercontent.com/assets/12733779/13568406/66293176-e461-11e5-8033-e5d7f0e84297.png">
-   <img src="https://cloud.githubusercontent.com/assets/12733779/13568406/66293176-e461-11e5-8033-e5d7f0e84297.png">
+<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/IntroImage.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/IntroImage.png">
 </a>
 </p>
 
@@ -33,8 +33,8 @@ The team of the Ilmenau University of Technology provides a basic set of softwar
 ### First Step
 
 <p align="center">
-<a href="https://cloud.githubusercontent.com/assets/12733779/13570049/3e1679ae-e46c-11e5-9348-bca506f0029e.png">
-   <img src="https://cloud.githubusercontent.com/assets/12733779/13570049/3e1679ae-e46c-11e5-9348-bca506f0029e.png">
+<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/Applikationen.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/Applikationen.png">
 </a>
 </p>
 <br>
@@ -65,7 +65,7 @@ Connect an Android phone via USB to the Arduino and decide either to use another
 Have Fun like this one out of france: 
 
 <p align="center">
-[![](https://cloud.githubusercontent.com/assets/12733779/13705368/d2948652-e7a0-11e5-8613-aa2811c9e36c.png)](https://vimeo.com/67519531)
+[![](https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/VimeoVideo.png)](https://vimeo.com/67519531)
 </a>
 
 <script src="http://vjs.zencdn.net/4.0/video.js"></script>
