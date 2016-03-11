@@ -1,1 +1,4 @@
 = Getting Started =
+
+The camera in Android is a field full of problems. In this wiki we will try to give only an overview of the integration in our application. Especially the different internal integration of the camera due to the manufacturer, can cause serious problems.
+
