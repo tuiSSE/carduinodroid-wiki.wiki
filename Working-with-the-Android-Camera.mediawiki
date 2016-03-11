@@ -4,3 +4,15 @@ The camera in Android is a field full of problems. In this wiki we will try to g
 
 == Problem: Background Camera ==
 
+The camera of Android is generally not designed to operate in the background. The image should directly put on an activity. The big problem is to create a global workaround that works on a variety of devices. Especially diverse requirements on the storage of the images are hardware and manufacturer dependent.
+
+== Our Workaround ==
+
+Tested Devices:
+* Samsung Galaxy S1
+* Samsung Galaxy S2
+* Samsung Galaxy S4
+* Samsung Galaxy S6
+* Sony XPeria Z3 Compact
+
+The central component of the workaround is to use a SurfaceTexture. There are many ways shown in the literature, but depending on the manufacturer it can lead to different problems. For example certain objects like SurfaceView or SurfaceHolder won't on all the devices or the chosen Surface needs to have a predetermined size.
