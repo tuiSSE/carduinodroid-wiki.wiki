@@ -64,7 +64,9 @@ Connect an Android phone via USB to the Arduino and decide either to use another
 
 Have Fun like this one out of france: 
 
-[![](https://cloud.githubusercontent.com/assets/12733779/13705127/b4638e04-e79f-11e5-817f-8776d5b10661.png)](https://vimeo.com/67519531)
+<p align="center">
+[![](https://cloud.githubusercontent.com/assets/12733779/13705208/130a6392-e7a0-11e5-9e9a-13c3b6027fe0.png)](https://vimeo.com/67519531)
+</a>
 
 <script src="http://vjs.zencdn.net/4.0/video.js"></script>
 
