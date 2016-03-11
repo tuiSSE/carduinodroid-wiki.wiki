@@ -35,4 +35,4 @@ byte[] image = baos.toByteArray();
 
 == Hints ==
 
-It may happen that the created application does not work on any phone. Unfortunately, the camera's internal treatment does not allow an easy integration of background services. We ask for your understanding. 
+It may happen that the created application does not work on each phone. Unfortunately, the camera's internal treatment does not allow an easy integration of background services. We apologise for any inconvenience. But we would be thankful if you leave us an issue report.
