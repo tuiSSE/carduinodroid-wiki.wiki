@@ -33,3 +33,6 @@ test.compressToJpeg(rect, 50, baos);
 byte[] image = baos.toByteArray();
 </source>
 
+== Hints ==
+
+It may happen that the created application does not work on any phone. Unfortunately, the camera's internal treatment does not allow an easy integration of background services. We ask for your understanding. 
