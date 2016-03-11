@@ -62,7 +62,9 @@ Connect an Android phone via USB to the Arduino and decide either to use another
 
 ### Fourth Step
 
-Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.com/67519531)
+Have Fun like this one out of france: 
+
+[CarDuinoDroid in Action](https://vimeo.com/67519531)
 
 <script src="http://vjs.zencdn.net/4.0/video.js"></script>
 
