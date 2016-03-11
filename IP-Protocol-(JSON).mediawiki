@@ -16,9 +16,9 @@ Basis for the classification of the selected JSON objects is how frequent are th
 ** Extra Features (often)
 *From Remote device (PC or remote mobile) to on-board Android device (Transceiver):
 ** Header
-** Control Data (often)
-** Camera Settings (multiple times triggered)
-** Sound Settings (multiple times triggered)
+** Car Control (often)
+** Camera Type (multiple times triggered)
+** Sound Setup (multiple times triggered)
 
 '''General Header Layout:'''
 
@@ -125,56 +125,42 @@ There are a lot of features that are not necessary for the normal operation of C
 
 == Frame from Remote to Transceiver Device ==
 
-=== frame name ===
-description what why this frame is introduced (data send purpose)
+=== Car Control ===
 
+Describes all important data for the control of RC cars.
 
-
-
-
-
-
-
-
-=== JSON Android to PC ===
-
-In the current version of network communication there is no uniform protocol. For this reason JSON is introduced. Generally camera resolution, vibration, car and phone information are transmitted without a standard.
-
+<pre>
 {
-:"DataType":"____"
-:"Vibration":"____"
-:"HardwareInformation":[
-::"MobileAvailable":"____"
-::"WLANAvailable":"____"
-::"MobileActive":"____"
-::"WLANActive":"____"
-::"GPSData":"____"]
-:"CarInformation":[
-::"CarCurrent":"____"
-::"BatteryAbsolute":"____"
-::"BatteryProcentual":"____"
-::"CarVoltage":"____"
-::"CarTemperature":"____"
-::"UltraSonicFront":"____"
-::"UltraSonicBack":"____"]
-:"CameraResolutions":"____"
+ "Car Control":{
+    "Car Control Speed":255,
+    "Car Control Steer":-255,
+    "Car Control Light":0,
+    "Car Control Status LED:0}
 }
+</pre>
 
-=== JSON PC to Android ===
+=== Camera Type ===
 
+This object contains the setup for the camera settings, whether it should be front or back camera, the selected resolution id and compression quality.
+
+<pre>
 {
-:"DataType":"____"
-:"CarControl":[
-::"CarSpeed":"____"
-::"CarDrivingDir":"____"
-::"CarSteerAngle":"____"
-::"CarSteerDir":"____"]
-:"CameraInformation":[
-::"FrontBackCamera":"____"
-::"Resolution":"____"
-::"CameraLight":"____"
-::"CameraQuality":"____"]
-:"SoundOption":[
-::"PlaySound":"____"
-::"RecordSound":"____"]
+ "Camera Setup":{
+    "Camera Type":0,
+    "Camera Resolution":0,
+    "Camera Flashlight":0,
+    "Camera Quality":50,}
 }
+</pre>
+
+=== Sound Setup ===
+
+An interesting gimmick is the use of a horn to warn the environment before CarDuinoDroid is coming. Or you can try secret eavesdropping.
+
+<pre>
+{
+ "Sound Setup":{
+    "Sound Play":0,
+    "SOund Record":0}
+}
+</pre>
