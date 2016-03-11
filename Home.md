@@ -64,7 +64,13 @@ Connect an Android phone via USB to the Arduino and decide either to use another
 
 Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.com/67519531)
 
-[embed url=http://www.youtube.com/watch?v=6YbBmqUnoQM]
+<script src="http://vjs.zencdn.net/4.0/video.js"></script>
+
+<video id="pelican-installation" class="video-js vjs-default-skin" controls
+preload="auto" width="683" height="384" poster="/static/screencasts/pelican-installation.png"
+data-setup="{}">
+<source src="/static/screencasts/pelican-installation.mp4" type='video/mp4'>
+</video>
 
 # Development Team
 
