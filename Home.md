@@ -64,7 +64,10 @@ Connect an Android phone via USB to the Arduino and decide either to use another
 
 Have Fun like this one out of france: [CarDuinoDroid in Action](https://vimeo.com/67519531)
 
-<iframe src="https://player.vimeo.com/video/67519531" width="400" height="225" frameborder="0" webkitallowfullscreen="" allowfullscreen=""></iframe>
+<script type="text/javascript" src='https://amara.org/embedder-iframe'>
+</script>
+<div class="amara-embed" data-height="480px" data-width="854px" data-url="http://www.youtube.com/watch?v=5CKwCfLUwj4">
+</div>
 
 # Development Team
 
