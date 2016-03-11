@@ -1,31 +1,79 @@
-= IP Protocol (JSON) Version 2 =
+= IP Protocol Version 2 - JSON =
 
-It is necessary to create several JSON packets for both directions.
-First the general frame layout is described. Based on this layout all JSON strings are composed.
-Later the different frame types are described in detail.
+The formalization of a transfer process ensures certainty and clarity. As a way to transfer information the JSON protocol is used. On the one Hand it offers the possibility to make a clear structure, but at the same time you can send data out the usual cycles. A basic structure in both directions is required. In the following section, the structure is frist explained in detail and is followd by the individual JSON objects. If a received string can not be obtained in the required format, this can already be detected during parsing. 
 
-The frames are divided in two sections:
-From on-board Android device (transceiver mobile) to remote device (PC or remote mobile):
-* frame names
-* ..
-From Remote device (PC or remote mobile) to on-board Android device (transceiver mobile):
-* frame names
-* ..
+'''The frames are divided in two sections (directions):'''
 
-=== General frame layout ===
+Basis for the classification of the selected JSON objects is how frequent are they used.
 
-general information every frame should send:
-* version number
-* frame name
-* direction identifier
+*From on-board Android device (Transceiver) to remote device (PC or remote mobile):
+** Header
+** Car Information (often)
+** Mobility Information (multipe times triggered)
+** Hardware Information (once triggered)
+** Video/Picture Data (often)
+** Serial Information (multiple times triggered)
+** Extra Features (often)
+*From Remote device (PC or remote mobile) to on-board Android device (Transceiver):
+** Header
+** Control Data (often)
+** Camera Settings (multiple times triggered)
+** Sound Settings (multiple times triggered)
+
+'''General Header Layout:'''
+
+<pre>
+{
+ "Header":{
+    "Version":2,
+    "Information Type":"",
+    "Data Server Status":true}
+}</pre>
+
+Each frame is identifier by the header, which contains version, data content and control information:
+* Version Number
+* Data Mask or Information Type
+* Data Server Status
 
 
-== From onboard Android device (Transceiver Mobile) to remote device (PC or remote mobile) ==
+== Frame from Transceiver to Remote Device ==
 
-=== frame name ===
-description what why this frame is introduced (data send purpose)
+=== Car Information ===
 
-== From Remote device (PC or remote mobile) to onboard Android device (transceiver mobile) ==
+This frame combines all the information needed to describe the car condition.
+
+<pre>
+{
+ "Car Information":{
+    "Current":0,
+    "Battery Absolute":0,
+    "Battery Percentage":0,
+    "Voltage":0,
+    "Temperature":0,
+    "Ultra Sonic Front":0,
+    "Ultra Sonic Back":0}
+}
+</pre>
+
+=== Mobility Information ===
+
+The mobility information includes the GPS location and whether Mobile and Wireless are available or active.
+
+<pre>
+{
+ "Mobility Information":{
+    "GPS Data":"Longitude,Latitude,Altitude",
+    "Mobile Available":true,
+    "Mobile Active":false,
+    "WLAN Available":true,
+    "WLAN Active":true}
+}
+</pre>
+
+=== Mobility Information ===
+
+
+== Frame from Remote to Transceiver Device ==
 
 === frame name ===
 description what why this frame is introduced (data send purpose)
