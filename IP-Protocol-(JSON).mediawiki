@@ -161,6 +161,6 @@ An interesting gimmick is the use of a horn to warn the environment before CarDu
 {
  "Sound Setup":{
     "Sound Play":0,
-    "SOund Record":0}
+    "Sound Record":0}
 }
 </pre>
