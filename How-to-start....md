@@ -130,25 +130,14 @@ Caution: Make sure that the option "unknown sources" is activated on your Androi
 If it is working you should see the following screen:
 
 <p align="center">
-<a href="https://cloud.githubusercontent.com/assets/10614973/7294182/0a4f5daa-e9ab-11e4-934b-e2d41e77c730.png">
-   <img src="https://cloud.githubusercontent.com/assets/10614944/11425951/e507112e-9458-11e5-9180-3292f3ddffc2.png">
+<a href="https://github.com/tuiSSE/carduinodroid-wiki/blob/master/Screenshot_remote_control%5B1%5D.png">
+   <img src="https://github.com/tuiSSE/carduinodroid-wiki/blob/master/Screenshot_remote_control%5B1%5D.png">
 </a>
 </p>
 
 ### 4. Desktop
 
-<!--Wichtig: Zum Benutzen der Desktop-Software benötigen Sie Java auf Ihrem PC. <br>
-Die aktuelle Version finden Sie hier: [Java-Download](https://www.java.com/de/download/).
-
-4.1 Herunterladen der Desktop-Applikation: [Desktop-Software (Repository)](https://github.com/tuiSSE/carduinodroid-desktop)
-
-Wichtig: Laden Sie auf jeden Fall den kompletten Projektorder herunter!
-
-4.2 Ausführen der Datei "carduinodroid.jar" zum Starten der Desktop-Software
-
-Wichtig: führen Sie die Software unbedingt im Projektordner aus, da sonst nicht alle benötigten Dateien zur Verfügung stehen!
-
-Wurde die Software erfolgreich gestartet, sehen Sie folgende Benutzeroberfläche:-->
+(optionally you can use a second Android device with the App installed to control the car.)
 
 Caution: You need Java on your PC in order to execute the desktop-software. <br>
 You can find the current version here: [Java-download](https://www.java.com/de/download/).
@@ -173,16 +162,10 @@ If the software started successfully you will see the following user interface:
 
 ### 5. Startup
 
-<!--* Auto einschalten
-* Smartphone an Arduino anschließen
-* CarduinoDroid-App auf dem Smartphone starten
-* Desktop-Programm starten und die IP-Adresse, die in der App angezeigt wird, im Reiter "Einstellungen" eingeben und auf "Verbinden" klicken.
-
-Wichtig: Smartphone und PC müssen dabei mit dem selben Netzwerk verbunden sein.-->
-
 * Start the car
 * Connect smartphone to Arduino
-* Start Carduinodroid-App on your smartphone
-* Start Desktop-software and type in the IP-address displayed in the app in the section "Properties". Then click "Connect".
+* Start Carduinodroid-App on your smartphone in "transceiver mode"
+* Option 1: Start Desktop-software and type in the IP-address displayed in the app in the section "Properties". Then click "Connect".
+* Option 2: Start Carduinodroid-App on your second smartphone in "remote control mode"
 
-Caution: Smartphone and PC must be connected to the same network.
+Caution: Smartphone and PC/second Smartphone must be connected to the same network.
