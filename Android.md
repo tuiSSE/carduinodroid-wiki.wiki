@@ -17,6 +17,9 @@ If the app is in transceiver mode, the android phone should be attached on the c
 
 This mode is an equivalent to the desktop application. In this mode you can connect via WLAN to a mobile in transceiver mode. All information from the transceiver mode mobile are gathered and you can drive the carduino in this mode. This device will not set up a serial connection.
 
+
+###Tested devices
+
 Carduinodroid was tested with the following devices:
 * Samsung Galaxy S2
 * Samsung Galaxy S6
