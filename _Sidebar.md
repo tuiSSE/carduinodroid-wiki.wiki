@@ -11,4 +11,5 @@
 * [Serial Protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Serial-Protocol)<br>
 * [IP Protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON))<br>
 * [Arduino Sketch](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Arduino-Sketch)<br>
+* [Android App Structure](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure)<br>
 * [Android Camera](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Working-with-the-Android-Camera)<br>
