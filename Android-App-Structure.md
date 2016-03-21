@@ -1,5 +1,5 @@
 Version 2.0 of the android app is structured as shown in the following class diagram.
-![App Class Diagram](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/tuisse.carduinodroid_android.jpg)
+![App Class Diagram](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/tuisse.carduinodroid_android.png)
 
  The app can be divided into several parts:
 * [Activities](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#activities)
@@ -21,7 +21,7 @@ Version 2.0 of the android app is structured as shown in the following class dia
 * [Utilities](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#utilities)
 
 ##Activities
-![Activities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/activities.jpg)
+![Activities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/activities.png)
 
 ###Status
 
@@ -32,7 +32,7 @@ Version 2.0 of the android app is structured as shown in the following class dia
 ###Screensaver
 
 ##Services
-![Services](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/services.jpg)
+![Services](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/services.png)
 
 ###Watchdog
 
@@ -43,7 +43,7 @@ Version 2.0 of the android app is structured as shown in the following class dia
 ###Camera
 
 ##data
-![data](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/data.jpg)
+![data](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/data.png)
 
 ###DataHandler
 
@@ -54,4 +54,4 @@ Version 2.0 of the android app is structured as shown in the following class dia
 ###CarduinoDroidFrameHandler
 
 ##Utilities
-![Utilities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/utilities.jpg)
+![Utilities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/utilities.png)
