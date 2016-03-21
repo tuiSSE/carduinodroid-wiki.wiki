@@ -21,7 +21,7 @@ Version 2.0 of the android app is structured as shown in the following class dia
 * [Utilities](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#utilities)
 
 ##Activities
-![Activities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/activities.png)
+![Activities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/activities.png)
 
 ###Status
 
