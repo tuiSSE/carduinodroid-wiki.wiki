@@ -13,4 +13,6 @@ Version 2.0 of the android app is structured as shown in the following class dia
 * data
  * DataHandler
  * Carduino
+ * CarduinoFrameHandler
  * CarduinoDroid
+ * CarduinoDroidFrameHandler
