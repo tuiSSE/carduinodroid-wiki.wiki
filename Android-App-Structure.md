@@ -1,4 +1,5 @@
 Version 2.0 of the android app is structured as shown in the following class diagram.
+
 <p align="center">
 <a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/tuisse.carduinodroid_android.png">
    <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/tuisse.carduinodroid_android.png">
@@ -25,7 +26,12 @@ Version 2.0 of the android app is structured as shown in the following class dia
 * [Utilities](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#utilities)
 
 ##Activities
-![Activities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/activities.png)
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/activities.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/activities.png">
+</a>
+</p>
 
 ###Status
 
@@ -36,7 +42,12 @@ Version 2.0 of the android app is structured as shown in the following class dia
 ###Screensaver
 
 ##Services
-![Services](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/services.png)
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/services.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/services.png">
+</a>
+</p>
 
 ###Watchdog
 
@@ -47,7 +58,12 @@ Version 2.0 of the android app is structured as shown in the following class dia
 ###Camera
 
 ##data
-![data](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/data.png)
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/data.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/data.png">
+</a>
+</p>
 
 ###DataHandler
 
@@ -58,4 +74,9 @@ Version 2.0 of the android app is structured as shown in the following class dia
 ###CarduinoDroidFrameHandler
 
 ##Utilities
-![Utilities](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/utilities.png)
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/utilities.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/utilities.png">
+</a>
+</p>
