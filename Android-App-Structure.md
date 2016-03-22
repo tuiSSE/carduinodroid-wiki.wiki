@@ -1,5 +1,9 @@
 Version 2.0 of the android app is structured as shown in the following class diagram.
-![App Class Diagram](https://github.com/tuiSSE/carduinodroid-wiki/blob/master/classdiagram/tuisse.carduinodroid_android.png)
+<p align="center">
+<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/tuisse.carduinodroid_android.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/tuisse.carduinodroid_android.png">
+</a>
+</p>
 
  The app can be divided into several parts:
 * [Activities](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#activities)
