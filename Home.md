@@ -87,6 +87,7 @@ Any deeper understanding questions we will try to answer with the following link
 * [Start with the electrical part](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-start...)
 * [Create your own hardware](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Additional-Hardware)
 * [Start with the software development](https://github.com/tuiSSE/carduinodroid-wiki/wiki/How-to-edit...)
+* [Android App Structure](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure)
 * [Serial Protocol for USB and Bluetooth](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Serial-Protocol)
 * [IP Protocol based on JSON](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON))
 * [Android Camera in the Background](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Working-with-the-Android-Camera)
