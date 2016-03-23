@@ -22,13 +22,15 @@ Basis for the classification of the selected JSON objects is how frequent are th
 
 '''General Header Layout:'''
 
-<pre>
+
+```json
 {
  "Header":{
     "Version":2,
     "Information Type":"",
     "Data Server Status":true}
-}</pre>
+}
+```
 
 Each frame is identifier by the header, which contains version, data content and control information:
 * Version Number
@@ -42,7 +44,7 @@ Each frame is identifier by the header, which contains version, data content and
 
 This frame combines all the information needed to describe the car condition.
 
-<pre>
+```json
 {
  "Car Information":{
     "Current":0,
@@ -53,13 +55,13 @@ This frame combines all the information needed to describe the car condition.
     "Ultra Sonic Front":0,
     "Ultra Sonic Back":0}
 }
-</pre>
+```
 
 === Mobility Information ===
 
 The mobility information includes the GPS location and whether Mobile and Wireless are available or active.
 
-<pre>
+```json
 {
  "Mobility Information":{
     "GPS Data":"Longitude,Latitude,Altitude",
@@ -68,40 +70,40 @@ The mobility information includes the GPS location and whether Mobile and Wirele
     "WLAN Available":true,
     "WLAN Active":true}
 }
-</pre>
+```
 
 === Hardware Information ===
 
 When a connection between the transceiver and the remote device is set up, the possible camera resolutions are needed.
 
-<pre>
+```json
 {
  "Hardware Information":{
     "Camera Resolution":{
        "Camera Resolution Numbers0":"1920 x 1080",
        "Camera Resolution Numbers1":"1440 x 1080",
-       ...}
+       "...":"..."},
     "Camera Resolution Number":15}
 }
-</pre>
+```
 
 === Vide/Picture Data ===
 
 In the focus of the mobility of a RC car is the transmission of images. This must be transferred to a suitable format and sent via JSON. Currently a kind of JPEG Stream is created, since this causes the lowest possible delay.
 
-<pre>
+```json
 {
  "Video Data":{
     "Video Source Data":"...LcwXnIkPNSRS5DE1UnVo5\nGDDBBpI5MIaRReD0b8mqqS0vmc0Af\/\/Z\n",
     "Video Type":"Base64Coded"}
 }
-</pre>
+```
 
 === Serial Status ===
 
 The serial status is required to monitor the serial connection of the transceiver on the side of the remote device. 
 
-<pre>
+```json
 {
  "Serial Status":{
     "Serial State":-3,
@@ -109,19 +111,19 @@ The serial status is required to monitor the serial connection of the transceive
     "Serial Name":"N\/A",
     "Serial Type":2}
 }
-</pre>
+```
 
 === Extra Features ===
 
 There are a lot of features that are not necessary for the normal operation of CarDuinoDroid. They represent an expansion in gaming feeling or general capabilities of mobile phones.
 
-<pre>
+```json
 {
  "Features Data":{
     "Battery Level Phone":99,
     "Vibration Value":1}
 }
-</pre>
+```
 
 == Frame from Remote to Transceiver Device ==
 
@@ -129,7 +131,7 @@ There are a lot of features that are not necessary for the normal operation of C
 
 Describes all important data for the control of RC cars.
 
-<pre>
+```json
 {
  "Car Control":{
     "Car Control Speed":255,
@@ -137,13 +139,13 @@ Describes all important data for the control of RC cars.
     "Car Control Light":0,
     "Car Control Status LED:0}
 }
-</pre>
+```
 
 === Camera Type ===
 
 This object contains the setup for the camera settings, whether it should be front or back camera, the selected resolution id and compression quality.
 
-<pre>
+```json
 {
  "Camera Setup":{
     "Camera Type":0,
@@ -151,16 +153,16 @@ This object contains the setup for the camera settings, whether it should be fro
     "Camera Flashlight":0,
     "Camera Quality":50,}
 }
-</pre>
+```
 
 === Sound Setup ===
 
 An interesting gimmick is the use of a horn to warn the environment before CarDuinoDroid is coming. Or you can try secret eavesdropping.
 
-<pre>
+```json
 {
  "Sound Setup":{
     "Sound Play":0,
     "Sound Record":0}
 }
-</pre>
+```
