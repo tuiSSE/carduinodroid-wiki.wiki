@@ -73,7 +73,7 @@ The serial service trys to connect via a serial connection to the Arduino. There
 
 he Central part for the whole data communication and transmission is represented by this Class. All the Sockets, SocketServer and Connections are build up here. After they are established Threads will held the Connections and manage the data sending and receiving.
 
-[Working with the Android Camera](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON))
+[Working with the JSON and IP Connection](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON))
 
 ###Camera
 
