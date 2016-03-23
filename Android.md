@@ -39,7 +39,7 @@ This mode is an equivalent to the desktop application. In this mode you can conn
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/AndroidApplication/Screenshot_drive_with_description.png">
-   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/AndroidApplication/Screenshot_drive_with_description.png" height=500>
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/AndroidApplication/Screenshot_drive_with_description.png">
 </a>
 </p>
 
