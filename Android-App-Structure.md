@@ -20,9 +20,9 @@ Version 2.0 of the android app is structured as shown in the following class dia
 * [data](#data)
  * [DataHandler]#datahandler)
  * [Carduino](#carduino)
- * [CarduinoFrameHandler](#carduinoframehandler)
+ * [SerialFrameHandler](#serialframehandler)
  * [CarduinoDroid](#carduinodroid)
- * [CarduinoDroidFrameHandler](#carduinodroidframehandler)
+ * [IpFrameHandler](#ipframehandler)
 * [Utilities](#utilities)
 
 ##Activities
@@ -81,25 +81,27 @@ The serial service trys to connect via a serial connection to the Arduino. There
 </a>
 </p>
 
-The database of the whole app is encapsuled into a separate class, so every part of the application has the same datastructure. All functions are labled `syncronized` to allow multitreading which is needed. The data packet has a guard class `DataHandler` which hold all other classes and grants access depending on the application mode. The FrameHandlers `CarduinoFrameHandler` and `CarduinoDroidFrameHandler` are able to generate serial or JSON frames from the data provided by the data classes `CarduinoDroid` and `Carduino` and in the opposite direction.
+The database of the whole app is encapsuled into a separate class, so every part of the application has the same datastructure. All functions are labled `syncronized` to allow multitreading which is needed. The data packet has a guard class `DataHandler` which hold all other classes and grants access depending on the application mode. The FrameHandlers `SerialFrameHandler` and `IpFrameHandler` are able to generate serial or JSON frames from the data provided by the data classes `CarduinoDroid` and `Carduino` and in the opposite direction.
 
 ###DataHandler
 
-The `DataHandler` is the main class of the `data` packet. This class structures all the other classes and main app settings. It is instanciated once on creation directly in the CarduinodroidApplication. The `ControlMode`, one of the most central states of the app is located in `DataHandler`. If the `ControlMode` changes, the [CarduinodDroid](#CarduinoDroid) and [Carduino](#Carduino) structures are maybe resetted.
+The `DataHandler` is the main class of the `data` packet. This class structures all the other classes and main app settings. It is instanciated once on creation directly in the CarduinodroidApplication. The `ControlMode`, one of the most central states of the app is located in `DataHandler`. If the `ControlMode` changes, the [CarduinodDroid](#CarduinoDroid) and [Carduino](#Carduino) structures are resetted properly.
 
 ###Carduino
 
 This class holds just the actual state of the Arduino data of the carduinodroid system. All data sent and received from an Arduino are held here. Getters and Setters check the proper usage and range of the variables. Also the serial status variable is instanciated here. Several enums code the states.
 
-###CarduinoFrameHandler
+###SerialFrameHandler
 
-In this class the serial protocol assembly and disassembly process is done. The public functions are called by the SerialConnection `send()` and `receive()` functions.
+In this class the serial protocol assembly and disassembly process is done. The public functions are called by the SerialConnection class functions `send()` and `receive()`. The serial frames are compliant to the [serial protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Serial-Protocol)
 
 ###CarduinoDroid
 
-Here are all 
+Here is all ip data stored including the `IpState` and other information. All data which is transferred from/to a transceiver android to a desktop application or remote control android is strored. Several enums code the states.
 
-###CarduinoDroidFrameHandler
+###IpFrameHandler
+
+The IpFrameHandler creates and parses the JSON objects. It checks the header and the JSON object itself. The objects must be compliant to the [JSON protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON)).
 
 ##Utilities
 
@@ -108,3 +110,5 @@ Here are all
    <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/utilities_preview.png">
 </a>
 </p>
+
+Global constants and utility functionality is loacated here. The constants interface is grouped into several other interfaces which all defines global app settings like the intent strings or delay times.
