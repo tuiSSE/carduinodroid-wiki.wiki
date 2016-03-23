@@ -2,7 +2,7 @@ Version 2.0 of the android app is structured as shown in the following class dia
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/tuisse.carduinodroid_android.png">
-   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/tuisse.carduinodroid_android.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/tuisse.carduinodroid_android_preview.png">
 </a>
 </p>
 
@@ -29,7 +29,7 @@ Version 2.0 of the android app is structured as shown in the following class dia
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/activities.png">
-   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/activities.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/activities_preview.png">
 </a>
 </p>
 
@@ -55,7 +55,7 @@ The sceeensaver activity has an image as a display element and a `CommunicationS
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/services.png">
-   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/services.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/services_preview.png">
 </a>
 </p>
 
@@ -77,7 +77,7 @@ The serial service trys to connect via a serial connection to the Arduino. There
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/data.png">
-   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/data.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/data_preview.png">
 </a>
 </p>
 
@@ -105,6 +105,6 @@ Here are all
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/utilities.png">
-   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/utilities.png">
+   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/classdiagram/utilities_preview.png">
 </a>
 </p>
