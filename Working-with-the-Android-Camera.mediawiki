@@ -4,11 +4,7 @@ The camera in Android is a field full of problems. In this wiki we will try to g
 
 == Problem: Background Camera ==
 
-<p align="center">
-<a href="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/CameraIntegration/CameraChart.png">
-   <img src="https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/CameraIntegration/CameraChart.png">
-</a>
-</p>
+[[https://raw.githubusercontent.com/tuiSSE/carduinodroid-wiki/master/CameraIntegration/CameraChart.png]]
 
 The camera of Android is generally not designed to operate in the background. The image should directly put on an activity. The big problem is to create a global workaround that works on a variety of devices. Especially diverse requirements on the storage of the images are hardware and manufacturer dependent.
 
