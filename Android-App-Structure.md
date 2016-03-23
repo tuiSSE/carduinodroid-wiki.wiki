@@ -18,7 +18,7 @@ Version 2.0 of the android app is structured as shown in the following class dia
  * [Ip](#ip)
  * [Camera](#camera)
 * [data](#data)
- * [DataHandler]#datahandler)
+ * [DataHandler](#datahandler)
  * [Carduino](#carduino)
  * [SerialFrameHandler](#serialframehandler)
  * [CarduinoDroid](#carduinodroid)
@@ -101,7 +101,10 @@ Here is all ip data stored including the `IpState` and other information. All da
 
 ###IpFrameHandler
 
-The IpFrameHandler creates and parses the JSON objects. It checks the header and the JSON object itself. The objects must be compliant to the [JSON protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON)).
+This Class is used for the preparation of all the transmission data between remote and
+transceiver. One part contains the Creation of a certain transmission protocol based on JSON.
+Both sides need to use the same type of JSON and to check this factor a Header is introduced in
+all of the packages. The Header contains of version, data mask and the status of the data socket. The objects must be compliant to the [JSON protocol](https://github.com/tuiSSE/carduinodroid-wiki/wiki/IP-Protocol-(JSON)).
 
 ##Utilities
 
