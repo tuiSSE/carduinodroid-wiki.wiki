@@ -1,6 +1,6 @@
 = IP Protocol Version 2 - JSON =
 
-The formalization of a transfer process ensures certainty and clarity. As a way to transfer information the JSON protocol is used. On the one Hand it offers the possibility to make a clear structure, but at the same time you can send data out the usual cycles. A basic structure in both directions is required. In the following section, the structure is frist explained in detail and is followd by the individual JSON objects. If a received string can not be obtained in the required format, this can already be detected during parsing. 
+The formalization of a transfer process ensures certainty and clarity. As a way to transfer information the JSON protocol is used. On the one Hand it offers the possibility to make a clear structure, but at the same time you can send data out the usual cycles. A basic structure in both directions is required. In the following section, the structure is first explained in detail and is followed by the individual JSON objects. If a received string can not be obtained in the required format, this can already be detected during parsing. 
 
 '''The frames are divided in two sections (directions):'''
 
@@ -9,7 +9,7 @@ Basis for the classification of the selected JSON objects is how frequent are th
 *From on-board Android device (Transceiver) to remote device (PC or remote mobile):
 ** Header
 ** Car Information (often)
-** Mobility Information (multipe times triggered)
+** Mobility Information (multiple times triggered)
 ** Hardware Information (once triggered)
 ** Video/Picture Data (often)
 ** Serial Information (multiple times triggered)
@@ -115,7 +115,7 @@ The serial status is required to monitor the serial connection of the transceive
 
 === Extra Features ===
 
-There are a lot of features that are not necessary for the normal operation of CarDuinoDroid. They represent an expansion in gaming feeling or general capabilities of mobile phones.
+There are a lot of features that are not necessary for the normal operation of carduinodroid. They represent an expansion in gaming feeling or general capabilities of mobile phones.
 
 ```json
 {
