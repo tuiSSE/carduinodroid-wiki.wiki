@@ -41,11 +41,15 @@ The status activity is the first activity the user sees after opening the app. I
 
 ###Drive
 
-
+The drive activity is the main control activity. Here every user input is gathered and sent to the [data](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#data) structure of the app. If the app is run as transceiver, the drive activity displays all information but the user can not control the car.
 
 ###Settings
 
+The settings activity is separated into several frames. A menu frame relays to the general settings frame and the serial settings frame. All setting items have a description based on the actual setting.
+
 ###Screensaver
+
+The sceeensaver activity has an image as a display element and a `CommunicationStatusChangeListener` which colors the image red for an error or yellow on a connection attemt. The image is white, if the communication status is normal. The screensaver closes if a touch event happens to the ui.
 
 ##Services
 
@@ -82,6 +86,8 @@ The serial service trys to connect via a serial connection to the Arduino. There
 ###CarduinoFrameHandler
 
 ###CarduinoDroid
+
+Here are 
 
 ###CarduinoDroidFrameHandler
 
