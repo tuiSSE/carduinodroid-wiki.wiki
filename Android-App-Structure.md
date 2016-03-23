@@ -37,9 +37,11 @@ The application has four activites. The activities provide a feasable user inter
 
 ###Status
 
-
+The status activity is the first activity the user sees after opening the app. It consists of a app-bar with buttons to open the [Settings](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#settings) activity and an exit button to close the app. On the main frame the user can see the current mode setup with icons and a further description. The user can edit some frequently used setup features like the LAN adress or can get to the standard bluetooth menu. All icons and buttons are just diaplayed, if needed for the current mode.
 
 ###Drive
+
+
 
 ###Settings
 
@@ -61,7 +63,7 @@ The watchdog service is the only instance which starts and stopps other services
 
 ###Serial
 
-The serial service trys to connect via a serial connection to the Arduino. There are two possibilities to connect: USB and bluetooth. Since the process of a serial connection is not dependent on the type of serial, an abstract class `SerialConnection` implements the general setup of the connection. The derived classes `SerialBluetooth` and `SerialUsb` implenent the stack specifics `find()`, `connect()`, `send()`, `receive()` and `close()`.
+The serial service trys to connect via a serial connection to the Arduino. There are two possibilities to connect: USB and bluetooth. Since the process of a serial connection is not dependent on the type of serial, an abstract class `SerialConnection` implements the general setup of the connection. The derived classes `SerialBluetooth` and `SerialUsb` implenent the stack specifics `find()`, `connect()`, `send()`, `receive()` and `close()`. The serial service has at any time only one instance of eigther bluetooth or usb. The serial service has two threads, one `SerialSendThread` and a `SerialReceiveThread`. They call the `send()` and `receive()` functions of the instanciated `SerialConnection` class. 
 
 ###Ip
 
