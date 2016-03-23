@@ -33,6 +33,28 @@ test.compressToJpeg(rect, 50, baos);
 byte[] image = baos.toByteArray();
 </source>
 
+== Base64 Codierung ==
+
+„Lars“ als ASCII-Werte	
+<source lang="java">
+L - 76  - 0100 1100	
+a - 97  - 0110 0001	
+r - 114	- 0111 0010	
+s - 115 - 0111 0011
+</source>
+
+Umwandlung in Base64 
+<source lang="java">
+0100 11 - 19 - T 
+00 0110 - 6  - G 
+0001 01 - 5  - F 
+11 0010 - 50 - y 
+0111 00 - 28 - c  
+</source>
+
+"TGFyc" in Base64
+For more information: 	[http://www.arndt-bruenner.de/mathe/scripts/base64.htm Base64 Tutorial]
+
 == Hints ==
 
 It may happen that the created application does not work on each phone. Unfortunately, the camera's internal treatment does not allow an easy integration of background services. We apologise for any inconvenience. But we would be thankful if you leave us an issue report.
