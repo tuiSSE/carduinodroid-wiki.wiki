@@ -7,23 +7,23 @@ Version 2.0 of the android app is structured as shown in the following class dia
 </p>
 
  The app can be divided into several parts:
-* [Activities](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#activities)
- * [Status](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#status)
- * [Drive](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#drive)
- * [Settings](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#settings)
- * [Screensaver](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#screensaver)
-* [Services](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#services)
- * [Watchdog](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#watchdog)
- * [Serial](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#serial)
- * [Ip](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#ip)
- * [Camera](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#camera)
-* [data](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#data)
- * [DataHandler](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#datahandler)
- * [Carduino](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#carduino)
- * [CarduinoFrameHandler](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#carduinoframehandler)
- * [CarduinoDroid](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#carduinodroid)
- * [CarduinoDroidFrameHandler](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#carduinodroidframehandler)
-* [Utilities](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#utilities)
+* [Activities](#activities)
+ * [Status](#status)
+ * [Drive](#drive)
+ * [Settings](#settings)
+ * [Screensaver](#screensaver)
+* [Services](#services)
+ * [Watchdog](#watchdog)
+ * [Serial](#serial)
+ * [Ip](#ip)
+ * [Camera](#camera)
+* [data](#data)
+ * [DataHandler]#datahandler)
+ * [Carduino](#carduino)
+ * [CarduinoFrameHandler](#carduinoframehandler)
+ * [CarduinoDroid](#carduinodroid)
+ * [CarduinoDroidFrameHandler](#carduinodroidframehandler)
+* [Utilities](#utilities)
 
 ##Activities
 
@@ -33,15 +33,15 @@ Version 2.0 of the android app is structured as shown in the following class dia
 </a>
 </p>
 
-The application has four activites. The activities provide a feasable user interface to the controller of the carduinodroid system. The main activities are the [Status](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#status) and [Drive](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#drive) activities. The [Settings](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#settings) activity provides a main relay to do settings  and the [Screensaver](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#screensaver) activity displays the carduinodroid logo for demonstration purposes.
+The application has four activites. The activities provide a feasable user interface to the controller of the carduinodroid system. The main activities are the [Status](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#status) and [Drive](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#drive) activities. The [Settings](#settings) activity provides a main relay to do settings  and the [Screensaver](#screensaver) activity displays the carduinodroid logo for demonstration purposes.
 
 ###Status
 
-The status activity is the first activity the user sees after opening the app. It consists of a app-bar with buttons to open the [Settings](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#settings) activity and an exit button to close the app. On the main frame the user can see the current mode setup with icons and a further description. The user can edit some frequently used setup features like the LAN adress or can get to the standard bluetooth menu. All icons and buttons are just diaplayed, if needed for the current mode.
+The status activity is the first activity the user sees after opening the app. It consists of a app-bar with buttons to open the [Settings](#settings) activity and an exit button to close the app. On the main frame the user can see the current mode setup with icons and a further description. The user can edit some frequently used setup features like the LAN adress or can get to the standard bluetooth menu. All icons and buttons are just diaplayed, if needed for the current mode.
 
 ###Drive
 
-The drive activity is the main control activity. Here every user input is gathered and sent to the [data](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#data) structure of the app. If the app is run as transceiver, the drive activity displays all information but the user can not control the car.
+The drive activity is the main control activity. Here every user input is gathered and sent to the [data](#data) structure of the app. If the app is run as transceiver, the drive activity displays all information but the user can not control the car.
 
 ###Settings
 
@@ -63,7 +63,7 @@ Android services are background tasks without any user interface. The carduinodr
 
 ###Watchdog
 
-The watchdog service is the only instance which starts and stopps other services. It checks the other services on faulty states and stops or restarts them if neccesary. The watchdog service itself is started when the [status](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#status) activity is restarted. It is only stopped if the user wants to edit the settings via the [settings](https://github.com/tuiSSE/carduinodroid-wiki/wiki/Android-App-Structure#settings) activity or a special close and exit the app button is pressed. If the watchdog service is stopped it makes shure, all other services are stopped, too. The watchdog service also sets the communication status of the carduinodroid system. This status is derived from all other states and shows the general status of the system.
+The watchdog service is the only instance which starts and stopps other services. It checks the other services on faulty states and stops or restarts them if neccesary. The watchdog service itself is started when the [status](#status) activity is restarted. It is only stopped if the user wants to edit the settings via the [settings](#settings) activity or a special close and exit the app button is pressed. If the watchdog service is stopped it makes shure, all other services are stopped, too. The watchdog service also sets the communication status of the carduinodroid system. This status is derived from all other states and shows the general status of the system.
 
 ###Serial
 
@@ -81,13 +81,23 @@ The serial service trys to connect via a serial connection to the Arduino. There
 </a>
 </p>
 
+The database of the whole app is encapsuled into a separate class, so every part of the application has the same datastructure. All functions are labled `syncronized` to allow multitreading which is needed. The data packet has a guard class `DataHandler` which hold all other classes and grants access depending on the application mode. The FrameHandlers `CarduinoFrameHandler` and `CarduinoDroidFrameHandler` are able to generate serial or JSON frames from the data provided by the data classes `CarduinoDroid` and `Carduino` and in the opposite direction.
+
 ###DataHandler
+
+The `DataHandler` is the main class of the `data` packet. This class structures all the other classes and main app settings. It is instanciated once on creation directly in the CarduinodroidApplication. The `ControlMode`, one of the most central states of the app is located in `DataHandler`. If the `ControlMode` changes, the [CarduinodDroid](#CarduinoDroid) and [Carduino](#Carduino) structures are maybe resetted.
+
+###Carduino
+
+This class holds just the actual state of the Arduino data of the carduinodroid system. All data sent and received from an Arduino are held here. Getters and Setters check the proper usage and range of the variables. Also the serial status variable is instanciated here. Several enums code the states.
 
 ###CarduinoFrameHandler
 
+In this class the serial protocol assembly and disassembly process is done. The public functions are called by the SerialConnection `send()` and `receive()` functions.
+
 ###CarduinoDroid
 
-Here are 
+Here are all 
 
 ###CarduinoDroidFrameHandler
 
