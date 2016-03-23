@@ -58,7 +58,7 @@ Create with our guide a board for motor controlling and connect this with an Ard
 
 ### Third Step
 
-Connect an Android phone via USB to the Arduino and decide either to use another android phone or our desktop application to control the drone. 
+Connect an Android phone via USB or Bluetooth to the Arduino and decide either to use another android phone or our desktop application to control the drone. (Direct Connection via Bluetooth is possible as well) 
 
 ### Fourth Step
 
